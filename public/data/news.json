@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "ok",
-  "generated_at": "2026-11-30T16:01:59+08:00",
-  "trade_date": "2026-11-30",
+  "status": "partial",
+  "generated_at": "2026-12-01T16:01:56+08:00",
+  "trade_date": "2026-12-01",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-11-23",
-    "end_date": "2026-11-30",
-    "fetched_at": "2026-11-30T08:01:59Z",
+    "start_date": "2026-11-24",
+    "end_date": "2026-12-01",
+    "fetched_at": "2026-12-01T08:01:57Z",
     "items": [
       {
-        "title": "HI-VIEW 2026 EXPLORATION IDENTIFIES TARGETS SUPPORTING PORPHYRY-EPITHERMAL POTENTIAL AT THE BOREALIS PROJECT, TOODOGGONE DISTRICT, BRITISH COLUMBIA",
+        "title": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/hi-view-2026-exploration-identifies-070100863.html",
-        "source": "GlobeNewswire",
-        "published_at": "2026-11-30T07:01:00Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
+        "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
+        "source": "Reuters",
+        "published_at": "2026-12-01T07:55:30Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+        "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-060000694.html",
         "source": "Oilprice.com",
-        "published_at": "2026-11-30T06:35:00Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
+        "published_at": "2026-12-01T06:00:00Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+        "title": "Dollar steady near 20-mth peak after strong Nov gains",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-monthly-loss-063000136.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-11-30T06:30:00Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "3 Refining Stocks Retail Investors Are Watching As Lower Oil Reshapes Margins",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-refining-stocks-retail-investors-051119777.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-11-30T05:11:19Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html",
-        "source": "Stocktwits",
-        "published_at": "2026-11-30T04:53:40Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-muted-dollar-steady-near-051441914.html",
         "source": "Investing.com",
-        "published_at": "2026-11-30T04:49:01Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
+        "published_at": "2026-12-01T05:14:41Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian markets advance following last week's recovery on Wall Street",
+        "title": "Asian shares are mixed after technology stocks led gains on Wall Street",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-advance-following-last-041102178.html",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-technology-051157430.html",
         "source": "Associated Press",
-        "published_at": "2026-11-30T04:11:02Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
+        "published_at": "2026-12-01T05:11:57Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "India’s anti-AI hedge explained: these stocks will benefit from a slowing AI trade",
+        "title": "What Walt Disney Holders Bought Into",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/india-anti-ai-hedge-explained-034832102.html",
-        "source": "Investing.com",
-        "published_at": "2026-11-30T03:48:32Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Gold edges higher but remains on track for third straight monthly loss",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-recovery-investors-await-032259400.html",
-        "source": "Investing.com",
-        "published_at": "2026-11-30T03:22:59Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/could-walmart-wmt-gain-adding-020735523.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-holders-bought-051002327.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-11-30T02:07:35Z",
-        "fetched_at": "2026-11-30T08:01:59Z",
+        "published_at": "2026-12-01T05:10:02Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Here's What Would Make Me Sour on IBM Stock",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-sour-ibm-stock-050801432.html",
+        "source": "Motley Fool",
+        "published_at": "2026-12-01T05:08:01Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "AP Top Extended Financial Headlines at 2:27 a.m. EST",
+        "summary": "",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000541.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-01T05:00:00Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Selkirk Copper Mines And 2 Canadian Founder Led Stocks To Watch",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/selkirk-copper-mines-2-canadian-042201990.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-01T04:22:01Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032518158.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-01T03:25:18Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Australia Q3 current account deficit widens more than expected",
+        "summary": "",
+        "url": "https://finance.yahoo.com/economy/articles/australia-q3-current-account-deficit-025222210.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-01T02:52:22Z",
+        "fetched_at": "2026-12-01T08:01:57Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,7 +116,7 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 41
+        "item_count": 49
       },
       {
         "source": "Federal Reserve",
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "fetched_at": "2026-11-30T08:02:01Z",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "fetched_at": "2026-12-01T08:01:58Z",
       "items": [],
       "source_statuses": [
         {
@@ -153,12 +153,12 @@
       ]
     },
     "512480.SS": {
-      "status": "empty",
+      "status": "partial_empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "fetched_at": "2026-11-30T08:02:03Z",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "fetched_at": "2026-12-01T08:02:00Z",
       "items": [],
       "source_statuses": [
         {
@@ -168,7 +168,7 @@
         },
         {
           "source": "Google News RSS",
-          "status": "empty",
+          "status": "failed",
           "item_count": 0
         },
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "HI-VIEW 2026 EXPLORATION IDENTIFIES TARGETS SUPPORTING PORPHYRY-EPITHERMAL POTENTIAL AT THE BOREALIS PROJECT, TOODOGGONE DISTRICT, BRITISH COLUMBIA",
+      "title": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/hi-view-2026-exploration-identifies-070100863.html",
-      "source": "GlobeNewswire",
-      "published_at": "2026-11-30T07:01:00Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
+      "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
+      "source": "Reuters",
+      "published_at": "2026-12-01T07:55:30Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-060000694.html",
       "source": "Oilprice.com",
-      "published_at": "2026-11-30T06:35:00Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
+      "published_at": "2026-12-01T06:00:00Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+      "title": "Dollar steady near 20-mth peak after strong Nov gains",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-monthly-loss-063000136.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-11-30T06:30:00Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "3 Refining Stocks Retail Investors Are Watching As Lower Oil Reshapes Margins",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-refining-stocks-retail-investors-051119777.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-11-30T05:11:19Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html",
-      "source": "Stocktwits",
-      "published_at": "2026-11-30T04:53:40Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-muted-dollar-steady-near-051441914.html",
       "source": "Investing.com",
-      "published_at": "2026-11-30T04:49:01Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
+      "published_at": "2026-12-01T05:14:41Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian markets advance following last week's recovery on Wall Street",
+      "title": "Asian shares are mixed after technology stocks led gains on Wall Street",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-advance-following-last-041102178.html",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-technology-051157430.html",
       "source": "Associated Press",
-      "published_at": "2026-11-30T04:11:02Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
+      "published_at": "2026-12-01T05:11:57Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "India’s anti-AI hedge explained: these stocks will benefit from a slowing AI trade",
+      "title": "What Walt Disney Holders Bought Into",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/india-anti-ai-hedge-explained-034832102.html",
-      "source": "Investing.com",
-      "published_at": "2026-11-30T03:48:32Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Gold edges higher but remains on track for third straight monthly loss",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-recovery-investors-await-032259400.html",
-      "source": "Investing.com",
-      "published_at": "2026-11-30T03:22:59Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/could-walmart-wmt-gain-adding-020735523.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-holders-bought-051002327.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-11-30T02:07:35Z",
-      "fetched_at": "2026-11-30T08:01:59Z",
+      "published_at": "2026-12-01T05:10:02Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Here's What Would Make Me Sour on IBM Stock",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-sour-ibm-stock-050801432.html",
+      "source": "Motley Fool",
+      "published_at": "2026-12-01T05:08:01Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "AP Top Extended Financial Headlines at 2:27 a.m. EST",
+      "summary": "",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000541.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-01T05:00:00Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Selkirk Copper Mines And 2 Canadian Founder Led Stocks To Watch",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/selkirk-copper-mines-2-canadian-042201990.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-01T04:22:01Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032518158.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-01T03:25:18Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Australia Q3 current account deficit widens more than expected",
+      "summary": "",
+      "url": "https://finance.yahoo.com/economy/articles/australia-q3-current-account-deficit-025222210.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-01T02:52:22Z",
+      "fetched_at": "2026-12-01T08:01:57Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
