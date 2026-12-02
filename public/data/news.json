@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "partial",
-  "generated_at": "2026-12-01T16:01:56+08:00",
-  "trade_date": "2026-12-01",
+  "status": "ok",
+  "generated_at": "2026-12-02T16:01:49+08:00",
+  "trade_date": "2026-12-02",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-11-24",
-    "end_date": "2026-12-01",
-    "fetched_at": "2026-12-01T08:01:57Z",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-02",
+    "fetched_at": "2026-12-02T08:01:50Z",
     "items": [
       {
-        "title": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
+        "title": "Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
-        "source": "Reuters",
-        "published_at": "2026-12-01T07:55:30Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-060000694.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-01T06:00:00Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Dollar steady near 20-mth peak after strong Nov gains",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-muted-dollar-steady-near-051441914.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-01T05:14:41Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Asian shares are mixed after technology stocks led gains on Wall Street",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-technology-051157430.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-01T05:11:57Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "What Walt Disney Holders Bought Into",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-holders-bought-051002327.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-01T05:10:02Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Here's What Would Make Me Sour on IBM Stock",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-sour-ibm-stock-050801432.html",
-        "source": "Motley Fool",
-        "published_at": "2026-12-01T05:08:01Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "AP Top Extended Financial Headlines at 2:27 a.m. EST",
-        "summary": "",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000541.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-01T05:00:00Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Selkirk Copper Mines And 2 Canadian Founder Led Stocks To Watch",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/selkirk-copper-mines-2-canadian-042201990.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-01T04:22:01Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032518158.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-market-midweek-wrap-brent-073315583.html",
         "source": "Stocktwits",
-        "published_at": "2026-12-01T03:25:18Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
+        "published_at": "2026-12-02T07:33:15Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Australia Q3 current account deficit widens more than expected",
+        "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
         "summary": "",
-        "url": "https://finance.yahoo.com/economy/articles/australia-q3-current-account-deficit-025222210.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-063000043.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-02T06:30:00Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+        "source": "Benzinga Prediction Markets",
+        "published_at": "2026-12-02T06:06:01Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Asian Equities Off Their Highs After Nvidia CEO’s Testimony",
+        "summary": "",
+        "url": "https://finance.yahoo.com/m/0a60b2fa-2b6c-3990-b9a8-cb4541bb7328/asian-equities-off-their.html",
+        "source": "The Wall Street Journal",
+        "published_at": "2026-12-02T05:23:00Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html",
         "source": "Investing.com",
-        "published_at": "2026-12-01T02:52:22Z",
-        "fetched_at": "2026-12-01T08:01:57Z",
+        "published_at": "2026-12-02T05:21:19Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Asian stocks are mixed after a tech-led rebound on Wall Street",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-tech-043317176.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-02T04:33:17Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+        "source": "Reuters",
+        "published_at": "2026-12-02T04:24:52Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+        "summary": "",
+        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html",
+        "source": "Investor's Business Daily",
+        "published_at": "2026-12-02T04:07:18Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Bank of America sends a strong signal to Nvidia stock investors",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-strong-signal-040700349.html",
+        "source": "TheStreet",
+        "published_at": "2026-12-02T04:07:00Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-losses-strong-u-032045550.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-02T03:20:45Z",
+        "fetched_at": "2026-12-02T08:01:50Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "fetched_at": "2026-12-01T08:01:58Z",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:01:51Z",
       "items": [],
       "source_statuses": [
         {
@@ -153,12 +153,12 @@
       ]
     },
     "512480.SS": {
-      "status": "partial_empty",
+      "status": "empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "fetched_at": "2026-12-01T08:02:00Z",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:01:53Z",
       "items": [],
       "source_statuses": [
         {
@@ -168,7 +168,7 @@
         },
         {
           "source": "Google News RSS",
-          "status": "failed",
+          "status": "empty",
           "item_count": 0
         },
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
+      "title": "Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
-      "source": "Reuters",
-      "published_at": "2026-12-01T07:55:30Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-060000694.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-01T06:00:00Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Dollar steady near 20-mth peak after strong Nov gains",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-muted-dollar-steady-near-051441914.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-01T05:14:41Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Asian shares are mixed after technology stocks led gains on Wall Street",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-technology-051157430.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-01T05:11:57Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "What Walt Disney Holders Bought Into",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-holders-bought-051002327.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-01T05:10:02Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Here's What Would Make Me Sour on IBM Stock",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-sour-ibm-stock-050801432.html",
-      "source": "Motley Fool",
-      "published_at": "2026-12-01T05:08:01Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "AP Top Extended Financial Headlines at 2:27 a.m. EST",
-      "summary": "",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000541.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-01T05:00:00Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Selkirk Copper Mines And 2 Canadian Founder Led Stocks To Watch",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/selkirk-copper-mines-2-canadian-042201990.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-01T04:22:01Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032518158.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-market-midweek-wrap-brent-073315583.html",
       "source": "Stocktwits",
-      "published_at": "2026-12-01T03:25:18Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
+      "published_at": "2026-12-02T07:33:15Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Australia Q3 current account deficit widens more than expected",
+      "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
       "summary": "",
-      "url": "https://finance.yahoo.com/economy/articles/australia-q3-current-account-deficit-025222210.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-iran-intensifies-063000043.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-02T06:30:00Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "source": "Benzinga Prediction Markets",
+      "published_at": "2026-12-02T06:06:01Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Asian Equities Off Their Highs After Nvidia CEO’s Testimony",
+      "summary": "",
+      "url": "https://finance.yahoo.com/m/0a60b2fa-2b6c-3990-b9a8-cb4541bb7328/asian-equities-off-their.html",
+      "source": "The Wall Street Journal",
+      "published_at": "2026-12-02T05:23:00Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html",
       "source": "Investing.com",
-      "published_at": "2026-12-01T02:52:22Z",
-      "fetched_at": "2026-12-01T08:01:57Z",
+      "published_at": "2026-12-02T05:21:19Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Asian stocks are mixed after a tech-led rebound on Wall Street",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-tech-043317176.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-02T04:33:17Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+      "source": "Reuters",
+      "published_at": "2026-12-02T04:24:52Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "summary": "",
+      "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html",
+      "source": "Investor's Business Daily",
+      "published_at": "2026-12-02T04:07:18Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Bank of America sends a strong signal to Nvidia stock investors",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-strong-signal-040700349.html",
+      "source": "TheStreet",
+      "published_at": "2026-12-02T04:07:00Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-losses-strong-u-032045550.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-02T03:20:45Z",
+      "fetched_at": "2026-12-02T08:01:50Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
