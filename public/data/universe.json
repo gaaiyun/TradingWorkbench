@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T08:54:55.995Z",
+  "generatedAt": "2026-12-03T13:19:01.433Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
-    "cnCurrentListedStocks": 5581,
+    "cnCurrentListedStocks": 5582,
     "cnConfiguredCore": 3,
     "usCore": 9,
     "hkCore": 1,
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-02T08:54:55.995Z"
+      "asOf": "2026-12-03T13:19:01.433Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-02T08:54:55.995Z"
+      "asOf": "2026-12-03T13:19:01.433Z"
     }
   ],
   "instruments": [
@@ -2404,7 +2404,7 @@
     },
     {
       "symbol": "000698.SZ",
-      "name": "ST沈化",
+      "name": "沈阳化工",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -35833,7 +35833,7 @@
     },
     {
       "symbol": "600483.SS",
-      "name": "福能股份",
+      "name": "XD福能股",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -38704,7 +38704,7 @@
     },
     {
       "symbol": "600801.SS",
-      "name": "华新建材",
+      "name": "XD华新建",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -39023,7 +39023,7 @@
     },
     {
       "symbol": "600838.SS",
-      "name": "上海九百",
+      "name": "XD上海九",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -40607,7 +40607,7 @@
     },
     {
       "symbol": "601091.SS",
-      "name": "XD沈鼓集",
+      "name": "沈鼓集团",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -42114,7 +42114,7 @@
     },
     {
       "symbol": "601816.SS",
-      "name": "京沪高铁",
+      "name": "XD京沪高",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -51453,7 +51453,7 @@
     },
     {
       "symbol": "688077.SS",
-      "name": "XD大地熊",
+      "name": "大地熊",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -57514,7 +57514,7 @@
     },
     {
       "symbol": "688845.SS",
-      "name": "N傲拓",
+      "name": "C傲拓",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -59616,6 +59616,17 @@
     {
       "symbol": "920309.BJ",
       "name": "菊乐股份",
+      "market": "CN",
+      "exchange": "BJ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
+      "symbol": "920319.BJ",
+      "name": "N天广实",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
