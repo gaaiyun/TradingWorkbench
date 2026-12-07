@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "ok",
-  "generated_at": "2026-12-04T16:06:42+08:00",
-  "trade_date": "2026-12-04",
+  "status": "partial",
+  "generated_at": "2026-12-07T16:01:49+08:00",
+  "trade_date": "2026-12-07",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-11-27",
-    "end_date": "2026-12-04",
-    "fetched_at": "2026-12-04T08:06:43Z",
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-07",
+    "fetched_at": "2026-12-07T08:01:51Z",
     "items": [
       {
-        "title": "Cue Energy Stock And 2 Other Australian Energy Stocks To Own",
+        "title": "Commvault Systems and eToro have been highlighted as Zacks Bull and Bear of the Day",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/cue-energy-stock-2-other-071352079.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-04T07:13:52Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "3 Canadian Renewable Energy Stocks With At Least 0 Revenue",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/3-canadian-renewable-energy-stocks-071308084.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-04T07:13:08Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Citi says risks tilt to upside for European stocks, sets 2027 target",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/citi-says-risks-tilt-upside-070342627.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-04T07:03:42Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-etoro-highlighted-zacks-064300952.html",
         "source": "Zacks",
-        "published_at": "2026-12-04T06:51:00Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "published_at": "2026-12-07T06:43:00Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055839508.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-062516667.html",
         "source": "Benzinga Prediction Markets",
-        "published_at": "2026-12-04T05:58:39Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "published_at": "2026-12-07T06:25:16Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
+        "title": "Best Income Stocks to Buy for December 7th",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-20-mth-high-ahead-054038614.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-04T05:40:38Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-060700953.html",
+        "source": "Zacks",
+        "published_at": "2026-12-07T06:07:00Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+        "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-invest-buys-053301570.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-04T05:33:01Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+        "source": "Reuters",
+        "published_at": "2026-12-07T05:15:46Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Top 3 Australian Rare Earth Stocks To Watch In December 2026",
+        "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-australian-rare-earth-051846344.html",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-giant-just-wrote-050000216.html",
+        "source": "BeInCrypto",
+        "published_at": "2026-12-07T05:00:00Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
+        "summary": "",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html",
+        "source": "Investor's Business Daily",
+        "published_at": "2026-12-07T04:09:17Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Morgan Stanley resets Bank of America stock price target",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-resets-bank-america-024700674.html",
+        "source": "TheStreet",
+        "published_at": "2026-12-07T02:47:00Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-04T05:18:46Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "published_at": "2026-12-07T02:07:35Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+        "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html",
-        "source": "MarketBeat",
-        "published_at": "2026-12-04T05:12:29Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/learned-bad-lessons-him-bill-011700792.html",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-07T01:17:00Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil set for strongest weekly gain since October as Hormuz tensions persist",
+        "title": "Gold prices retreat as investors weigh Fed tightening outlook",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-set-strongest-weekly-gain-032547806.html",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html",
         "source": "Investing.com",
-        "published_at": "2026-12-04T03:25:47Z",
-        "fetched_at": "2026-12-04T08:06:43Z",
+        "published_at": "2026-12-07T01:15:03Z",
+        "fetched_at": "2026-12-07T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,12 +116,12 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 48
+        "item_count": 50
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 1
+        "item_count": 2
       }
     ]
   },
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "fetched_at": "2026-12-04T08:06:44Z",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "fetched_at": "2026-12-07T08:01:52Z",
       "items": [],
       "source_statuses": [
         {
@@ -153,24 +153,13 @@
       ]
     },
     "512480.SS": {
-      "status": "ok",
+      "status": "partial_empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "fetched_at": "2026-12-04T08:06:47Z",
-      "items": [
-        {
-          "title": "半导体ETF国联安：12月3日融资买入5358.36万元，融资融券余额5.1亿元",
-          "summary": "半导体ETF国联安：12月3日融资买入5358.36万元，融资融券余额5.1亿元 Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjNaRlA0T2ZWeDFsckJLYlYyci1KcGp1VEFZODRXdXBWRFpoMGhyT0NESERPdVQ0Z2dQdFVvMnlnT05seEZTYmlodmJhMG5WQ3VES2xHT0ZjdE5adjBVWFVXekxCSVVVOWZfZWpmSmVHU0FBQWc5bUpTZTF2ZkN4enhhTTY4ZkxS?oc=5",
-          "source": "Google News / Sohu",
-          "published_at": "2026-12-04T03:40:26Z",
-          "fetched_at": "2026-12-04T08:06:47Z",
-          "ticker": "512480.SS",
-          "source_tier": "aggregator"
-        }
-      ],
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "fetched_at": "2026-12-07T08:01:55Z",
+      "items": [],
       "source_statuses": [
         {
           "source": "Yahoo Finance",
@@ -179,8 +168,8 @@
         },
         {
           "source": "Google News RSS",
-          "status": "ok",
-          "item_count": 1
+          "status": "failed",
+          "item_count": 0
         },
         {
           "source": "SEC EDGAR",
@@ -192,112 +181,102 @@
   },
   "items": [
     {
-      "title": "Cue Energy Stock And 2 Other Australian Energy Stocks To Own",
+      "title": "Commvault Systems and eToro have been highlighted as Zacks Bull and Bear of the Day",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/cue-energy-stock-2-other-071352079.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-04T07:13:52Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "3 Canadian Renewable Energy Stocks With At Least 0 Revenue",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/3-canadian-renewable-energy-stocks-071308084.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-04T07:13:08Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Citi says risks tilt to upside for European stocks, sets 2027 target",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/citi-says-risks-tilt-upside-070342627.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-04T07:03:42Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-etoro-highlighted-zacks-064300952.html",
       "source": "Zacks",
-      "published_at": "2026-12-04T06:51:00Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "published_at": "2026-12-07T06:43:00Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
       "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055839508.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-062516667.html",
       "source": "Benzinga Prediction Markets",
-      "published_at": "2026-12-04T05:58:39Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "published_at": "2026-12-07T06:25:16Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
+      "title": "Best Income Stocks to Buy for December 7th",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-20-mth-high-ahead-054038614.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-04T05:40:38Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-060700953.html",
+      "source": "Zacks",
+      "published_at": "2026-12-07T06:07:00Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+      "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-invest-buys-053301570.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-04T05:33:01Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+      "source": "Reuters",
+      "published_at": "2026-12-07T05:15:46Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Top 3 Australian Rare Earth Stocks To Watch In December 2026",
+      "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-australian-rare-earth-051846344.html",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-giant-just-wrote-050000216.html",
+      "source": "BeInCrypto",
+      "published_at": "2026-12-07T05:00:00Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
+      "summary": "",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html",
+      "source": "Investor's Business Daily",
+      "published_at": "2026-12-07T04:09:17Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Morgan Stanley resets Bank of America stock price target",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-resets-bank-america-024700674.html",
+      "source": "TheStreet",
+      "published_at": "2026-12-07T02:47:00Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-04T05:18:46Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "published_at": "2026-12-07T02:07:35Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+      "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-sees-robotics-demand-051229425.html",
-      "source": "MarketBeat",
-      "published_at": "2026-12-04T05:12:29Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/learned-bad-lessons-him-bill-011700792.html",
+      "source": "24/7 Wall St.",
+      "published_at": "2026-12-07T01:17:00Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "半导体ETF国联安：12月3日融资买入5358.36万元，融资融券余额5.1亿元",
-      "summary": "半导体ETF国联安：12月3日融资买入5358.36万元，融资融券余额5.1亿元 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjNaRlA0T2ZWeDFsckJLYlYyci1KcGp1VEFZODRXdXBWRFpoMGhyT0NESERPdVQ0Z2dQdFVvMnlnT05seEZTYmlodmJhMG5WQ3VES2xHT0ZjdE5adjBVWFVXekxCSVVVOWZfZWpmSmVHU0FBQWc5bUpTZTF2ZkN4enhhTTY4ZkxS?oc=5",
-      "source": "Google News / Sohu",
-      "published_at": "2026-12-04T03:40:26Z",
-      "fetched_at": "2026-12-04T08:06:47Z",
-      "ticker": "512480.SS",
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil set for strongest weekly gain since October as Hormuz tensions persist",
+      "title": "Gold prices retreat as investors weigh Fed tightening outlook",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-set-strongest-weekly-gain-032547806.html",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html",
       "source": "Investing.com",
-      "published_at": "2026-12-04T03:25:47Z",
-      "fetched_at": "2026-12-04T08:06:43Z",
+      "published_at": "2026-12-07T01:15:03Z",
+      "fetched_at": "2026-12-07T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
