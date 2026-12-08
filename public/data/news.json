@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "partial",
-  "generated_at": "2026-12-07T16:01:49+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-08T16:01:30+08:00",
+  "trade_date": "2026-12-08",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-11-30",
-    "end_date": "2026-12-07",
-    "fetched_at": "2026-12-07T08:01:51Z",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-08",
+    "fetched_at": "2026-12-08T08:01:30Z",
     "items": [
       {
-        "title": "Commvault Systems and eToro have been highlighted as Zacks Bull and Bear of the Day",
+        "title": "Taiwan urged to deepen energy ties with Australia, New Zealand",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-etoro-highlighted-zacks-064300952.html",
-        "source": "Zacks",
-        "published_at": "2026-12-07T06:43:00Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
+        "url": "https://finance.yahoo.com/energy/articles/taiwan-urged-deepen-energy-ties-073618128.html",
+        "source": "IntelliNews",
+        "published_at": "2026-12-08T07:36:18Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus",
+        "summary": "",
+        "url": "https://finance.yahoo.com/technology/ai/articles/roblox-rblx-upgrade-puts-ai-070714550.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-08T07:07:14Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Vietnam oil and gas profits seen falling after strong 2026",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/vietnam-oil-gas-profits-seen-070611243.html",
+        "source": "IntelliNews",
+        "published_at": "2026-12-08T07:06:11Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+        "source": "Reuters",
+        "published_at": "2026-12-08T07:02:38Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
+        "source": "Reuters",
+        "published_at": "2026-12-08T06:49:39Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-062516667.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060126419.html",
         "source": "Benzinga Prediction Markets",
-        "published_at": "2026-12-07T06:25:16Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
+        "published_at": "2026-12-08T06:01:26Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Best Income Stocks to Buy for December 7th",
+        "title": "Great Bear Exploration And 2 Australian Uranium Stocks To Watch",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-060700953.html",
-        "source": "Zacks",
-        "published_at": "2026-12-07T06:07:00Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
-        "source": "Reuters",
-        "published_at": "2026-12-07T05:15:46Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-giant-just-wrote-050000216.html",
-        "source": "BeInCrypto",
-        "published_at": "2026-12-07T05:00:00Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-        "summary": "",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html",
-        "source": "Investor's Business Daily",
-        "published_at": "2026-12-07T04:09:17Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Morgan Stanley resets Bank of America stock price target",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-resets-bank-america-024700674.html",
-        "source": "TheStreet",
-        "published_at": "2026-12-07T02:47:00Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html",
+        "url": "https://finance.yahoo.com/energy/articles/great-bear-exploration-2-australian-051751523.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-07T02:07:35Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
+        "published_at": "2026-12-08T05:17:51Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+        "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/learned-bad-lessons-him-bill-011700792.html",
-        "source": "24/7 Wall St.",
-        "published_at": "2026-12-07T01:17:00Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-08T05:10:09Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Gold prices retreat as investors weigh Fed tightening outlook",
+        "title": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-firms-043520175.html",
         "source": "Investing.com",
-        "published_at": "2026-12-07T01:15:03Z",
-        "fetched_at": "2026-12-07T08:01:51Z",
+        "published_at": "2026-12-08T04:35:20Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html",
+        "source": "CryptoProwl",
+        "published_at": "2026-12-08T04:10:00Z",
+        "fetched_at": "2026-12-08T08:01:30Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,7 +116,7 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 50
+        "item_count": 47
       },
       {
         "source": "Federal Reserve",
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "fetched_at": "2026-12-07T08:01:52Z",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "fetched_at": "2026-12-08T08:01:32Z",
       "items": [],
       "source_statuses": [
         {
@@ -156,9 +156,9 @@
       "status": "partial_empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "fetched_at": "2026-12-07T08:01:55Z",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "fetched_at": "2026-12-08T08:01:35Z",
       "items": [],
       "source_statuses": [
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "Commvault Systems and eToro have been highlighted as Zacks Bull and Bear of the Day",
+      "title": "Taiwan urged to deepen energy ties with Australia, New Zealand",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-etoro-highlighted-zacks-064300952.html",
-      "source": "Zacks",
-      "published_at": "2026-12-07T06:43:00Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
+      "url": "https://finance.yahoo.com/energy/articles/taiwan-urged-deepen-energy-ties-073618128.html",
+      "source": "IntelliNews",
+      "published_at": "2026-12-08T07:36:18Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus",
+      "summary": "",
+      "url": "https://finance.yahoo.com/technology/ai/articles/roblox-rblx-upgrade-puts-ai-070714550.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-08T07:07:14Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Vietnam oil and gas profits seen falling after strong 2026",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/vietnam-oil-gas-profits-seen-070611243.html",
+      "source": "IntelliNews",
+      "published_at": "2026-12-08T07:06:11Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+      "source": "Reuters",
+      "published_at": "2026-12-08T07:02:38Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
+      "source": "Reuters",
+      "published_at": "2026-12-08T06:49:39Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
       "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-062516667.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060126419.html",
       "source": "Benzinga Prediction Markets",
-      "published_at": "2026-12-07T06:25:16Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
+      "published_at": "2026-12-08T06:01:26Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Best Income Stocks to Buy for December 7th",
+      "title": "Great Bear Exploration And 2 Australian Uranium Stocks To Watch",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-060700953.html",
-      "source": "Zacks",
-      "published_at": "2026-12-07T06:07:00Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
-      "source": "Reuters",
-      "published_at": "2026-12-07T05:15:46Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-giant-just-wrote-050000216.html",
-      "source": "BeInCrypto",
-      "published_at": "2026-12-07T05:00:00Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-      "summary": "",
-      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html",
-      "source": "Investor's Business Daily",
-      "published_at": "2026-12-07T04:09:17Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Morgan Stanley resets Bank of America stock price target",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-resets-bank-america-024700674.html",
-      "source": "TheStreet",
-      "published_at": "2026-12-07T02:47:00Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html",
+      "url": "https://finance.yahoo.com/energy/articles/great-bear-exploration-2-australian-051751523.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-07T02:07:35Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
+      "published_at": "2026-12-08T05:17:51Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+      "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/learned-bad-lessons-him-bill-011700792.html",
-      "source": "24/7 Wall St.",
-      "published_at": "2026-12-07T01:17:00Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-08T05:10:09Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Gold prices retreat as investors weigh Fed tightening outlook",
+      "title": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-firms-043520175.html",
       "source": "Investing.com",
-      "published_at": "2026-12-07T01:15:03Z",
-      "fetched_at": "2026-12-07T08:01:51Z",
+      "published_at": "2026-12-08T04:35:20Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html",
+      "source": "CryptoProwl",
+      "published_at": "2026-12-08T04:10:00Z",
+      "fetched_at": "2026-12-08T08:01:30Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
