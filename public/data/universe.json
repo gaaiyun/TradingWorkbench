@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T19:41:51.815Z",
+  "generatedAt": "2026-12-08T00:29:07.408Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "eastmoney-clist",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-04T19:41:51.815Z"
+      "asOf": "2026-12-08T00:29:07.408Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-04T19:41:51.815Z"
+      "asOf": "2026-12-08T00:29:07.408Z"
     }
   ],
   "instruments": [
@@ -33847,7 +33847,7 @@
       "exchange": "SZ",
       "instrumentType": "stock",
       "industry": "专用设备",
-      "listDate": null,
+      "listDate": "2026-12-08",
       "source": "eastmoney-clist",
       "coverage": "current_listed_best_effort"
     },
@@ -37813,7 +37813,7 @@
     },
     {
       "symbol": "600377.SS",
-      "name": "宁沪高速",
+      "name": "XD宁沪高",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -40981,7 +40981,7 @@
     },
     {
       "symbol": "600710.SS",
-      "name": "XD苏美达",
+      "name": "苏美达",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41586,7 +41586,7 @@
     },
     {
       "symbol": "600765.SS",
-      "name": "中航重机",
+      "name": "XD中航重",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -44325,7 +44325,7 @@
     },
     {
       "symbol": "601123.SS",
-      "name": "XD马矿股",
+      "name": "马矿股份",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -48769,7 +48769,7 @@
     },
     {
       "symbol": "603270.SS",
-      "name": "XD金帝股",
+      "name": "金帝股份",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -49495,7 +49495,7 @@
     },
     {
       "symbol": "603350.SS",
-      "name": "安乃达",
+      "name": "XD安乃达",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -52212,7 +52212,7 @@
     },
     {
       "symbol": "603856.SS",
-      "name": "东宏股份",
+      "name": "XD东宏股",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -56513,7 +56513,7 @@
     },
     {
       "symbol": "688213.SS",
-      "name": "XD思特威-W",
+      "name": "思特威-W",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
