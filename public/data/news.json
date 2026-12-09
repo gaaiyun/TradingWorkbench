@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "partial",
-  "generated_at": "2026-12-08T16:01:30+08:00",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09T16:01:46+08:00",
+  "trade_date": "2026-12-09",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-01",
-    "end_date": "2026-12-08",
-    "fetched_at": "2026-12-08T08:01:30Z",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "fetched_at": "2026-12-09T08:01:47Z",
     "items": [
       {
-        "title": "Taiwan urged to deepen energy ties with Australia, New Zealand",
+        "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/taiwan-urged-deepen-energy-ties-073618128.html",
-        "source": "IntelliNews",
-        "published_at": "2026-12-08T07:36:18Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus",
-        "summary": "",
-        "url": "https://finance.yahoo.com/technology/ai/articles/roblox-rblx-upgrade-puts-ai-070714550.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-08T07:07:14Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Vietnam oil and gas profits seen falling after strong 2026",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/vietnam-oil-gas-profits-seen-070611243.html",
-        "source": "IntelliNews",
-        "published_at": "2026-12-08T07:06:11Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html",
         "source": "Reuters",
-        "published_at": "2026-12-08T07:02:38Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
+        "published_at": "2026-12-09T07:16:08Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+        "title": "Texas Capital Bancshares And 2 More Undervalued Stocks To Watch",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
-        "source": "Reuters",
-        "published_at": "2026-12-08T06:49:39Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060126419.html",
-        "source": "Benzinga Prediction Markets",
-        "published_at": "2026-12-08T06:01:26Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Great Bear Exploration And 2 Australian Uranium Stocks To Watch",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/great-bear-exploration-2-australian-051751523.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/texas-capital-bancshares-2-more-071122292.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-08T05:17:51Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
+        "published_at": "2026-12-09T07:11:22Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+        "title": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-08T05:10:09Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
+        "url": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-gulf-oil-070000706.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-09T07:00:00Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
+        "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-firms-043520175.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-08T04:35:20Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-09T06:19:16Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
+        "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html",
-        "source": "CryptoProwl",
-        "published_at": "2026-12-08T04:10:00Z",
-        "fetched_at": "2026-12-08T08:01:30Z",
+        "url": "https://finance.yahoo.com/energy/articles/brent-climbs-back-above-90-060000514.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-09T06:00:00Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-ark-keeps-buying-053314774.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-09T05:33:14Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-d-wave-052002409.html",
+        "source": "Motley Fool",
+        "published_at": "2026-12-09T05:20:02Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-09T05:00:00Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Zacks Investment Ideas feature highlights: IonQ, D-Wave and Rigetti",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-045900188.html",
+        "source": "Zacks",
+        "published_at": "2026-12-09T04:59:00Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+        "summary": "",
+        "url": "https://finance.yahoo.com/m/6697e110-ce21-356d-8be2-ecc67dd5ea93/morgan-stanley-trims-oil.html",
+        "source": "The Wall Street Journal",
+        "published_at": "2026-12-09T04:51:00Z",
+        "fetched_at": "2026-12-09T08:01:47Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,49 +116,23 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 47
+        "item_count": 49
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 2
+        "item_count": 1
       }
     ]
   },
   "tickers": {
     "515880.SS": {
-      "status": "empty",
-      "query_type": "ticker",
-      "ticker": "515880.SS",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "fetched_at": "2026-12-08T08:01:32Z",
-      "items": [],
-      "source_statuses": [
-        {
-          "source": "Yahoo Finance",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "Google News RSS",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "SEC EDGAR",
-          "status": "empty",
-          "item_count": 0
-        }
-      ]
-    },
-    "512480.SS": {
       "status": "partial_empty",
       "query_type": "ticker",
-      "ticker": "512480.SS",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "fetched_at": "2026-12-08T08:01:35Z",
+      "ticker": "515880.SS",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "fetched_at": "2026-12-09T08:01:48Z",
       "items": [],
       "source_statuses": [
         {
@@ -177,106 +151,132 @@
           "item_count": 0
         }
       ]
+    },
+    "512480.SS": {
+      "status": "empty",
+      "query_type": "ticker",
+      "ticker": "512480.SS",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "fetched_at": "2026-12-09T08:01:51Z",
+      "items": [],
+      "source_statuses": [
+        {
+          "source": "Yahoo Finance",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "Google News RSS",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "SEC EDGAR",
+          "status": "empty",
+          "item_count": 0
+        }
+      ]
     }
   },
   "items": [
     {
-      "title": "Taiwan urged to deepen energy ties with Australia, New Zealand",
+      "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/taiwan-urged-deepen-energy-ties-073618128.html",
-      "source": "IntelliNews",
-      "published_at": "2026-12-08T07:36:18Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus",
-      "summary": "",
-      "url": "https://finance.yahoo.com/technology/ai/articles/roblox-rblx-upgrade-puts-ai-070714550.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-08T07:07:14Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Vietnam oil and gas profits seen falling after strong 2026",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/vietnam-oil-gas-profits-seen-070611243.html",
-      "source": "IntelliNews",
-      "published_at": "2026-12-08T07:06:11Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html",
       "source": "Reuters",
-      "published_at": "2026-12-08T07:02:38Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
+      "published_at": "2026-12-09T07:16:08Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+      "title": "Texas Capital Bancshares And 2 More Undervalued Stocks To Watch",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
-      "source": "Reuters",
-      "published_at": "2026-12-08T06:49:39Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060126419.html",
-      "source": "Benzinga Prediction Markets",
-      "published_at": "2026-12-08T06:01:26Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Great Bear Exploration And 2 Australian Uranium Stocks To Watch",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/great-bear-exploration-2-australian-051751523.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/texas-capital-bancshares-2-more-071122292.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-08T05:17:51Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
+      "published_at": "2026-12-09T07:11:22Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+      "title": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-08T05:10:09Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
+      "url": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-gulf-oil-070000706.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-09T07:00:00Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
+      "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-firms-043520175.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-08T04:35:20Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-09T06:19:16Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
+      "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html",
-      "source": "CryptoProwl",
-      "published_at": "2026-12-08T04:10:00Z",
-      "fetched_at": "2026-12-08T08:01:30Z",
+      "url": "https://finance.yahoo.com/energy/articles/brent-climbs-back-above-90-060000514.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-09T06:00:00Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-ark-keeps-buying-053314774.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-09T05:33:14Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-d-wave-052002409.html",
+      "source": "Motley Fool",
+      "published_at": "2026-12-09T05:20:02Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-09T05:00:00Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Zacks Investment Ideas feature highlights: IonQ, D-Wave and Rigetti",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-045900188.html",
+      "source": "Zacks",
+      "published_at": "2026-12-09T04:59:00Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+      "summary": "",
+      "url": "https://finance.yahoo.com/m/6697e110-ce21-356d-8be2-ecc67dd5ea93/morgan-stanley-trims-oil.html",
+      "source": "The Wall Street Journal",
+      "published_at": "2026-12-09T04:51:00Z",
+      "fetched_at": "2026-12-09T08:01:47Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
