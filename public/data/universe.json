@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T22:20:54.839Z",
+  "generatedAt": "2026-12-10T01:27:51.618Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-08T22:20:54.839Z"
+      "asOf": "2026-12-10T01:27:51.618Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-08T22:20:54.839Z"
+      "asOf": "2026-12-10T01:27:51.618Z"
     }
   ],
   "instruments": [
@@ -31741,7 +31741,7 @@
     },
     {
       "symbol": "301661.SZ",
-      "name": "N猎奇",
+      "name": "C猎奇",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -35217,7 +35217,7 @@
     },
     {
       "symbol": "600388.SS",
-      "name": "XD紫金龙",
+      "name": "紫金龙净",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -36009,7 +36009,7 @@
     },
     {
       "symbol": "600502.SS",
-      "name": "XD安徽建",
+      "name": "安徽建工",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41322,7 +41322,7 @@
     },
     {
       "symbol": "601336.SS",
-      "name": "新华保险",
+      "name": "XD新华保",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -42213,7 +42213,7 @@
     },
     {
       "symbol": "601860.SS",
-      "name": "紫金银行",
+      "name": "XD紫金银",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -43709,7 +43709,7 @@
     },
     {
       "symbol": "603101.SS",
-      "name": "汇嘉时代",
+      "name": "XD汇嘉时",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -48131,7 +48131,7 @@
     },
     {
       "symbol": "603778.SS",
-      "name": "国晟科技",
+      "name": "ST国晟",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -51365,7 +51365,7 @@
     },
     {
       "symbol": "688067.SS",
-      "name": "XD爱威科",
+      "name": "爱威科技",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -57514,7 +57514,7 @@
     },
     {
       "symbol": "688845.SS",
-      "name": "C傲拓",
+      "name": "傲拓科技",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -58196,7 +58196,7 @@
     },
     {
       "symbol": "920082.BJ",
-      "name": "XD方正阀",
+      "name": "方正阀门",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -58592,7 +58592,7 @@
     },
     {
       "symbol": "920138.BJ",
-      "name": "杰理科技",
+      "name": "XD杰理科",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
