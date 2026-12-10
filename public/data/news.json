@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "partial",
-  "generated_at": "2026-12-09T16:01:46+08:00",
-  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-10T16:01:44+08:00",
+  "trade_date": "2026-12-10",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-09",
-    "fetched_at": "2026-12-09T08:01:47Z",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-10",
+    "fetched_at": "2026-12-10T08:01:45Z",
     "items": [
       {
-        "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
+        "title": "Oil little changed as growth in supply caps prices",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html",
         "source": "Reuters",
-        "published_at": "2026-12-09T07:16:08Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "published_at": "2026-12-10T07:32:23Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Texas Capital Bancshares And 2 More Undervalued Stocks To Watch",
+        "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher As Traders Eye US CPI",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/texas-capital-bancshares-2-more-071122292.html",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-071406832.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-09T07:11:22Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "published_at": "2026-12-10T07:14:06Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
+        "title": "Valeura Announces 2027 Guidance",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-gulf-oil-070000706.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-09T07:00:00Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "url": "https://finance.yahoo.com/energy/articles/valeura-announces-2027-guidance-070000754.html",
+        "source": "GlobeNewswire",
+        "published_at": "2026-12-10T07:00:00Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
+        "title": "India equity fund flows slump to 42-month low as November rally spurs profit taking",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-09T06:19:16Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/india-equity-fund-investments-hit-055945797.html",
+        "source": "Reuters",
+        "published_at": "2026-12-10T06:44:29Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+        "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/brent-climbs-back-above-90-060000514.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-09T06:00:00Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html",
+        "source": "Barrons.com",
+        "published_at": "2026-12-10T06:28:00Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
+        "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-ark-keeps-buying-053314774.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-09T05:33:14Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "url": "https://finance.yahoo.com/economy/policy/articles/japans-wholesale-inflation-accelerates-cements-004517595.html",
+        "source": "Reuters",
+        "published_at": "2026-12-10T06:16:27Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One",
+        "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-d-wave-052002409.html",
-        "source": "Motley Fool",
-        "published_at": "2026-12-09T05:20:02Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-09T05:00:00Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Zacks Investment Ideas feature highlights: IonQ, D-Wave and Rigetti",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-045900188.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html",
         "source": "Zacks",
-        "published_at": "2026-12-09T04:59:00Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "published_at": "2026-12-10T05:40:00Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+        "title": "Honda Motor Names New Chief",
         "summary": "",
-        "url": "https://finance.yahoo.com/m/6697e110-ce21-356d-8be2-ecc67dd5ea93/morgan-stanley-trims-oil.html",
+        "url": "https://finance.yahoo.com/m/63cff808-a657-33b9-9157-73b1de4489a2/honda-motor-names-new-chief.html",
         "source": "The Wall Street Journal",
-        "published_at": "2026-12-09T04:51:00Z",
-        "fetched_at": "2026-12-09T08:01:47Z",
+        "published_at": "2026-12-10T04:29:00Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case",
+        "summary": "",
+        "url": "https://finance.yahoo.com/m/68ef132e-4cef-3459-b2ba-14bd4855aa82/nomura-sees-kospi-at.html",
+        "source": "The Wall Street Journal",
+        "published_at": "2026-12-10T03:39:00Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-10T03:19:58Z",
+        "fetched_at": "2026-12-10T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -121,18 +121,44 @@
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 1
+        "item_count": 3
       }
     ]
   },
   "tickers": {
     "515880.SS": {
-      "status": "partial_empty",
+      "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "fetched_at": "2026-12-09T08:01:48Z",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "fetched_at": "2026-12-10T08:01:46Z",
+      "items": [],
+      "source_statuses": [
+        {
+          "source": "Yahoo Finance",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "Google News RSS",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "SEC EDGAR",
+          "status": "empty",
+          "item_count": 0
+        }
+      ]
+    },
+    "512480.SS": {
+      "status": "partial_empty",
+      "query_type": "ticker",
+      "ticker": "512480.SS",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "fetched_at": "2026-12-10T08:01:49Z",
       "items": [],
       "source_statuses": [
         {
@@ -151,132 +177,106 @@
           "item_count": 0
         }
       ]
-    },
-    "512480.SS": {
-      "status": "empty",
-      "query_type": "ticker",
-      "ticker": "512480.SS",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "fetched_at": "2026-12-09T08:01:51Z",
-      "items": [],
-      "source_statuses": [
-        {
-          "source": "Yahoo Finance",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "Google News RSS",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "SEC EDGAR",
-          "status": "empty",
-          "item_count": 0
-        }
-      ]
     }
   },
   "items": [
     {
-      "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
+      "title": "Oil little changed as growth in supply caps prices",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html",
       "source": "Reuters",
-      "published_at": "2026-12-09T07:16:08Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "published_at": "2026-12-10T07:32:23Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Texas Capital Bancshares And 2 More Undervalued Stocks To Watch",
+      "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher As Traders Eye US CPI",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/texas-capital-bancshares-2-more-071122292.html",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-071406832.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-09T07:11:22Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "published_at": "2026-12-10T07:14:06Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
+      "title": "Valeura Announces 2027 Guidance",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/goldman-sachs-sees-gulf-oil-070000706.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-09T07:00:00Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "url": "https://finance.yahoo.com/energy/articles/valeura-announces-2027-guidance-070000754.html",
+      "source": "GlobeNewswire",
+      "published_at": "2026-12-10T07:00:00Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
+      "title": "India equity fund flows slump to 42-month low as November rally spurs profit taking",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-09T06:19:16Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/india-equity-fund-investments-hit-055945797.html",
+      "source": "Reuters",
+      "published_at": "2026-12-10T06:44:29Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+      "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/brent-climbs-back-above-90-060000514.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-09T06:00:00Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html",
+      "source": "Barrons.com",
+      "published_at": "2026-12-10T06:28:00Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
+      "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-ark-keeps-buying-053314774.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-09T05:33:14Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japans-wholesale-inflation-accelerates-cements-004517595.html",
+      "source": "Reuters",
+      "published_at": "2026-12-10T06:16:27Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One",
+      "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-d-wave-052002409.html",
-      "source": "Motley Fool",
-      "published_at": "2026-12-09T05:20:02Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-09T05:00:00Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Zacks Investment Ideas feature highlights: IonQ, D-Wave and Rigetti",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-045900188.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html",
       "source": "Zacks",
-      "published_at": "2026-12-09T04:59:00Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "published_at": "2026-12-10T05:40:00Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+      "title": "Honda Motor Names New Chief",
       "summary": "",
-      "url": "https://finance.yahoo.com/m/6697e110-ce21-356d-8be2-ecc67dd5ea93/morgan-stanley-trims-oil.html",
+      "url": "https://finance.yahoo.com/m/63cff808-a657-33b9-9157-73b1de4489a2/honda-motor-names-new-chief.html",
       "source": "The Wall Street Journal",
-      "published_at": "2026-12-09T04:51:00Z",
-      "fetched_at": "2026-12-09T08:01:47Z",
+      "published_at": "2026-12-10T04:29:00Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case",
+      "summary": "",
+      "url": "https://finance.yahoo.com/m/68ef132e-4cef-3459-b2ba-14bd4855aa82/nomura-sees-kospi-at.html",
+      "source": "The Wall Street Journal",
+      "published_at": "2026-12-10T03:39:00Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-10T03:19:58Z",
+      "fetched_at": "2026-12-10T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
