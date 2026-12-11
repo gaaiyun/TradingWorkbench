@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "partial",
-  "generated_at": "2026-12-10T16:01:44+08:00",
-  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-11T16:01:40+08:00",
+  "trade_date": "2026-12-11",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-10",
-    "fetched_at": "2026-12-10T08:01:45Z",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-11",
+    "fetched_at": "2026-12-11T08:01:40Z",
     "items": [
       {
-        "title": "Oil little changed as growth in supply caps prices",
+        "title": "New Ten-Year Agreement to Keep Royal Air Force Typhoons Mission Ready",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html",
-        "source": "Reuters",
-        "published_at": "2026-12-10T07:32:23Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher As Traders Eye US CPI",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-071406832.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-10T07:14:06Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Valeura Announces 2027 Guidance",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/valeura-announces-2027-guidance-070000754.html",
+        "url": "https://finance.yahoo.com/economy/policy/articles/ten-agreement-keep-royal-air-072500411.html",
         "source": "GlobeNewswire",
-        "published_at": "2026-12-10T07:00:00Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
+        "published_at": "2026-12-11T07:25:00Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "India equity fund flows slump to 42-month low as November rally spurs profit taking",
+        "title": "Further sell-off in tech stocks as anxiety grows over the future of AI",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/india-equity-fund-investments-hit-055945797.html",
-        "source": "Reuters",
-        "published_at": "2026-12-10T06:44:29Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/further-sell-off-tech-stocks-071853890.html",
+        "source": "Euronews",
+        "published_at": "2026-12-11T07:18:53Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+        "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
         "summary": "",
-        "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html",
-        "source": "Barrons.com",
-        "published_at": "2026-12-10T06:28:00Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
-        "summary": "",
-        "url": "https://finance.yahoo.com/economy/policy/articles/japans-wholesale-inflation-accelerates-cements-004517595.html",
-        "source": "Reuters",
-        "published_at": "2026-12-10T06:16:27Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html",
+        "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-formfactor-062400478.html",
         "source": "Zacks",
-        "published_at": "2026-12-10T05:40:00Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
+        "published_at": "2026-12-11T06:24:00Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Honda Motor Names New Chief",
+        "title": "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
         "summary": "",
-        "url": "https://finance.yahoo.com/m/63cff808-a657-33b9-9157-73b1de4489a2/honda-motor-names-new-chief.html",
-        "source": "The Wall Street Journal",
-        "published_at": "2026-12-10T04:29:00Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/silver-gets-back-january-high-060102512.html",
+        "source": "Motley Fool",
+        "published_at": "2026-12-11T06:01:02Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case",
+        "title": "The CPI report just showed how critical the Iran war is to inflation",
         "summary": "",
-        "url": "https://finance.yahoo.com/m/68ef132e-4cef-3459-b2ba-14bd4855aa82/nomura-sees-kospi-at.html",
-        "source": "The Wall Street Journal",
-        "published_at": "2026-12-10T03:39:00Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
+        "url": "https://finance.yahoo.com/economy/article/the-cpi-report-just-showed-how-critical-the-iran-war-is-to-inflation-191558434.html",
+        "source": "Yahoo Finance",
+        "published_at": "2026-12-11T05:02:15Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+        "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-10T03:19:58Z",
-        "fetched_at": "2026-12-10T08:01:45Z",
+        "url": "https://finance.yahoo.com/markets/article/oil-and-gas-industry-reaps-1-trillion-windfall-from-iran-war-wood-mackenzie-says-192447514.html",
+        "source": "Yahoo Finance",
+        "published_at": "2026-12-11T05:02:01Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Gold vs silver outlook: which metal has the better 2027 setup",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-silver-outlook-metal-045043751.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-11T04:50:43Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Asian shares sink after inflation report sends US stocks tumbling",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-sink-inflation-report-044126250.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-11T04:41:26Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "‘The Y2K Analogy Is Probably Appropriate,’ IBM CEO Arvind Krishna Just Said of the Encryption Scare. Here’s What the Y2K Rush Did to a 62-Year-Old’s $100,000 of IBM Stock",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/y2k-analogy-probably-appropriate-ibm-031300174.html",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-11T03:13:00Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Here is What Investors Need to Know About Walmart (WMT) Heading into 2027",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-know-walmart-wmt-heading-025715247.html",
+        "source": "Insider Monkey",
+        "published_at": "2026-12-11T02:57:15Z",
+        "fetched_at": "2026-12-11T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,49 +116,23 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 49
+        "item_count": 50
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 3
+        "item_count": 4
       }
     ]
   },
   "tickers": {
     "515880.SS": {
-      "status": "empty",
-      "query_type": "ticker",
-      "ticker": "515880.SS",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "fetched_at": "2026-12-10T08:01:46Z",
-      "items": [],
-      "source_statuses": [
-        {
-          "source": "Yahoo Finance",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "Google News RSS",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "SEC EDGAR",
-          "status": "empty",
-          "item_count": 0
-        }
-      ]
-    },
-    "512480.SS": {
       "status": "partial_empty",
       "query_type": "ticker",
-      "ticker": "512480.SS",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "fetched_at": "2026-12-10T08:01:49Z",
+      "ticker": "515880.SS",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "fetched_at": "2026-12-11T08:01:42Z",
       "items": [],
       "source_statuses": [
         {
@@ -177,106 +151,132 @@
           "item_count": 0
         }
       ]
+    },
+    "512480.SS": {
+      "status": "empty",
+      "query_type": "ticker",
+      "ticker": "512480.SS",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "fetched_at": "2026-12-11T08:01:46Z",
+      "items": [],
+      "source_statuses": [
+        {
+          "source": "Yahoo Finance",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "Google News RSS",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "SEC EDGAR",
+          "status": "empty",
+          "item_count": 0
+        }
+      ]
     }
   },
   "items": [
     {
-      "title": "Oil little changed as growth in supply caps prices",
+      "title": "New Ten-Year Agreement to Keep Royal Air Force Typhoons Mission Ready",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html",
-      "source": "Reuters",
-      "published_at": "2026-12-10T07:32:23Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher As Traders Eye US CPI",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-071406832.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-10T07:14:06Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Valeura Announces 2027 Guidance",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/valeura-announces-2027-guidance-070000754.html",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ten-agreement-keep-royal-air-072500411.html",
       "source": "GlobeNewswire",
-      "published_at": "2026-12-10T07:00:00Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
+      "published_at": "2026-12-11T07:25:00Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "India equity fund flows slump to 42-month low as November rally spurs profit taking",
+      "title": "Further sell-off in tech stocks as anxiety grows over the future of AI",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/india-equity-fund-investments-hit-055945797.html",
-      "source": "Reuters",
-      "published_at": "2026-12-10T06:44:29Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/further-sell-off-tech-stocks-071853890.html",
+      "source": "Euronews",
+      "published_at": "2026-12-11T07:18:53Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+      "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
       "summary": "",
-      "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html",
-      "source": "Barrons.com",
-      "published_at": "2026-12-10T06:28:00Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
-      "summary": "",
-      "url": "https://finance.yahoo.com/economy/policy/articles/japans-wholesale-inflation-accelerates-cements-004517595.html",
-      "source": "Reuters",
-      "published_at": "2026-12-10T06:16:27Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html",
+      "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-formfactor-062400478.html",
       "source": "Zacks",
-      "published_at": "2026-12-10T05:40:00Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
+      "published_at": "2026-12-11T06:24:00Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Honda Motor Names New Chief",
+      "title": "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
       "summary": "",
-      "url": "https://finance.yahoo.com/m/63cff808-a657-33b9-9157-73b1de4489a2/honda-motor-names-new-chief.html",
-      "source": "The Wall Street Journal",
-      "published_at": "2026-12-10T04:29:00Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-gets-back-january-high-060102512.html",
+      "source": "Motley Fool",
+      "published_at": "2026-12-11T06:01:02Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case",
+      "title": "The CPI report just showed how critical the Iran war is to inflation",
       "summary": "",
-      "url": "https://finance.yahoo.com/m/68ef132e-4cef-3459-b2ba-14bd4855aa82/nomura-sees-kospi-at.html",
-      "source": "The Wall Street Journal",
-      "published_at": "2026-12-10T03:39:00Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
+      "url": "https://finance.yahoo.com/economy/article/the-cpi-report-just-showed-how-critical-the-iran-war-is-to-inflation-191558434.html",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-11T05:02:15Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+      "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-10T03:19:58Z",
-      "fetched_at": "2026-12-10T08:01:45Z",
+      "url": "https://finance.yahoo.com/markets/article/oil-and-gas-industry-reaps-1-trillion-windfall-from-iran-war-wood-mackenzie-says-192447514.html",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-11T05:02:01Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Gold vs silver outlook: which metal has the better 2027 setup",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-silver-outlook-metal-045043751.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-11T04:50:43Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Asian shares sink after inflation report sends US stocks tumbling",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-sink-inflation-report-044126250.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-11T04:41:26Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "‘The Y2K Analogy Is Probably Appropriate,’ IBM CEO Arvind Krishna Just Said of the Encryption Scare. Here’s What the Y2K Rush Did to a 62-Year-Old’s $100,000 of IBM Stock",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/y2k-analogy-probably-appropriate-ibm-031300174.html",
+      "source": "24/7 Wall St.",
+      "published_at": "2026-12-11T03:13:00Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Here is What Investors Need to Know About Walmart (WMT) Heading into 2027",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-know-walmart-wmt-heading-025715247.html",
+      "source": "Insider Monkey",
+      "published_at": "2026-12-11T02:57:15Z",
+      "fetched_at": "2026-12-11T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
