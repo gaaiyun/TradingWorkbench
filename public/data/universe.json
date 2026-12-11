@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T01:27:51.618Z",
+  "generatedAt": "2026-12-11T04:21:37.738Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-10T01:27:51.618Z"
+      "asOf": "2026-12-11T04:21:37.738Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-10T01:27:51.618Z"
+      "asOf": "2026-12-11T04:21:37.738Z"
     }
   ],
   "instruments": [
@@ -38176,7 +38176,7 @@
     },
     {
       "symbol": "600742.SS",
-      "name": "富维股份",
+      "name": "XD富维股",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -38946,7 +38946,7 @@
     },
     {
       "symbol": "600827.SS",
-      "name": "百联股份",
+      "name": "XD百联股",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -39595,7 +39595,7 @@
     },
     {
       "symbol": "600901.SS",
-      "name": "江苏金租",
+      "name": "XD江苏金",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -40849,7 +40849,7 @@
     },
     {
       "symbol": "601136.SS",
-      "name": "首创证券",
+      "name": "XD首创证",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41025,7 +41025,7 @@
     },
     {
       "symbol": "601188.SS",
-      "name": "龙江交通",
+      "name": "XD龙江交",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41289,7 +41289,7 @@
     },
     {
       "symbol": "601328.SS",
-      "name": "交通银行",
+      "name": "XD交通银",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41300,7 +41300,7 @@
     },
     {
       "symbol": "601330.SS",
-      "name": "绿色动力",
+      "name": "XD绿色动",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41322,7 +41322,7 @@
     },
     {
       "symbol": "601336.SS",
-      "name": "XD新华保",
+      "name": "新华保险",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41795,7 +41795,7 @@
     },
     {
       "symbol": "601658.SS",
-      "name": "邮储银行",
+      "name": "XD邮储银",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -42213,7 +42213,7 @@
     },
     {
       "symbol": "601860.SS",
-      "name": "XD紫金银",
+      "name": "紫金银行",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -42631,7 +42631,7 @@
     },
     {
       "symbol": "601988.SS",
-      "name": "中国银行",
+      "name": "XD中国银",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -43709,7 +43709,7 @@
     },
     {
       "symbol": "603101.SS",
-      "name": "XD汇嘉时",
+      "name": "汇嘉时代",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -45106,7 +45106,7 @@
     },
     {
       "symbol": "603268.SS",
-      "name": "松发股份",
+      "name": "恒力重工",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -54972,17 +54972,6 @@
       "coverage": "current_listed_best_effort"
     },
     {
-      "symbol": "688496.SS",
-      "name": "*ST清越",
-      "market": "CN",
-      "exchange": "SS",
-      "instrumentType": "stock",
-      "industry": null,
-      "listDate": null,
-      "source": "sina-market-center",
-      "coverage": "current_listed_best_effort"
-    },
-    {
       "symbol": "688498.SS",
       "name": "源杰科技",
       "market": "CN",
@@ -57789,7 +57778,7 @@
     },
     {
       "symbol": "920026.BJ",
-      "name": "卓兆点胶",
+      "name": "XD卓兆点",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -58437,6 +58426,17 @@
       "coverage": "current_listed_best_effort"
     },
     {
+      "symbol": "920113.BJ",
+      "name": "N邦泽",
+      "market": "CN",
+      "exchange": "BJ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
       "symbol": "920116.BJ",
       "name": "星图测控",
       "market": "CN",
@@ -58592,7 +58592,7 @@
     },
     {
       "symbol": "920138.BJ",
-      "name": "XD杰理科",
+      "name": "杰理科技",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
