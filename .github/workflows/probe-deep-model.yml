@@ -1,56 +1,87 @@
 name: probe-deep-model
 on: workflow_dispatch
-permissions: {}
+permissions:
+  contents: read
 jobs:
-  probe:
+  validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 150
+    env:
+      PYTHONIOENCODING: utf-8
+      TRADINGAGENTS_PROFILE_ID: ${{ inputs.profileId || '' }}
+      TRADINGAGENTS_SLOT_ID: ${{ inputs.slotId || '' }}
+      TRADINGAGENTS_SCHEDULED_FOR: ${{ inputs.scheduledFor || '' }}
+      TRADINGAGENTS_ANALYSTS: ${{ inputs.analysts || vars.TRADINGAGENTS_ANALYSTS || 'market,news,fundamentals' }}
+      TRADINGAGENTS_MAX_DEBATE_ROUNDS: ${{ inputs.researchDepth == 'deep' && '2' || '1' }}
+      TRADINGAGENTS_MAX_RISK_ROUNDS: ${{ inputs.researchDepth == 'deep' && '2' || '1' }}
+      # ── LLM 后端（仓库 Variables 可覆盖）─────────────────────────
+      TRADINGAGENTS_LLM_PROVIDER: ${{ vars.TRADINGAGENTS_LLM_PROVIDER || 'openai_compatible' }}
+      TRADINGAGENTS_DEEP_THINK_LLM: ${{ vars.TRADINGAGENTS_DEEP_THINK_LLM || 'grok-4.5' }}
+      TRADINGAGENTS_QUICK_THINK_LLM: ${{ vars.TRADINGAGENTS_QUICK_THINK_LLM || 'grok-4.5' }}
+      TRADINGAGENTS_LLM_BACKEND_URL: ${{ vars.TRADINGAGENTS_LLM_BACKEND_URL || 'https://sub.anzhiyu.com/v1' }}
+      TRADINGAGENTS_OPENAI_REASONING_EFFORT: ${{ vars.TRADINGAGENTS_OPENAI_REASONING_EFFORT || 'low' }}
+      # 备用模型可沿用主账户。启用时同时沿用主账户的 provider 和地址。
+      # key 单独放在下面 analysis 步骤的密钥块，不在此处。
+      TRADINGAGENTS_LLM_FALLBACK_PROVIDER: ${{ vars.TRADINGAGENTS_FALLBACK_USE_PRIMARY == 'true' && (vars.TRADINGAGENTS_LLM_PROVIDER || 'openai_compatible') || vars.TRADINGAGENTS_LLM_FALLBACK_PROVIDER || 'openai_compatible' }}
+      TRADINGAGENTS_LLM_FALLBACK_MODEL: ${{ vars.TRADINGAGENTS_LLM_FALLBACK_MODEL || 'gpt-5.4-mini' }}
+      TRADINGAGENTS_LLM_FALLBACK_BACKEND_URL: ${{ vars.TRADINGAGENTS_FALLBACK_USE_PRIMARY == 'true' && (vars.TRADINGAGENTS_LLM_BACKEND_URL || 'https://sub.anzhiyu.com/v1') || vars.TRADINGAGENTS_LLM_FALLBACK_BACKEND_URL || 'https://sub.anzhiyu.com/v1' }}
+      TRADINGAGENTS_OUTPUT_LANGUAGE: ${{ vars.TRADINGAGENTS_OUTPUT_LANGUAGE || '中文' }}
+      PAGES_URL: https://tradingagents-board.pages.dev/
+      TRADINGAGENTS_TICKERS: "515880.SS,512480.SS"
+      TRADINGAGENTS_REQUEST_KIND: monitor
+      TRADINGAGENTS_RESEARCH_DEPTH: standard
+      PYTHONUNBUFFERED: "1"
     steps:
-      - name: Check relay model availability and tool calls without report generation
+      - uses: actions/checkout@v4
+        with:
+          # workflow_dispatch 的 GITHUB_SHA 固定在触发时刻；排队后开跑时 main 可能已
+          # 被前一个 run 提交过数据，必须检出运行时的最新分支头
+          ref: 86710e28df8dfaf5203258c5d98561dc025bc040
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install TradingAgents
+        run: |
+          python -m pip install --upgrade pip
+          pip install .
+
+      - name: Run multi-agent analysis
+        id: analysis
+        # 密钥仅交给实际调用外部服务的本仓库脚本，不暴露给 checkout/setup 等 action。
         env:
-          PRIMARY: ${{ secrets.OPENAI_COMPATIBLE_API_KEY }}
-          QUICK: ${{ vars.TRADINGAGENTS_QUICK_THINK_LLM }}
-          DEEP: ${{ vars.TRADINGAGENTS_DEEP_THINK_LLM }}
-          FALLBACK: ${{ vars.TRADINGAGENTS_LLM_FALLBACK_MODEL }}
-          SHARED: ${{ vars.TRADINGAGENTS_FALLBACK_USE_PRIMARY }}
+          OPENAI_COMPATIBLE_API_KEY: ${{ secrets.OPENAI_COMPATIBLE_API_KEY }}
+          TRADINGAGENTS_LLM_FALLBACK_API_KEY: ${{ vars.TRADINGAGENTS_FALLBACK_USE_PRIMARY != 'true' && secrets.TRADINGAGENTS_LLM_FALLBACK_API_KEY || '' }}
+          ALPHA_VANTAGE_API_KEY: ${{ secrets.ALPHA_VANTAGE_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          TRADINGAGENTS_SEC_CONTACT_EMAIL: ${{ secrets.TRADINGAGENTS_SEC_CONTACT_EMAIL }}
+        run: |
+          python scripts/run_daily.py --no-push --date 2026-12-11 --output validation
+      - name: Verify reports
+        if: always()
         run: |
           python - <<'PY'
-          import json, os, re, urllib.request, urllib.error
-          class NoRedirect(urllib.request.HTTPRedirectHandler):
-              def redirect_request(self, *args): return None
-          client = urllib.request.build_opener(NoRedirect())
-          def call(route, path, data=None):
-              req = urllib.request.Request("https://sub.anzhiyu.com/v1/" + path, data=json.dumps(data).encode() if data else None,
-                  headers={"Authorization":"Bearer "+os.environ[route], "Content-Type":"application/json"})
-              with client.open(req, timeout=155) as res:
-                  return json.load(res)
-          def check(route, models):
-              try:
-                  allowed = {r["id"] for r in call(route, "models")["data"] if re.fullmatch(r"(gpt-|grok-|deepseek-|glm-|claude-)[a-zA-Z0-9._-]{1,60}",r["id"])}
-                  print("CATALOG",route,sorted(allowed)[:50],flush=True)
-              except Exception as e:
-                  print("FAIL",route,"catalog",type(e).__name__,getattr(e,"code",None),flush=True)
-                  return False
-              for model in [m for m in models if m in allowed][:2]:
-                  args = dict(symbol="AAPL",start_date="2026-07-01",end_date="2026-07-08")
-                  schema = {"name":"get_stock_data","description":"Retrieve stock price data (OHLCV) for a given ticker symbol. Uses the configured core_stock_apis vendor.","parameters":{"type":"object","properties":{k:{"type":"string","description":d} for k,d in zip(args,["ticker symbol of the company","Start date in yyyy-mm-dd format","End date in yyyy-mm-dd format"])},"required":list(args)}}
-                  body = {"model":model,"messages":[{"role":"system","content":"You are the market analyst. Always use the supplied get_stock_data tool to retrieve historical prices before answering. Do not guess prices."},{"role":"user","content":"Retrieve AAPL OHLCV from 2026-07-01 to 2026-07-08. Call get_stock_data now."}],"stream":False,
-                      "tools":[{"type":"function","function":schema}]}
-                  if model == "grok-4.7": body["reasoning_effort"]="low"
-                  try:
-                      res = call(route,"chat/completions",body)
-                      print("ROUTE",model,res.get("model")==model,res["choices"][0].get("finish_reason"),bool(res["choices"][0]["message"].get("content")),flush=True)
-                      fun = res["choices"][0]["message"]["tool_calls"][0]["function"]
-                      exact = res["model"] == model
-                      ok = fun["name"]=="get_stock_data" and json.loads(fun["arguments"])==args
-                      print("RESULT",route,model,"echo",exact,"tool",ok,flush=True)
-                      if exact and ok: return True
-                  except Exception as e:
-                      print("FAIL",route,model,type(e).__name__,getattr(e,"code",None),flush=True)
-              return False
-          from concurrent.futures import ThreadPoolExecutor
-          assert os.environ["SHARED"]=="true" and os.environ["FALLBACK"]==os.environ["DEEP"]
-          with ThreadPoolExecutor(2) as pool:
-              a,b = pool.map(lambda m: check("PRIMARY", [m]), [os.environ["DEEP"], os.environ["QUICK"]])
-          if not (a and b): raise SystemExit(1)
+          import json,pathlib
+          root=pathlib.Path("validation")
+          stats=json.loads((root/"data/latest.json").read_text())
+          print("ANALYSTS",stats["analysts"])
+          flags=[]
+          for row in stats["results"]:
+              p=root/(row.get("report") or "")
+              ok=not row.get("error") and p.is_file() and p.stat().st_size>0
+              print("VERIFY",row["ticker"],ok,len(row.get("files",{})),row.get("analysis_status"),row.get("audit_status"),row.get("rating"))
+              flags.append(ok)
+          assert len(flags)==2 and all(flags)
           PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: daily-report-check
+          retention-days: 1
+          path: |
+            validation/reports/**/*.md
+            validation/reports/**/report_manifest.json
