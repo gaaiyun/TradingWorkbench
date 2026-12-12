@@ -9,7 +9,6 @@ jobs:
       - name: Check relay model availability and tool calls without report generation
         env:
           PRIMARY: ${{ secrets.OPENAI_COMPATIBLE_API_KEY }}
-          SECONDARY: ${{ secrets.TRADINGAGENTS_LLM_FALLBACK_API_KEY }}
         run: |
           python - <<'PY'
           import json, os, re, urllib.request, urllib.error
@@ -19,7 +18,7 @@ jobs:
           def call(route, path, data=None):
               req = urllib.request.Request("https://sub.anzhiyu.com/v1/" + path, data=json.dumps(data).encode() if data else None,
                   headers={"Authorization":"Bearer "+os.environ[route], "Content-Type":"application/json"})
-              with client.open(req, timeout=46) as res:
+              with client.open(req, timeout=119) as res:
                   return json.load(res)
           def check(route, models):
               try:
@@ -32,7 +31,7 @@ jobs:
                   body = {"model":model,"messages":[{"role":"user","content":"Call ping with n=7."}],"stream":False,
                       "tools":[{"type":"function","function":{"name":"ping","parameters":{"type":"object","properties":{"n":{"type":"integer"}},"required":["n"]}}}],
                       "tool_choice":{"type":"function","function":{"name":"ping"}}}
-                  if route == "PRIMARY": body["reasoning_effort"]="low"
+                  if model == "grok-4.7": body["reasoning_effort"]="low"
                   try:
                       res = call(route,"chat/completions",body)
                       fun = res["choices"][0]["message"]["tool_calls"][0]["function"]
@@ -43,7 +42,8 @@ jobs:
                   except Exception as e:
                       print("FAIL",route,model,type(e).__name__,getattr(e,"code",None),flush=True)
               return False
-          a = check("PRIMARY", ["grok-4.7","grok-4.3"])
-          b = check("SECONDARY", ["gpt-5.5","gpt-5.4","gpt-5.3-codex","gpt-5.2","grok-4.7","grok-4.3","grok-chat-fast"])
+          from concurrent.futures import ThreadPoolExecutor
+          with ThreadPoolExecutor(2) as pool:
+              a,b = pool.map(lambda m: check("PRIMARY", [m]), ["grok-4.7","grok-chat-fast"])
           if not (a and b): raise SystemExit(1)
           PY
