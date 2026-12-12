@@ -8,7 +8,7 @@ jobs:
     timeout-minutes: 150
     env:
       PYTHONIOENCODING: utf-8
-      TRADINGAGENTS_PROFILE_ID: ${{ inputs.profileId || '' }}
+      TRADINGAGENTS_PROFILE_ID: cn-semi-comms
       TRADINGAGENTS_SLOT_ID: ${{ inputs.slotId || '' }}
       TRADINGAGENTS_SCHEDULED_FOR: ${{ inputs.scheduledFor || '' }}
       TRADINGAGENTS_ANALYSTS: ${{ inputs.analysts || vars.TRADINGAGENTS_ANALYSTS || 'market,news,fundamentals' }}
@@ -28,7 +28,7 @@ jobs:
       TRADINGAGENTS_OUTPUT_LANGUAGE: ${{ vars.TRADINGAGENTS_OUTPUT_LANGUAGE || '中文' }}
       PAGES_URL: https://tradingagents-board.pages.dev/
       TRADINGAGENTS_TICKERS: "515880.SS,512480.SS"
-      TRADINGAGENTS_REQUEST_KIND: monitor
+      TRADINGAGENTS_REQUEST_KIND: manual
       TRADINGAGENTS_RESEARCH_DEPTH: standard
       PYTHONUNBUFFERED: "1"
     steps:
