@@ -9,6 +9,10 @@ jobs:
       - name: Check relay model availability and tool calls without report generation
         env:
           PRIMARY: ${{ secrets.OPENAI_COMPATIBLE_API_KEY }}
+          QUICK: ${{ vars.TRADINGAGENTS_QUICK_THINK_LLM }}
+          DEEP: ${{ vars.TRADINGAGENTS_DEEP_THINK_LLM }}
+          FALLBACK: ${{ vars.TRADINGAGENTS_LLM_FALLBACK_MODEL }}
+          SHARED: ${{ vars.TRADINGAGENTS_FALLBACK_USE_PRIMARY }}
         run: |
           python - <<'PY'
           import json, os, re, urllib.request, urllib.error
@@ -28,19 +32,25 @@ jobs:
                   print("FAIL",route,"catalog",type(e).__name__,getattr(e,"code",None),flush=True)
                   return False
               for model in [m for m in models if m in allowed][:2]:
-                  body = {"model":model,"messages":[{"role":"user","content":"Reply with the exact text MARKET_OK and nothing else."}],"stream":False}
+                  args = dict(symbol="AAPL",start_date="2026-07-01",end_date="2026-07-08")
+                  schema = {"name":"get_stock_data","description":"Retrieve stock price data (OHLCV) for a given ticker symbol. Uses the configured core_stock_apis vendor.","parameters":{"type":"object","properties":{k:{"type":"string","description":d} for k,d in zip(args,["ticker symbol of the company","Start date in yyyy-mm-dd format","End date in yyyy-mm-dd format"])},"required":list(args)}}
+                  body = {"model":model,"messages":[{"role":"system","content":"You are the market analyst. Always use the supplied get_stock_data tool to retrieve historical prices before answering. Do not guess prices."},{"role":"user","content":"Retrieve AAPL OHLCV from 2026-07-01 to 2026-07-08. Call get_stock_data now."}],"stream":False,
+                      "tools":[{"type":"function","function":schema}]}
+                  if model == "grok-4.7": body["reasoning_effort"]="low"
                   try:
                       res = call(route,"chat/completions",body)
                       print("ROUTE",model,res.get("model")==model,res["choices"][0].get("finish_reason"),bool(res["choices"][0]["message"].get("content")),flush=True)
+                      fun = res["choices"][0]["message"]["tool_calls"][0]["function"]
                       exact = res["model"] == model
-                      ok = res["choices"][0]["message"].get("content","").strip()=="MARKET_OK"
-                      print("RESULT",route,model,"echo",exact,"text",ok,flush=True)
+                      ok = fun["name"]=="get_stock_data" and json.loads(fun["arguments"])==args
+                      print("RESULT",route,model,"echo",exact,"tool",ok,flush=True)
                       if exact and ok: return True
                   except Exception as e:
                       print("FAIL",route,model,type(e).__name__,getattr(e,"code",None),flush=True)
               return False
           from concurrent.futures import ThreadPoolExecutor
+          assert os.environ["SHARED"]=="true" and os.environ["FALLBACK"]==os.environ["DEEP"]
           with ThreadPoolExecutor(2) as pool:
-              a,b = pool.map(lambda m: check("PRIMARY", [m]), ["grok-4.7","grok-chat-fast"])
+              a,b = pool.map(lambda m: check("PRIMARY", [m]), [os.environ["DEEP"], os.environ["QUICK"]])
           if not (a and b): raise SystemExit(1)
           PY
