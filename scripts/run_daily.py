@@ -293,6 +293,71 @@ def normalize_ticker(raw: str) -> str:
     return t
 
 
+def _china_time(value: Any) -> datetime | None:
+    try:
+        stamp = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return stamp.astimezone(CST) if stamp.tzinfo else stamp.replace(tzinfo=CST)
+
+
+def _closing_rows(symbol: str) -> list[dict[str, Any]]:
+    import requests
+
+    base = os.environ.get("EVIDENCE_MARKET_API_URL", "").strip() or (
+        f"{os.environ.get('PAGES_URL', '').rstrip('/')}/api/market"
+    )
+    if not base.startswith("https://"):
+        return []
+    params = {"symbol": symbol, "timeframe": "5m", "limit": 200}
+    profile = _workflow_identity().get("profileId")
+    if profile:
+        params["profile"] = profile
+    try:
+        response = requests.get(base, params=params, timeout=15)
+        if response.status_code != 200:
+            return []
+        data = response.json()
+    except (requests.RequestException, ValueError):
+        return []
+    rows = data.get("data") if isinstance(data, dict) else None
+    return rows if isinstance(rows, list) else []
+
+
+def _check_cn_closes(bars, intraday, trade_date):
+    """Check the two closes used in the daily return, using Shanghai session dates."""
+    def prices(rows, require_final=False):
+        values = {}
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            stamp = _china_time(row.get("ts"))
+            if stamp is None or stamp.date().isoformat() > trade_date:
+                continue
+            if require_final and (stamp.hour, stamp.minute, stamp.second) != (15, 0, 0):
+                continue
+            try:
+                price = float(row.get("close"))
+            except (TypeError, ValueError):
+                continue
+            if price > 0 and math.isfinite(price):
+                values.setdefault(stamp.date().isoformat(), []).append(price)
+        return values
+
+    daily = prices(bars)
+    if trade_date not in daily:
+        return "MISSING_TARGET_DATE_BAR"
+    final = prices(intraday, True)
+    for day in sorted(set(daily) | set(final), reverse=True)[:2]:
+        if day not in daily or day not in final:
+            return "CN_CLOSE_UNCONFIRMED"
+        if any(max(v) - min(v) > 1e-6 for v in (daily[day], final[day])):
+            return "CN_CLOSE_CONFLICT"
+        if abs(daily[day][0] - final[day][0]) > 1e-6:
+            return "CN_CLOSE_MISMATCH" if day == trade_date else "CN_PREVIOUS_CLOSE_MISMATCH"
+    return None
+
+
 def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None:
     """读取生产工作台已经校验和去重的前复权日线。"""
     import requests
@@ -330,7 +395,13 @@ def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None
     bars: list[dict[str, Any]] = []
     for row in rows:
         timestamp = str(row.get("ts") or "")
-        if not timestamp or timestamp[:10] > trade_date:
+        date_key = timestamp[:10]
+        if symbol.endswith((".SS", ".SZ")):
+            local = _china_time(timestamp)
+            if local is None:
+                continue
+            date_key = local.date().isoformat()
+        if not timestamp or date_key > trade_date:
             continue
         bars.append({
             "ts": timestamp,
@@ -367,7 +438,11 @@ def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None
     return {
         "bars": bars,
         "sources": sources,
-        "indicators": payload.get("indicators") or {},
+        "indicators": (
+            _calculate_technical_snapshot(sorted(bars, key=lambda b: _china_time(b["ts"])))
+            if symbol.endswith((".SS", ".SZ")) and len(bars) != len(rows)
+            else payload.get("indicators") or {}
+        ),
     }
 
 
@@ -777,6 +852,7 @@ def update_history(data_dir: Path, payload: dict, cap: int = HISTORY_CAP) -> int
                 "report": r["report"],
                 "files": r.get("files") or {},
                 "error": bool(r.get("error")),
+                **({"error_code": r["error_code"]} if r.get("error_code") else {}),
                 "analysis_status": r.get("analysis_status"),
                 "audit_status": r.get("audit_status"),
                 "evidence_publish": r.get("evidence_publish"),
@@ -1026,6 +1102,17 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
             },
             "error": "evidence validation failed; model run skipped",
         }
+    asset_type = detect_asset_type(symbol).value
+    issue = None
+    if symbol.endswith((".SS", ".SZ")) and asset_type == "cn_etf" and evidence_packet.get("canRate"):
+        issue = _check_cn_closes(evidence_packet.get("bars", []), _closing_rows(symbol), trade_date)
+    if issue:
+        return {
+            "ticker": symbol, "rating": None, "report": None, "files": {},
+            "decision_excerpt": "", "analysis_status": "data_validation_failed",
+            "audit_status": "invalidated", "error": issue, "error_code": issue,
+            "evidence_publish": {"published": False, "reason": issue},
+        }
     evidence_publish = publish_evidence_bundle(evidence_packet)
     if not evidence_packet.get("canRate"):
         return {
@@ -1037,9 +1124,10 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
             "analysis_status": evidence_packet.get("status", "not_rated"),
             "audit_status": "invalidated" if evidence_packet.get("status") == "data_validation_failed" else "legacy_unverified",
             "evidence_publish": evidence_publish,
-            "error": "evidence validation failed; model run skipped",
+            "error_code": (evidence_packet.get("integrity", {}).get("errors") or ["NOT_RATEABLE"])[0],
+            "error": ", ".join(evidence_packet.get("integrity", {}).get("errors", []))
+            or "evidence validation failed; model run skipped",
         }
-    asset_type = detect_asset_type(symbol).value
     config = DEFAULT_CONFIG.copy()
     ta = TradingAgentsGraph(selected_analysts=analysts, debug=False, config=config)
     final_state, rating = ta.propagate(
@@ -1158,11 +1246,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[RUN ] {ticker} @ {trade_date} (analysts: {','.join(analysts)})")
         try:
             res = run_ticker(ticker, trade_date, analysts, reports_dir)
-            print(f"[OK  ] {ticker} -> {res['rating']}")
+            if res.get("error"):
+                print(f"[FAIL] {ticker}: {res['error']}")
+            else:
+                print(f"[OK  ] {ticker} -> {res['rating']}")
         except Exception as exc:
             traceback.print_exc()
             res = {"ticker": ticker, "rating": None, "report": None,
-                   "decision_excerpt": "", "error": f"{type(exc).__name__}: {exc}"}
+                   "decision_excerpt": "", "error_code": type(exc).__name__, "error": f"{type(exc).__name__}: {exc}"}
             print(f"[FAIL] {ticker}: {res['error']}")
         results.append(res)
 
