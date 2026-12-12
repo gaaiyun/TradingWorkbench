@@ -18,7 +18,7 @@ jobs:
           def call(route, path, data=None):
               req = urllib.request.Request("https://sub.anzhiyu.com/v1/" + path, data=json.dumps(data).encode() if data else None,
                   headers={"Authorization":"Bearer "+os.environ[route], "Content-Type":"application/json"})
-              with client.open(req, timeout=119) as res:
+              with client.open(req, timeout=155) as res:
                   return json.load(res)
           def check(route, models):
               try:
@@ -28,12 +28,13 @@ jobs:
                   print("FAIL",route,"catalog",type(e).__name__,getattr(e,"code",None),flush=True)
                   return False
               for model in [m for m in models if m in allowed][:2]:
-                  body = {"model":model,"messages":[{"role":"user","content":"Call ping with n=7."}],"stream":False,
+                  body = {"model":model,"messages":[{"role":"user","content":"Use the provided ping tool once with integer n=7. Return no other content."}],"stream":False,
                       "tools":[{"type":"function","function":{"name":"ping","parameters":{"type":"object","properties":{"n":{"type":"integer"}},"required":["n"]}}}],
-                      "tool_choice":{"type":"function","function":{"name":"ping"}}}
+                      "tool_choice":"auto"}
                   if model == "grok-4.7": body["reasoning_effort"]="low"
                   try:
                       res = call(route,"chat/completions",body)
+                      print("ROUTE",model,res.get("model")==model,res["choices"][0].get("finish_reason"),bool(res["choices"][0]["message"].get("content")),flush=True)
                       fun = res["choices"][0]["message"]["tool_calls"][0]["function"]
                       exact = res["model"] == model
                       ok = fun["name"]=="ping" and json.loads(fun["arguments"])=={"n":7}
@@ -44,6 +45,6 @@ jobs:
               return False
           from concurrent.futures import ThreadPoolExecutor
           with ThreadPoolExecutor(2) as pool:
-              a,b = pool.map(lambda m: check("PRIMARY", [m]), ["grok-4.7","grok-chat-fast"])
+              a,b = pool.map(lambda m: check("PRIMARY", [m]), ["grok-4.7","grok-4.20-0309-non-reasoning"])
           if not (a and b): raise SystemExit(1)
           PY
