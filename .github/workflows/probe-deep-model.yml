@@ -4,28 +4,46 @@ permissions: {}
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Check authenticated catalog and exact model echo
+      - name: Check relay model availability and tool calls without report generation
         env:
-          MODEL_KEY: ${{ secrets.OPENAI_COMPATIBLE_API_KEY }}
+          PRIMARY: ${{ secrets.OPENAI_COMPATIBLE_API_KEY }}
+          SECONDARY: ${{ secrets.TRADINGAGENTS_LLM_FALLBACK_API_KEY }}
         run: |
           python - <<'PY'
-          import json, os, re, urllib.request
-          base = "https://sub.anzhiyu.com/v1/"
+          import json, os, re, urllib.request, urllib.error
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self, *args): return None
           client = urllib.request.build_opener(NoRedirect())
-          def call(path, data=None):
-              req = urllib.request.Request(base + path, data=json.dumps(data).encode() if data else None,
-                  headers={"Authorization": "Bearer " + os.environ["MODEL_KEY"], "Content-Type": "application/json"})
-              with client.open(req, timeout=40) as res: return json.load(res)
-          rows = call("models")["data"]
-          grok = sorted({r["id"] for r in rows if re.fullmatch(r"[A-Za-z0-9._/-]{1,100}",r["id"]) and "grok" in r["id"].lower()})
-          print("CATALOG", len(rows), "GROK", json.dumps(grok), flush=True)
-          candidates = [m for m in grok if re.fullmatch(r"(?:xai/)?grok[-_.]?4[.-]7(?:[-.]thinking)?", m, re.I)]
-          if candidates:
-              m = min(candidates, key=len)
-              res = call("chat/completions", {"model":m,"messages":[{"role":"user","content":"Reply only OK."}],"stream":False})
-              print("EXACT_ECHO", res.get("model")==m, "REQUESTED",m, "HAS_REPLY", bool(res.get("choices")))
+          def call(route, path, data=None):
+              req = urllib.request.Request("https://sub.anzhiyu.com/v1/" + path, data=json.dumps(data).encode() if data else None,
+                  headers={"Authorization":"Bearer "+os.environ[route], "Content-Type":"application/json"})
+              with client.open(req, timeout=46) as res:
+                  return json.load(res)
+          def check(route, models):
+              try:
+                  allowed = {r["id"] for r in call(route, "models")["data"] if re.fullmatch(r"(gpt-|grok-|deepseek-|glm-|claude-)[a-zA-Z0-9._-]{1,60}",r["id"])}
+                  print("CATALOG",route,sorted(allowed)[:50],flush=True)
+              except Exception as e:
+                  print("FAIL",route,"catalog",type(e).__name__,getattr(e,"code",None),flush=True)
+                  return False
+              for model in [m for m in models if m in allowed][:2]:
+                  body = {"model":model,"messages":[{"role":"user","content":"Call ping with n=7."}],"stream":False,
+                      "tools":[{"type":"function","function":{"name":"ping","parameters":{"type":"object","properties":{"n":{"type":"integer"}},"required":["n"]}}}],
+                      "tool_choice":{"type":"function","function":{"name":"ping"}}}
+                  if route == "PRIMARY": body["reasoning_effort"]="low"
+                  try:
+                      res = call(route,"chat/completions",body)
+                      fun = res["choices"][0]["message"]["tool_calls"][0]["function"]
+                      exact = res["model"] == model
+                      ok = fun["name"]=="ping" and json.loads(fun["arguments"])=={"n":7}
+                      print("RESULT",route,model,"echo",exact,"tool",ok,flush=True)
+                      if exact and ok: return True
+                  except Exception as e:
+                      print("FAIL",route,model,type(e).__name__,getattr(e,"code",None),flush=True)
+              return False
+          a = check("PRIMARY", ["grok-4.7","grok-4.3"])
+          b = check("SECONDARY", ["gpt-5.5","gpt-5.4","gpt-5.3-codex","gpt-5.2","grok-4.7","grok-4.3","grok-chat-fast"])
+          if not (a and b): raise SystemExit(1)
           PY
