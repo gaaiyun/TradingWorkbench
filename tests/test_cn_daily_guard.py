@@ -15,7 +15,9 @@ def test_conflicting_close_and_target_session():
 
 def test_rounding_and_wrong_minutes():
     bars = [{"ts": "2026-12-11T01:30:00Z", "close": .40200001001}]
-    assert rd._check_cn_closes(bars, [{"ts": "2026-12-11T07:00:00Z", "close": .402}], "2026-12-11") is None
+    previous = {"ts": "2026-12-10T07:00:00Z", "close": .409}
+    assert rd._check_cn_closes(bars + [previous], [{"ts": "2026-12-11T07:00:00Z", "close": .402}, previous],
+                               "2026-12-11") is None
     for ts in ["2026-12-11T06:55:00Z", "2026-12-10T07:00:00Z", "bad"]:
         assert rd._check_cn_closes(bars, [{"ts": ts, "close": .402}], "2026-12-11") == "CN_CLOSE_UNCONFIRMED"
 
@@ -68,3 +70,39 @@ def test_previous_trading_close_used_for_daily_return():
     assert rd._check_cn_closes(bars, minutes, "2026-12-11") == "CN_PREVIOUS_CLOSE_MISMATCH"
     bars[1]["close"] = .409
     assert rd._check_cn_closes(bars, minutes, "2026-12-11") is None
+
+
+def test_double_confirmation_needs_two_sessions():
+    rows = [{"ts": "2026-12-11T07:00:00Z", "close": .402}]
+    assert rd._check_cn_closes(rows, rows, "2026-12-11") == "CN_PREVIOUS_CLOSE_UNCONFIRMED"
+
+
+def test_direct_rebuild_uses_complete_series_and_local_cutoff(monkeypatch):
+    from datetime import date, timedelta
+
+    monkeypatch.setenv("TRADINGAGENTS_CN_ETF_DIRECT", "1")
+    monkeypatch.setattr(rd, "_load_workbench_daily", lambda *a: pytest.fail("mixed providers"))
+    monkeypatch.setattr(rd, "_load_workbench_news", lambda *a: {
+        "items": [{"publishedAt": "2026-12-11T08:01:00Z", "title": "after cutoff"}],
+        "sources": [],
+    })
+    day = date(2026, 12, 11)
+    dates = [day - timedelta(days=i) for i in range(320)]
+    rows = [[d.isoformat(), ".809", ".807", ".812", ".792", "123"] for d in reversed(dates) if d.weekday() < 5]
+
+    class Response:
+        status_code = 200
+
+        def json(self):
+            return {"code": 0, "data": {"sh512480": {"qfqday": rows}}}
+
+    monkeypatch.setattr("requests.get", lambda *a, **kw: Response())
+    out = rd.build_runtime_evidence("512480.SS", "2026-12-11")
+    assert out["canRate"] and out["bars"][-1]["close"] == .807
+    assert out["indicators"]["ma200"] == .807
+    assert out["asOf"] == "2026-12-11T08:00:00Z" and not out["news"]
+    assert out["sources"][0]["source"] == "tencent-qfq-direct"
+    assert rd._direct_cn_daily("512480.SS", "2026-12-10") is None
+    rows[-2] = rows[-1]
+    assert rd._direct_cn_daily("512480.SS", "2026-12-11") is None
+    assert rd.build_runtime_evidence("512480.SS", "2026-12-11")["canRate"] is False

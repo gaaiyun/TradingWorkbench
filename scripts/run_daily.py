@@ -355,7 +355,53 @@ def _check_cn_closes(bars, intraday, trade_date):
             return "CN_CLOSE_CONFLICT"
         if abs(daily[day][0] - final[day][0]) > 1e-6:
             return "CN_CLOSE_MISMATCH" if day == trade_date else "CN_PREVIOUS_CLOSE_MISMATCH"
+    if len(daily) < 2:
+        return "CN_PREVIOUS_CLOSE_UNCONFIRMED"
     return None
+
+
+def _direct_cn_daily(symbol: str, trade_date: str) -> dict[str, Any] | None:
+    """取单一源前复权整段，要求末日恰好为目标日，避免之后的复权事件改写旧信号。"""
+    import requests
+
+    code, _, suffix = symbol.partition(".")
+    if suffix not in {"SS", "SZ"} or len(code) != 6 or not code.isdigit():
+        return None
+    key = ("sh" if suffix == "SS" else "sz") + code
+    try:
+        response = requests.get(
+            "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+            params={"param": f"{key},day,,,640,qfq"}, timeout=15,
+        )
+        if response.status_code != 200:
+            return None
+        payload = response.json()
+        if payload["code"] != 0:
+            return None
+        rows = payload["data"][key]["qfqday"]
+        if len(rows) < 200 or rows[-1][0] != trade_date:
+            return None
+        bars = []
+        for row in rows:
+            day, opening, close, high, low, volume = row[:6]
+            if datetime.strptime(day, "%Y-%m-%d").weekday() >= 5:
+                return None
+            stamp = day + "T07:00:00Z"
+            if bars and stamp <= bars[-1]["ts"]:
+                return None
+            prices = [float(value) for value in (opening, high, low, close)]
+            if not all(math.isfinite(v) and v > 0 for v in prices):
+                return None
+            bars.append({"ts": stamp, "open": prices[0], "high": prices[1], "low": prices[2],
+                         "close": prices[3], "volume": float(volume), "adjustment": "qfq"})
+    except (requests.RequestException, KeyError, IndexError, TypeError, ValueError, OverflowError):
+        return None
+    return {
+        "bars": bars,
+        "sources": [{"source": "tencent-qfq-direct", "sourceTier": "evidence",
+                     "asOf": bars[-1]["ts"], "fetchedAt": datetime.now(timezone.utc).isoformat()}],
+        "indicators": _calculate_technical_snapshot(bars),
+    }
 
 
 def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None:
@@ -650,8 +696,24 @@ def build_runtime_evidence(ticker: str, trade_date: str) -> dict[str, Any]:
     symbol = normalize_ticker_symbol(ticker)
     asset_type = detect_asset_type(symbol).value
     cutoff = _point_in_time_cutoff(trade_date)
-    workbench = _load_workbench_daily(symbol, trade_date)
+    direct = asset_type == "cn_etf" and os.environ.get("TRADINGAGENTS_CN_ETF_DIRECT") == "1"
+    if direct:
+        cutoff = min(cutoff, trade_date + "T08:00:00Z")
+        workbench = _direct_cn_daily(symbol, trade_date)
+        if not workbench:
+            return build_evidence_packet(
+                ticker=symbol, asset_type=asset_type, as_of=cutoff, bars=[],
+                integrity_errors=["CN_DIRECT_SERIES_UNAVAILABLE"],
+            )
+    else:
+        workbench = _load_workbench_daily(symbol, trade_date)
     workbench_news = _load_workbench_news(symbol, trade_date)
+    if direct:
+        limit = _china_time(cutoff)
+        workbench_news["items"] = [
+            item for item in workbench_news["items"]
+            if (stamp := _china_time(item.get("publishedAt"))) and stamp <= limit
+        ]
     if workbench:
         return build_evidence_packet(
             ticker=symbol,
