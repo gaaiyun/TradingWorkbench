@@ -54,6 +54,7 @@ jobs:
     env:
       PYTHONIOENCODING: utf-8
       TRADINGAGENTS_PROFILE_ID: ${{ inputs.profileId || '' }}
+      TRADINGAGENTS_CN_ETF_DIRECT: ${{ inputs.profileId == 'cn-semi-comms' && '1' || '0' }}
       TRADINGAGENTS_SLOT_ID: ${{ inputs.slotId || '' }}
       TRADINGAGENTS_SCHEDULED_FOR: ${{ inputs.scheduledFor || '' }}
       TRADINGAGENTS_ANALYSTS: ${{ inputs.analysts || vars.TRADINGAGENTS_ANALYSTS || 'market,news,fundamentals' }}
