@@ -285,6 +285,12 @@ _QUALITATIVE_INFERENCE_CLASSIFIERS = {
         r"neutral|dilut|does\s+not\s+(?:harm|affect|change))",
         re.IGNORECASE,
     ),
+    "split_execution": re.compile(
+        r"(?:份额)?拆分(?:已|已经|实际)?(?:发生|实施|完成|生效|执行)|"
+        r"(?:已|已经|实际)(?:发生|实施|完成|执行)(?:了)?(?:多|[一二三\d]+)?次?(?:份额)?拆分|"
+        r"split (?:occurred|took place|was executed|became effective)",
+        re.IGNORECASE,
+    ),
 }
 _FACE_VALUE_RE = re.compile(
     r"(?:击穿|跌破|低于|高于|突破|below|above|breach(?:ed)?)"

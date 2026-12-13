@@ -901,6 +901,15 @@ test("news API collapses one cluster per symbol and keeps the latest fetched can
   assert.equal(payload.data.some(({ symbol }) => symbol === "GOOGL"), true);
 });
 
+test("shared A-share topics cannot override an unrelated ETF symbol", () => {
+  const comm = { symbol: "515880.SS", topic: "cn-semiconductor", source_tier: "discovery" };
+  const semi = { symbol: "512480.SS", topic: "communications", source_tier: "discovery" };
+  assert.equal(newsApi.isRelevantAShareDiscovery({ ...comm, title: "日本半导体展览" }), false);
+  assert.equal(newsApi.isRelevantAShareDiscovery({ ...semi, title: "光模块订单增长" }), false);
+  assert.equal(newsApi.isRelevantAShareDiscovery({ ...comm, title: "通信ETF国泰（515880）公告" }), true);
+  assert.equal(newsApi.isRelevantAShareDiscovery({ ...semi, title: "芯片与光模块，关注515880" }), false);
+});
+
 test("news API hides stored A-share discovery false positives before applying the response limit", async () => {
   const base = {
     symbol: "512480.SS",

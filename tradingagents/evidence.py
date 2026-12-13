@@ -347,7 +347,8 @@ def build_evidence_packet(
         if change < _JUMP_THRESHOLD:
             continue
         nearby_action = any(
-            str(action.get("exDate") or action.get("date") or "")[:10]
+            action.get("type") != "fund_share_split_notice"
+            and str(action.get("exDate") or action.get("date") or "")[:10]
             == current["ts"][:10]
             for action in actions
         )

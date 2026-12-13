@@ -51,11 +51,22 @@ def test_official_split_notice_becomes_a_citable_corporate_action():
     }])
     assert actions == [{
         "type": "fund_share_split_notice",
-        "date": "2026-07-05",
+        "date": "2026-07-06",
         "title": "某基金基金份额拆分结果的公告",
         "url": "https://www.sse.com.cn/split.pdf",
         "source": "上海证券交易所基金公告",
     }]
+
+
+def test_split_notice_alone_cannot_explain_a_price_jump():
+    packet = build_evidence_packet(
+        ticker="515880.SS", asset_type="cn_etf", as_of="2026-07-06T08:00:00Z",
+        bars=[bar("2026-07-03T07:00:00Z", 2), bar("2026-07-06T07:00:00Z", 1)],
+        corporate_actions=[{"type": "fund_share_split_notice", "date": "2026-07-06"}],
+        sources=[{"source": "exchange", "sourceTier": "evidence"}],
+    )
+    assert "UNEXPLAINED_PRICE_JUMP" in packet["integrity"]["errors"]
+    assert not packet["canRate"]
 
 
 def test_packet_filters_future_news_and_records_point_in_time_evidence():

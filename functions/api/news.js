@@ -5,7 +5,7 @@ const MAX_NEWS_LIMIT = 2000;
 const COMMUNICATIONS_TITLE =
   /(通信ETF|光模块|光通信|通信设备|5G|6G)/i;
 const SEMICONDUCTOR_TITLE =
-  /(半导体ETF|芯片ETF|半导体|芯片|集成电路)/i;
+  /(半导体ETF|芯片ETF|半导体|芯片|集成电路|晶圆|存储板块)/i;
 const POLICY_AUTHORITY =
   /(国务院|国家发展改革委|工信部|工业和信息化部|证监会|财政部(?!长))/i;
 const POLICY_ACTION =
@@ -15,6 +15,16 @@ export function isRelevantAShareDiscovery(row) {
   if (row?.source_tier !== "discovery") return true;
   const title = String(row?.title || "");
   const summary = String(row?.summary || "");
+  // 同一专题可以同时订阅两只基金，先核对标题对应的标的。
+  const target = row.symbol === "515880.SS" ? COMMUNICATIONS_TITLE
+    : row.symbol === "512480.SS" ? SEMICONDUCTOR_TITLE : null;
+  if (target) {
+    const code = row.symbol.slice(0, 6);
+    if (new RegExp("\\b" + code + "\\b").test(title)) return true;
+    if (/\b(515880|512480)\b/.test(title)) return false;
+    if (!target.test(title) && !(row.topic === "policy" && POLICY_AUTHORITY.test(title)
+        && POLICY_ACTION.test(title) && target.test(summary))) return false;
+  }
   if (row?.topic === "communications") return COMMUNICATIONS_TITLE.test(title);
   if (row?.topic === "cn-semiconductor") return SEMICONDUCTOR_TITLE.test(title);
   if (row?.topic !== "policy") return true;

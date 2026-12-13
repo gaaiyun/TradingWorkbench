@@ -313,7 +313,8 @@ def get_instrument_context_from_state(state: Mapping[str, Any]) -> str:
             "that actor and measure. Unavailable ETF data means the question "
             "cannot be assessed; it is not evidence of a premium, discount, "
             "liquidity failure, hidden risk, or investor behavior. Corporate "
-            "action evidence supports only the event, title, and stated date; "
+            "action notices establish only the announcement title and publication date. "
+            "Never count notices as separate splits or infer execution or effective dates; "
             "do not infer an unstated ratio, implementation effect, or holder "
             "response. Unless a cited ledger row explicitly exposes matching "
             "claimCapabilities, omit transmission paths, confidence calibration, "
@@ -325,6 +326,15 @@ def get_instrument_context_from_state(state: Mapping[str, Any]) -> str:
                 f"Validation errors are present ({', '.join(map(str, errors))}); "
                 "do not issue a Buy/Sell rating or target price. "
             )
+        warnings = packet.get("integrity", {}).get("warnings", [])
+        if "NO_ELIGIBLE_OFFICIAL_NEWS_7D" in warnings:
+            result += (
+                "No eligible official headline in the last seven days. "
+                "Disclose limited coverage. Do not claim there were no events "
+                "or explain price changes with news. "
+            )
+        if any(str(w).startswith("OFFICIAL_NEWS_") for w in warnings):
+            result += "The official news feed is incomplete, stale or unavailable. "
         ledger: list[str] = []
         for row in list(packet.get("bars") or [])[-8:]:
             ledger.append(

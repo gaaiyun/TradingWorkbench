@@ -92,9 +92,12 @@ def _corporate_actions_from_news(
             or len(published_at) < 10
         ):
             continue
+        stamp = _china_time(published_at)
+        if stamp is None:
+            continue
         actions.append({
             "type": "fund_share_split_notice",
-            "date": published_at[:10],
+            "date": stamp.date().isoformat(),
             "title": title,
             "url": str(item.get("url") or ""),
             "source": str(item.get("source") or ""),
@@ -492,7 +495,7 @@ def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None
     }
 
 
-def _load_workbench_news(symbol: str, trade_date: str) -> dict[str, Any]:
+def _load_workbench_news(symbol: str, trade_date: str, tier: str = "evidence") -> dict[str, Any]:
     """读取工作台新闻账本，并在建包前执行 point-in-time 截断。"""
     import requests
 
@@ -500,15 +503,20 @@ def _load_workbench_news(symbol: str, trade_date: str) -> dict[str, Any]:
         os.environ.get("EVIDENCE_NEWS_API_URL", "").strip()
         or f"{os.environ.get('PAGES_URL', '').rstrip('/')}/api/news"
     )
-    empty = {"items": [], "sources": []}
+    empty = {"items": [], "sources": [], "status": "failed"}
     if not base.startswith("https://"):
         return empty
     try:
         params: dict[str, Any] = {
             "symbol": symbol,
-            "tier": "evidence",
+            "tier": tier,
             "limit": 200,
         }
+        if os.environ.get("TRADINGAGENTS_CN_ETF_DIRECT") == "1":
+            params["to"] = min(_point_in_time_cutoff(trade_date), trade_date + "T08:00:00Z")
+            if tier == "discovery":
+                params["from"] = (_china_time(params["to"]) - timedelta(days=7)).isoformat()
+                params["limit"] = 500
         identity = _workflow_identity()
         if identity["scope"] == "profile":
             params["profile"] = identity["profileId"]
@@ -522,19 +530,27 @@ def _load_workbench_news(symbol: str, trade_date: str) -> dict[str, Any]:
         payload = response.json()
     except (requests.RequestException, ValueError, TypeError):
         return empty
-    if payload.get("status") not in {"ok", "degraded", "stale"}:
+    if not isinstance(payload, dict) or payload.get("status") not in ("ok", "degraded", "stale", "unavailable"):
         return empty
     rows = payload.get("data")
-    if not isinstance(rows, list):
+    if not isinstance(rows, list) or not isinstance(payload.get("sources") or [], list):
         return empty
     cutoff = _point_in_time_cutoff(trade_date)
     items = []
     for row in rows:
+        if not isinstance(row, dict):
+            continue
         published_at = str(row.get("published_at") or row.get("publishedAt") or "")
-        if not published_at or published_at > cutoff or not row.get("title"):
+        if not row.get("title") or not published_at:
+            continue
+        if os.environ.get("TRADINGAGENTS_CN_ETF_DIRECT") != "1" and published_at > cutoff:
             continue
         items.append({
             "id": row.get("id"),
+            "symbol": row.get("symbol"),
+            "publisher": row.get("publisher"),
+            "cluster": row.get("cluster_id"),
+            "fetchedAt": row.get("fetched_at") or row.get("fetchedAt"),
             "title": row.get("title"),
             "url": row.get("url"),
             "publishedAt": published_at,
@@ -552,9 +568,10 @@ def _load_workbench_news(symbol: str, trade_date: str) -> dict[str, Any]:
                 or ("evidence" if row.get("quality") == "evidence" else "discovery")
             ),
         }
-        for row in (payload.get("sources") or [])
+        for row in (payload.get("sources") or []) if isinstance(row, dict)
     ]
-    return {"items": items, "sources": sources}
+    status = "degraded" if len(rows) >= params["limit"] else payload["status"]
+    return {"items": items, "sources": sources, "status": status}
 
 
 def _ema_series(values: list[float], period: int) -> list[float | None]:
@@ -684,13 +701,14 @@ def _calculate_technical_snapshot(bars: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
-def build_runtime_evidence(ticker: str, trade_date: str) -> dict[str, Any]:
+def build_runtime_evidence(ticker: str, trade_date: str, *, news_brief=None) -> dict[str, Any]:
     """在模型调用前构建 point-in-time 证据包。
 
     A 股优先读取工作台 D1 中的前复权日线，使网页、问答和 Agent 使用同一数据口径；
     工作台不可用时才回退 Yahoo。任何无法解释的价格跳变都会阻断评级。
     """
     from cli.utils import detect_asset_type, normalize_ticker_symbol
+    from tradingagents.etf_news import SECTORS, screen
     from tradingagents.evidence import build_evidence_packet
 
     symbol = normalize_ticker_symbol(ticker)
@@ -708,7 +726,22 @@ def build_runtime_evidence(ticker: str, trade_date: str) -> dict[str, Any]:
     else:
         workbench = _load_workbench_daily(symbol, trade_date)
     workbench_news = _load_workbench_news(symbol, trade_date)
-    if direct:
+    warnings = []
+    if direct and symbol in SECTORS:
+        discovery = _load_workbench_news(symbol, trade_date, "discovery")
+        rows, brief = screen(symbol, cutoff, workbench_news, discovery)
+        if news_brief is not None:
+            news_brief.update(brief)
+        if not rows:
+            warnings.append("NO_ELIGIBLE_OFFICIAL_NEWS_7D")
+        if brief["evidence"] != "ok":
+            warnings.append("OFFICIAL_NEWS_" + brief["evidence"].upper())
+        workbench_news = {"items": rows, "sources": [
+            {"source": row["source"], "sourceTier": "evidence",
+             "asOf": row["publishedAt"], "fetchedAt": row["fetchedAt"]}
+            for row in rows
+        ]}
+    elif direct:
         limit = _china_time(cutoff)
         workbench_news["items"] = [
             item for item in workbench_news["items"]
@@ -721,6 +754,7 @@ def build_runtime_evidence(ticker: str, trade_date: str) -> dict[str, Any]:
             as_of=cutoff,
             bars=workbench["bars"],
             indicators=workbench["indicators"],
+            integrity_warnings=warnings,
             sources=[*workbench["sources"], *workbench_news["sources"]],
             news=workbench_news["items"],
             corporate_actions=_corporate_actions_from_news(
@@ -917,6 +951,7 @@ def update_history(data_dir: Path, payload: dict, cap: int = HISTORY_CAP) -> int
                 **({"error_code": r["error_code"]} if r.get("error_code") else {}),
                 "analysis_status": r.get("analysis_status"),
                 "audit_status": r.get("audit_status"),
+                **({"news_brief": r["news_brief"]} if r.get("news_brief") else {}),
                 "evidence_publish": r.get("evidence_publish"),
                 **(
                     {"marketHistory": r["marketHistory"]}
@@ -1147,8 +1182,10 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
     from tradingagents.graph.trading_graph import TradingAgentsGraph
 
     symbol = normalize_ticker_symbol(ticker)
+    news_brief = {}
     try:
-        evidence_packet = build_runtime_evidence(symbol, trade_date)
+        options = {"news_brief": news_brief} if os.environ.get("TRADINGAGENTS_CN_ETF_DIRECT") == "1" else {}
+        evidence_packet = build_runtime_evidence(symbol, trade_date, **options)
     except EvidenceValidationError:
         return {
             "ticker": symbol,
@@ -1208,7 +1245,7 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
         json.dumps(manifest, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    if manifest.get("analysisStatus") != "rated":
+    if manifest.get("analysisStatus") != "rated" or (news_brief and manifest.get("auditStatus") != "verified"):
         rating = "Not Rated"
 
     # 各 agent 分报告的相对路径映射，供前端按角色分 tab 阅读
@@ -1228,7 +1265,8 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
         "rating": rating,
         "report": files.get("complete_report"),
         "files": files,
-        "decision_excerpt": decision_md[:400],
+        "decision_excerpt": decision_md[:400] if rating != "Not Rated" else "",
+        **({"news_brief": news_brief} if news_brief else {}),
         "analysis_status": manifest.get("analysisStatus", "not_rated"),
         "audit_status": manifest.get("auditStatus", "legacy_unverified"),
         "evidence_publish": evidence_publish,
@@ -1238,17 +1276,30 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
 
 
 def build_push_message(trade_date: str, results: list[dict], provider: str) -> tuple[str, str]:
+    from tradingagents.etf_news import render
+
+    def label(row):
+        if row.get("news_brief") and (row.get("analysis_status") != "rated"
+                                      or row.get("audit_status") != "verified"
+                                      or row.get("rating") not in RATING_TIERS):
+            return "未评级"
+        return row["rating"]
+
     ok = [r for r in results if not r.get("error")]
     bad = [r for r in results if r.get("error")]
-    tags = " ".join(f"{r['ticker']}:{r['rating']}" for r in ok) or "全部失败"
+    tags = " ".join(f"{r['ticker']}:{label(r)}" for r in ok) or "全部失败"
     title = f"TradingAgents 日报 {trade_date} | {tags}"
 
     lines = [f"## TradingAgents 每日决策 ({trade_date})", ""]
     for r in ok:
-        lines.append(f"- **{r['ticker']}** → **{r['rating']}**")
+        lines.append(f"- **{r['ticker']}** → **{label(r)}**")
+        if r.get("news_brief"):
+            if label(r) == "未评级":
+                lines.append("  - 报告已生成，证据或评级校验未通过，暂不显示方向。")
+            lines.extend(render(r["news_brief"]))
     if bad:
         lines.append("")
-        lines.append("**失败**: " + ", ".join(f"{r['ticker']}({str(r['error'])[:60]})" for r in bad))
+        lines.append("**失败** " + ", ".join(f"{r['ticker']}({r.get('error_code') or '分析异常'})" for r in bad))
     site = os.environ.get("PAGES_URL", "")
     if site:
         lines += ["", f"[查看完整多智能体报告]({site})"]
