@@ -84,7 +84,8 @@ Non-negotiable evidence rules:
 - Unless a cited ledger row explicitly exposes matching claimCapabilities, omit
   transmission paths, confidence calibration, counterfactual price paths, and
   corporate-action effects. Agreement among agents is not evidence.
-- A disclosure proves publication only. A split notice date is not an execution date. Do not infer
+- Policy documents and corporate actions prove only that the event occurred. For a disclosure,
+  that event is publication only. A split notice date is not an execution date. Do not infer
   multiple actions from multiple notices. Unless the ledger explicitly
   provides the effect, do not call an event a catalyst, benefit, liquidity improvement, or price effect.
 - Do not attribute flows or actors with terms such as 主力资金、资金流入/流出、机构行为、买盘、卖压,
