@@ -550,7 +550,7 @@ def _load_workbench_news(symbol: str, trade_date: str, tier: str = "evidence") -
             "symbol": row.get("symbol"),
             "publisher": row.get("publisher"),
             "cluster": row.get("cluster_id"),
-            "fetchedAt": row.get("fetched_at") or row.get("fetchedAt"),
+            "fetchedAt": row.get("version_seen_at") or row.get("fetched_at") or row.get("fetchedAt"),
             "title": row.get("title"),
             "url": row.get("url"),
             "publishedAt": published_at,

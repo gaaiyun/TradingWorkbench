@@ -91,8 +91,8 @@ def test_direct_packet_only_cites_official_rows(monkeypatch):
     def response(url, params, **kwargs):
         calls.append(params)
         official = params["tier"] == "evidence"
-        row = item() if official else item(title="光模块订单", sourceTier="discovery",
-                                           url="https://finance.eastmoney.com/a/1")
+        row = item(fetchedAt="2026-12-12T09:00:00Z", version_seen_at=CUT) if official else item(
+            title="光模块订单", sourceTier="discovery", url="https://finance.eastmoney.com/a/1")
 
         class Data:
             status_code = 200
@@ -111,3 +111,10 @@ def test_direct_packet_only_cites_official_rows(monkeypatch):
     assert all(x["to"] == CUT for x in calls)
     assert calls[1]["from"] == "2026-12-04T16:00:00+08:00"
 
+
+def test_current_industry_change_before_old_fund_commentary():
+    old = item(publishedAt="2026-12-08T08:00:00Z")
+    now = item(title="光模块订单增长", sourceTier="discovery", url="https://stock.eastmoney.com/a/1")
+    news, brief = screen(SYMBOL, CUT, bundle(old), bundle(now))
+    assert brief["stories"][0]["title"] == now["title"]
+    assert [n["title"] for n in news] == [old["title"]]

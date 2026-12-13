@@ -244,7 +244,7 @@ export function queryNewsItems(db, query) {
     table: "news_items",
     columns: [
       "id", "symbol", "profile_id", "topic", "title", "summary", "url", "published_at",
-      "source_tier", "publisher", "relevance", "cluster_id",
+      "source_tier", "publisher", "relevance", "cluster_id", "version_seen_at",
       ...SOURCE_COLUMNS,
     ],
     filters: [

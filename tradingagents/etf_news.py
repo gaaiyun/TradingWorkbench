@@ -94,7 +94,8 @@ def screen(symbol, cutoff, evidence, discovery):
                 continue
             eligible.append((tier, scope, stamp, row, title, source))
 
-    news, seen_keys, shown = [], set(), set()
+    news, seen_keys, shown, digest = [], set(), set(), []
+    # 同一条优先保留官方出处。推送中近期线索先于两天前的背景资料。
     eligible.sort(key=lambda x: (x[0] != "evidence", x[1] != "本基金", -x[2].timestamp()))
     for tier, scope, stamp, row, title, source in eligible:
         keys = {re.sub(r"[\W_]", "", title).casefold(), row["url"].split("?")[0]}
@@ -108,6 +109,8 @@ def screen(symbol, cutoff, evidence, discovery):
         counts["kept"] += 1
         if tier == "evidence":
             news.append(dict(row, title=title, source=f"{source}（{scope}）"))
+        digest.append((tier, scope, stamp, row, title, source))
+    for tier, scope, stamp, row, title, source in sorted(digest, key=lambda e: limit - e[2] >= timedelta(hours=48)):
         check = _check_next(symbol, title, scope)
         if len(brief["stories"]) < 2 and (scope, check) not in shown:
             shown.add((scope, check))

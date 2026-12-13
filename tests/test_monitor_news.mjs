@@ -1347,6 +1347,33 @@ test("news writer uses idempotent upserts without storing article bodies", async
   assert.equal("body" in calls[0].payload[0], false);
 });
 
+test("news refresh retains first observation of a headline but dates a correction separately", async () => {
+  const { DatabaseSync } = await import("node:sqlite");
+  const { readFileSync } = await import("node:fs");
+  const { SqliteD1 } = await import("./helpers/sqlite_d1.mjs");
+  const { writeNewsItems } = await import(newsUrl);
+  const db = new DatabaseSync(":memory:");
+  for (const file of ["0001_workbench_dynamic", "0010_news_evidence_metadata", "0020_news_version_seen"]) {
+    db.exec(readFileSync(new URL("../migrations/" + file + ".sql", import.meta.url), "utf8"));
+  }
+  const one = new SqliteD1(db);
+  const write = (hour, title) => writeNewsItems(one, { items: [{
+    id: "n", title, source: "s", asOf: "2026-12-11T05:00:00Z",
+    publishedAt: "2026-12-11T05:00:00Z", freshness: "fresh", quality: "discovery",
+    fetchedAt: "2026-12-11T0" + hour + ":00:00Z", expiresAt: "2027-01-01T00:00:00Z",
+  }] });
+  const row = () => db.prepare("SELECT * FROM news_items").get();
+  await write(6, "original");
+  await write(8, "original");
+  assert.equal(row().version_seen_at, "2026-12-11T06:00:00Z");
+  assert.equal(row().fetched_at, "2026-12-11T08:00:00Z");
+  await write(9, "corrected");
+  await write(7, "original");
+  assert.equal(row().version_seen_at, "2026-12-11T09:00:00Z");
+  assert.equal(row().title, "corrected");
+  db.close();
+});
+
 test("A-share ETF news falls back to Eastmoney when Google News is blocked at the edge", async () => {
   const { collectNewsForProfile } = await import(newsUrl);
   const calls = [];

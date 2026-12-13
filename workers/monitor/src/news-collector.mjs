@@ -1285,7 +1285,7 @@ export async function writeNewsItems(db, { items }) {
     INSERT INTO news_items (
       id, symbol, profile_id, topic, title, summary, url, published_at,
       source, source_tier, publisher, relevance, cluster_id,
-      as_of, fetched_at, freshness, adjustment, quality, expires_at
+      as_of, fetched_at, freshness, adjustment, quality, expires_at, version_seen_at
     )
     SELECT
       json_extract(value, '$.id'),
@@ -1306,10 +1306,18 @@ export async function writeNewsItems(db, { items }) {
       json_extract(value, '$.freshness'),
       json_extract(value, '$.adjustment'),
       json_extract(value, '$.quality'),
-      json_extract(value, '$.expiresAt')
+      json_extract(value, '$.expiresAt'),
+      json_extract(value, '$.fetchedAt')
     FROM json_each(?)
     WHERE 1
     ON CONFLICT(id) DO UPDATE SET
+      version_seen_at = CASE
+        WHEN news_items.title IS excluded.title AND news_items.url IS excluded.url
+          AND news_items.published_at IS excluded.published_at
+          AND news_items.symbol IS excluded.symbol AND news_items.source IS excluded.source
+          AND news_items.publisher IS excluded.publisher AND news_items.source_tier IS excluded.source_tier
+        THEN COALESCE(news_items.version_seen_at, news_items.fetched_at)
+        ELSE excluded.fetched_at END,
       symbol = excluded.symbol,
       topic = excluded.topic,
       title = excluded.title,
@@ -1326,6 +1334,7 @@ export async function writeNewsItems(db, { items }) {
       freshness = excluded.freshness,
       quality = excluded.quality,
       expires_at = excluded.expires_at
+    WHERE excluded.fetched_at >= news_items.fetched_at
   `).bind(JSON.stringify(items)).run();
   return { written: items.length };
 }

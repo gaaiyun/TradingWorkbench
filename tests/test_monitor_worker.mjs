@@ -17,6 +17,7 @@ function sqliteWorkerD1(settings, { failNextFinish = false } = {}) {
     "0004_monitor_slot_leases.sql",
     "0010_news_evidence_metadata.sql",
     "0013_monitor_reliability.sql",
+    "0020_news_version_seen.sql",
   ]) {
     sqlite.exec(readFileSync(new URL(`../migrations/${migration}`, import.meta.url), "utf8"));
   }

@@ -29,6 +29,7 @@ const migrations = [
   "../migrations/0011_evidence_packets.sql",
   "../migrations/0014_chat_evidence_scope.sql",
   "../migrations/0015_notification_deliveries.sql",
+  "../migrations/0020_news_version_seen.sql",
 ];
 
 async function createD1(t) {
