@@ -9,6 +9,7 @@ jobs:
     env:
       PYTHONIOENCODING: utf-8
       TRADINGAGENTS_PROFILE_ID: cn-semi-comms
+      TRADINGAGENTS_CN_ETF_DIRECT: '1'
       TRADINGAGENTS_SLOT_ID: ${{ inputs.slotId || '' }}
       TRADINGAGENTS_SCHEDULED_FOR: ${{ inputs.scheduledFor || '' }}
       TRADINGAGENTS_ANALYSTS: ${{ inputs.analysts || vars.TRADINGAGENTS_ANALYSTS || 'market,news,fundamentals' }}
@@ -36,7 +37,7 @@ jobs:
         with:
           # workflow_dispatch 的 GITHUB_SHA 固定在触发时刻；排队后开跑时 main 可能已
           # 被前一个 run 提交过数据，必须检出运行时的最新分支头
-          ref: 86710e28df8dfaf5203258c5d98561dc025bc040
+          ref: ${{ github.sha }}
           persist-credentials: false
 
       - name: Set up Python 3.12

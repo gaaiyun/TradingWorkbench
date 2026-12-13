@@ -293,6 +293,117 @@ def normalize_ticker(raw: str) -> str:
     return t
 
 
+def _china_time(value: Any) -> datetime | None:
+    try:
+        stamp = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return stamp.astimezone(CST) if stamp.tzinfo else stamp.replace(tzinfo=CST)
+
+
+def _closing_rows(symbol: str) -> list[dict[str, Any]]:
+    import requests
+
+    base = os.environ.get("EVIDENCE_MARKET_API_URL", "").strip() or (
+        f"{os.environ.get('PAGES_URL', '').rstrip('/')}/api/market"
+    )
+    if not base.startswith("https://"):
+        return []
+    params = {"symbol": symbol, "timeframe": "5m", "limit": 200}
+    profile = _workflow_identity().get("profileId")
+    if profile:
+        params["profile"] = profile
+    try:
+        response = requests.get(base, params=params, timeout=15)
+        if response.status_code != 200:
+            return []
+        data = response.json()
+    except (requests.RequestException, ValueError):
+        return []
+    rows = data.get("data") if isinstance(data, dict) else None
+    return rows if isinstance(rows, list) else []
+
+
+def _check_cn_closes(bars, intraday, trade_date):
+    """Check the two closes used in the daily return, using Shanghai session dates."""
+    def prices(rows, require_final=False):
+        values = {}
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            stamp = _china_time(row.get("ts"))
+            if stamp is None or stamp.date().isoformat() > trade_date:
+                continue
+            if require_final and (stamp.hour, stamp.minute, stamp.second) != (15, 0, 0):
+                continue
+            try:
+                price = float(row.get("close"))
+            except (TypeError, ValueError):
+                continue
+            if price > 0 and math.isfinite(price):
+                values.setdefault(stamp.date().isoformat(), []).append(price)
+        return values
+
+    daily = prices(bars)
+    if trade_date not in daily:
+        return "MISSING_TARGET_DATE_BAR"
+    final = prices(intraday, True)
+    for day in sorted(set(daily) | set(final), reverse=True)[:2]:
+        if day not in daily or day not in final:
+            return "CN_CLOSE_UNCONFIRMED"
+        if any(max(v) - min(v) > 1e-6 for v in (daily[day], final[day])):
+            return "CN_CLOSE_CONFLICT"
+        if abs(daily[day][0] - final[day][0]) > 1e-6:
+            return "CN_CLOSE_MISMATCH" if day == trade_date else "CN_PREVIOUS_CLOSE_MISMATCH"
+    if len(daily) < 2:
+        return "CN_PREVIOUS_CLOSE_UNCONFIRMED"
+    return None
+
+
+def _direct_cn_daily(symbol: str, trade_date: str) -> dict[str, Any] | None:
+    """取单一源前复权整段，要求末日恰好为目标日，避免之后的复权事件改写旧信号。"""
+    import requests
+
+    code, _, suffix = symbol.partition(".")
+    if suffix not in {"SS", "SZ"} or len(code) != 6 or not code.isdigit():
+        return None
+    key = ("sh" if suffix == "SS" else "sz") + code
+    try:
+        response = requests.get(
+            "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+            params={"param": f"{key},day,,,640,qfq"}, timeout=15,
+        )
+        if response.status_code != 200:
+            return None
+        payload = response.json()
+        if payload["code"] != 0:
+            return None
+        rows = payload["data"][key]["qfqday"]
+        if len(rows) < 200 or rows[-1][0] != trade_date:
+            return None
+        bars = []
+        for row in rows:
+            day, opening, close, high, low, volume = row[:6]
+            if datetime.strptime(day, "%Y-%m-%d").weekday() >= 5:
+                return None
+            stamp = day + "T07:00:00Z"
+            if bars and stamp <= bars[-1]["ts"]:
+                return None
+            prices = [float(value) for value in (opening, high, low, close)]
+            if not all(math.isfinite(v) and v > 0 for v in prices):
+                return None
+            bars.append({"ts": stamp, "open": prices[0], "high": prices[1], "low": prices[2],
+                         "close": prices[3], "volume": float(volume), "adjustment": "qfq"})
+    except (requests.RequestException, KeyError, IndexError, TypeError, ValueError, OverflowError):
+        return None
+    return {
+        "bars": bars,
+        "sources": [{"source": "tencent-qfq-direct", "sourceTier": "evidence",
+                     "asOf": bars[-1]["ts"], "fetchedAt": datetime.now(timezone.utc).isoformat()}],
+        "indicators": _calculate_technical_snapshot(bars),
+    }
+
+
 def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None:
     """读取生产工作台已经校验和去重的前复权日线。"""
     import requests
@@ -330,7 +441,13 @@ def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None
     bars: list[dict[str, Any]] = []
     for row in rows:
         timestamp = str(row.get("ts") or "")
-        if not timestamp or timestamp[:10] > trade_date:
+        date_key = timestamp[:10]
+        if symbol.endswith((".SS", ".SZ")):
+            local = _china_time(timestamp)
+            if local is None:
+                continue
+            date_key = local.date().isoformat()
+        if not timestamp or date_key > trade_date:
             continue
         bars.append({
             "ts": timestamp,
@@ -367,7 +484,11 @@ def _load_workbench_daily(symbol: str, trade_date: str) -> dict[str, Any] | None
     return {
         "bars": bars,
         "sources": sources,
-        "indicators": payload.get("indicators") or {},
+        "indicators": (
+            _calculate_technical_snapshot(sorted(bars, key=lambda b: _china_time(b["ts"])))
+            if symbol.endswith((".SS", ".SZ")) and len(bars) != len(rows)
+            else payload.get("indicators") or {}
+        ),
     }
 
 
@@ -575,8 +696,24 @@ def build_runtime_evidence(ticker: str, trade_date: str) -> dict[str, Any]:
     symbol = normalize_ticker_symbol(ticker)
     asset_type = detect_asset_type(symbol).value
     cutoff = _point_in_time_cutoff(trade_date)
-    workbench = _load_workbench_daily(symbol, trade_date)
+    direct = asset_type == "cn_etf" and os.environ.get("TRADINGAGENTS_CN_ETF_DIRECT") == "1"
+    if direct:
+        cutoff = min(cutoff, trade_date + "T08:00:00Z")
+        workbench = _direct_cn_daily(symbol, trade_date)
+        if not workbench:
+            return build_evidence_packet(
+                ticker=symbol, asset_type=asset_type, as_of=cutoff, bars=[],
+                integrity_errors=["CN_DIRECT_SERIES_UNAVAILABLE"],
+            )
+    else:
+        workbench = _load_workbench_daily(symbol, trade_date)
     workbench_news = _load_workbench_news(symbol, trade_date)
+    if direct:
+        limit = _china_time(cutoff)
+        workbench_news["items"] = [
+            item for item in workbench_news["items"]
+            if (stamp := _china_time(item.get("publishedAt"))) and stamp <= limit
+        ]
     if workbench:
         return build_evidence_packet(
             ticker=symbol,
@@ -777,6 +914,7 @@ def update_history(data_dir: Path, payload: dict, cap: int = HISTORY_CAP) -> int
                 "report": r["report"],
                 "files": r.get("files") or {},
                 "error": bool(r.get("error")),
+                **({"error_code": r["error_code"]} if r.get("error_code") else {}),
                 "analysis_status": r.get("analysis_status"),
                 "audit_status": r.get("audit_status"),
                 "evidence_publish": r.get("evidence_publish"),
@@ -1026,6 +1164,17 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
             },
             "error": "evidence validation failed; model run skipped",
         }
+    asset_type = detect_asset_type(symbol).value
+    issue = None
+    if symbol.endswith((".SS", ".SZ")) and asset_type == "cn_etf" and evidence_packet.get("canRate"):
+        issue = _check_cn_closes(evidence_packet.get("bars", []), _closing_rows(symbol), trade_date)
+    if issue:
+        return {
+            "ticker": symbol, "rating": None, "report": None, "files": {},
+            "decision_excerpt": "", "analysis_status": "data_validation_failed",
+            "audit_status": "invalidated", "error": issue, "error_code": issue,
+            "evidence_publish": {"published": False, "reason": issue},
+        }
     evidence_publish = publish_evidence_bundle(evidence_packet)
     if not evidence_packet.get("canRate"):
         return {
@@ -1037,9 +1186,10 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
             "analysis_status": evidence_packet.get("status", "not_rated"),
             "audit_status": "invalidated" if evidence_packet.get("status") == "data_validation_failed" else "legacy_unverified",
             "evidence_publish": evidence_publish,
-            "error": "evidence validation failed; model run skipped",
+            "error_code": (evidence_packet.get("integrity", {}).get("errors") or ["NOT_RATEABLE"])[0],
+            "error": ", ".join(evidence_packet.get("integrity", {}).get("errors", []))
+            or "evidence validation failed; model run skipped",
         }
-    asset_type = detect_asset_type(symbol).value
     config = DEFAULT_CONFIG.copy()
     ta = TradingAgentsGraph(selected_analysts=analysts, debug=False, config=config)
     final_state, rating = ta.propagate(
@@ -1158,11 +1308,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[RUN ] {ticker} @ {trade_date} (analysts: {','.join(analysts)})")
         try:
             res = run_ticker(ticker, trade_date, analysts, reports_dir)
-            print(f"[OK  ] {ticker} -> {res['rating']}")
+            if res.get("error"):
+                print(f"[FAIL] {ticker}: {res['error']}")
+            else:
+                print(f"[OK  ] {ticker} -> {res['rating']}")
         except Exception as exc:
             traceback.print_exc()
             res = {"ticker": ticker, "rating": None, "report": None,
-                   "decision_excerpt": "", "error": f"{type(exc).__name__}: {exc}"}
+                   "decision_excerpt": "", "error_code": type(exc).__name__, "error": f"{type(exc).__name__}: {exc}"}
             print(f"[FAIL] {ticker}: {res['error']}")
         results.append(res)
 
