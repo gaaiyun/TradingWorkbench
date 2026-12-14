@@ -1,7 +1,7 @@
 {
   "status": "failed",
-  "generated_at": "2026-12-11T16:01:40+08:00",
-  "trade_date": "2026-12-11",
+  "generated_at": "2026-12-14T16:01:26+08:00",
+  "trade_date": "2026-12-14",
   "provider": "openai_compatible",
   "analysts": [
     "market",
@@ -19,19 +19,19 @@
     "kind": "monitor"
   },
   "run": {
-    "id": "48741073638",
+    "id": "49240169644",
     "attempt": "1",
     "workflow": "daily-analysis",
-    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/48741073638"
+    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/49240169644"
   },
   "identity": {
     "scope": "profile",
     "kind": "monitor",
-    "runId": "48741073638",
+    "runId": "49240169644",
     "profileId": "cn-semi-comms",
     "requestId": null,
-    "slotId": "slot-9f5d10a62432efe5e0dedb958b486678c014884a85ea5b7912073fc05a18d6a1",
-    "scheduledFor": "2026-12-11T07:17:15.000Z"
+    "slotId": "slot-a8262a6706389097e1ff6ef9c17ef707559af7a7b7f306840c345480a35cd21d",
+    "scheduledFor": "2026-12-14T07:19:27.000Z"
   },
   "rating_tiers": [
     "Sell",
@@ -45,15 +45,31 @@
       "ticker": "515880.SS",
       "rating": null,
       "report": null,
+      "files": {},
       "decision_excerpt": "",
-      "error": "OpenAIModelNotFoundError: Error code: 404 - Model \"gpt-5.4-mini\" is not supported by any configured account in this group"
+      "analysis_status": "data_validation_failed",
+      "audit_status": "invalidated",
+      "error": "CN_CLOSE_MISMATCH",
+      "error_code": "CN_CLOSE_MISMATCH",
+      "evidence_publish": {
+        "published": false,
+        "reason": "CN_CLOSE_MISMATCH"
+      }
     },
     {
       "ticker": "512480.SS",
       "rating": null,
       "report": null,
+      "files": {},
       "decision_excerpt": "",
-      "error": "OpenAIModelNotFoundError: Error code: 404 - Model \"gpt-5.4-mini\" is not supported by any configured account in this group"
+      "analysis_status": "data_validation_failed",
+      "audit_status": "invalidated",
+      "error": "CN_CLOSE_MISMATCH",
+      "error_code": "CN_CLOSE_MISMATCH",
+      "evidence_publish": {
+        "published": false,
+        "reason": "CN_CLOSE_MISMATCH"
+      }
     }
   ]
 }
