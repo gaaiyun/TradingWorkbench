@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T08:34:39.765Z",
+  "generatedAt": "2026-12-16T05:00:55.285Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-15T08:34:39.765Z"
+      "asOf": "2026-12-16T05:00:55.285Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-15T08:34:39.765Z"
+      "asOf": "2026-12-16T05:00:55.285Z"
     }
   ],
   "instruments": [
@@ -34326,7 +34326,7 @@
     },
     {
       "symbol": "600282.SS",
-      "name": "XD南钢股",
+      "name": "南钢股份",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -38924,7 +38924,7 @@
     },
     {
       "symbol": "600826.SS",
-      "name": "XD兰生股",
+      "name": "兰生股份",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -39485,7 +39485,7 @@
     },
     {
       "symbol": "600887.SS",
-      "name": "伊利股份",
+      "name": "XD伊利股",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -39881,7 +39881,7 @@
     },
     {
       "symbol": "600961.SS",
-      "name": "株冶集团",
+      "name": "XD株冶集",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -42026,7 +42026,7 @@
     },
     {
       "symbol": "601788.SS",
-      "name": "光大证券",
+      "name": "XD光大证",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -44116,7 +44116,7 @@
     },
     {
       "symbol": "603155.SS",
-      "name": "XD新亚强",
+      "name": "新亚强",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -53752,7 +53752,7 @@
     },
     {
       "symbol": "688318.SS",
-      "name": "财富趋势",
+      "name": "XD财富趋",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -58691,7 +58691,7 @@
     },
     {
       "symbol": "920160.BJ",
-      "name": "XD北矿检",
+      "name": "北矿检测",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
