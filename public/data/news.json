@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "partial",
-  "generated_at": "2026-12-15T16:01:47+08:00",
-  "trade_date": "2026-12-15",
+  "status": "ok",
+  "generated_at": "2026-12-16T16:01:58+08:00",
+  "trade_date": "2026-12-16",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-15",
-    "fetched_at": "2026-12-15T08:01:49Z",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-16",
+    "fetched_at": "2026-12-16T08:01:59Z",
     "items": [
       {
-        "title": "India-US agree to trade deal, targeting $500 billion trade by 2030",
+        "title": "Oil rebounds on US inventory draw, shipping tensions",
         "summary": "",
-        "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
         "source": "Reuters",
-        "published_at": "2026-12-15T07:16:13Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
+        "published_at": "2026-12-16T07:43:08Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "PetroTal Announces 2027 Guidance of 20,000-22,000 bopd and Reinstates Dividend",
+        "title": "UK inflation unexpectedly holds at 3.6% in November",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/petrotal-announces-2027-guidance-20-070000922.html",
-        "source": "TMX Newsfile",
-        "published_at": "2026-12-15T07:00:00Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
+        "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
+        "source": "Reuters",
+        "published_at": "2026-12-16T07:20:30Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Tom Lee Expects Stocks To Rebound Strongly In December, While BTIG's Jonathan Krinsky Sees More Downside Ahead",
+        "title": "Uzbekistan's President Presents the Agenda of Middle Powers at G20 Summit",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-expects-stocks-rebound-064730849.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-15T06:47:30Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Sinopec Releases Energy Outlook at Annual Beijing Forum, Sees Possible Oil Demand Peak Before 2030",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/sinopec-releases-energy-outlook-annual-051800898.html",
+        "url": "https://finance.yahoo.com/economy/articles/uzbekistans-president-presents-agenda-middle-065700300.html",
         "source": "PR Newswire",
-        "published_at": "2026-12-15T05:18:00Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
+        "published_at": "2026-12-16T06:57:00Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Gold rises as lower oil prices ease inflation concerns, dollar caps gains",
+        "title": "Global Equities Sentiment ‘A Lot Worse’ Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments’ Drew Pettit",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-lower-oil-prices-051237789.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/global-equities-sentiment-lot-worse-065145088.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-16T06:51:45Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/msft-googl-cat-mdlz-bac-060327205.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-16T06:03:27Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/midweek-oil-wrap-brent-tumbles-055623151.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-16T05:56:23Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Rigetti Computing (RGTI) Jumps 7% on Bargain-Hunting",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-jumps-7-052653247.html",
+        "source": "Insider Monkey",
+        "published_at": "2026-12-16T05:26:53Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/viva-energy-warns-q4-loss-050000863.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-16T05:00:00Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045025457.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-16T04:50:25Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html",
         "source": "Investing.com",
-        "published_at": "2026-12-15T05:12:37Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/reliance-industries-stock-2-oil-051140255.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-15T05:11:40Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Asian stocks drop after Wall Street ends lower in a shaky day of trading",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-drop-wall-street-045210977.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-15T04:52:10Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/64-old-retiree-went-2008-042300909.html",
-        "source": "24/7 Wall St.",
-        "published_at": "2026-12-15T04:23:00Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
-        "summary": "",
-        "url": "https://finance.yahoo.com/news/oil-slips-surplus-concerns-even-014200363.html",
-        "source": "Reuters",
-        "published_at": "2026-12-15T04:19:28Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Boeing lands $19.5 billion aircraft deal, but there's a catch",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-lands-19-5-billion-033300924.html",
-        "source": "TheStreet",
-        "published_at": "2026-12-15T03:33:00Z",
-        "fetched_at": "2026-12-15T08:01:49Z",
+        "published_at": "2026-12-16T04:29:47Z",
+        "fetched_at": "2026-12-16T08:01:59Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -127,13 +127,24 @@
   },
   "tickers": {
     "515880.SS": {
-      "status": "empty",
+      "status": "ok",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "fetched_at": "2026-12-15T08:01:50Z",
-      "items": [],
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "fetched_at": "2026-12-16T08:02:01Z",
+      "items": [
+        {
+          "title": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3%",
+          "summary": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3% Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTWtieWZVQjh1OEJZNUhta0lxbG1CNlRURk15MEFKY3NFV1VUMHNrMXEzQzRqREliYkRVQjItbTNWX0N6QU1VTF9za0JuU01MSGc?oc=5",
+          "source": "Google News / Sohu",
+          "published_at": "2026-12-16T06:13:09Z",
+          "fetched_at": "2026-12-16T08:02:01Z",
+          "ticker": "515880.SS",
+          "source_tier": "aggregator"
+        }
+      ],
       "source_statuses": [
         {
           "source": "Yahoo Finance",
@@ -142,8 +153,8 @@
         },
         {
           "source": "Google News RSS",
-          "status": "empty",
-          "item_count": 0
+          "status": "ok",
+          "item_count": 1
         },
         {
           "source": "SEC EDGAR",
@@ -153,12 +164,12 @@
       ]
     },
     "512480.SS": {
-      "status": "partial_empty",
+      "status": "empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "fetched_at": "2026-12-15T08:01:52Z",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "fetched_at": "2026-12-16T08:02:04Z",
       "items": [],
       "source_statuses": [
         {
@@ -168,7 +179,7 @@
         },
         {
           "source": "Google News RSS",
-          "status": "failed",
+          "status": "empty",
           "item_count": 0
         },
         {
@@ -181,102 +192,112 @@
   },
   "items": [
     {
-      "title": "India-US agree to trade deal, targeting $500 billion trade by 2030",
+      "title": "Oil rebounds on US inventory draw, shipping tensions",
       "summary": "",
-      "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
       "source": "Reuters",
-      "published_at": "2026-12-15T07:16:13Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
+      "published_at": "2026-12-16T07:43:08Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "PetroTal Announces 2027 Guidance of 20,000-22,000 bopd and Reinstates Dividend",
+      "title": "UK inflation unexpectedly holds at 3.6% in November",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/petrotal-announces-2027-guidance-20-070000922.html",
-      "source": "TMX Newsfile",
-      "published_at": "2026-12-15T07:00:00Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
+      "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
+      "source": "Reuters",
+      "published_at": "2026-12-16T07:20:30Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Tom Lee Expects Stocks To Rebound Strongly In December, While BTIG's Jonathan Krinsky Sees More Downside Ahead",
+      "title": "Uzbekistan's President Presents the Agenda of Middle Powers at G20 Summit",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-expects-stocks-rebound-064730849.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-15T06:47:30Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Sinopec Releases Energy Outlook at Annual Beijing Forum, Sees Possible Oil Demand Peak Before 2030",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/sinopec-releases-energy-outlook-annual-051800898.html",
+      "url": "https://finance.yahoo.com/economy/articles/uzbekistans-president-presents-agenda-middle-065700300.html",
       "source": "PR Newswire",
-      "published_at": "2026-12-15T05:18:00Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
+      "published_at": "2026-12-16T06:57:00Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Gold rises as lower oil prices ease inflation concerns, dollar caps gains",
+      "title": "Global Equities Sentiment ‘A Lot Worse’ Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments’ Drew Pettit",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-lower-oil-prices-051237789.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/global-equities-sentiment-lot-worse-065145088.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-16T06:51:45Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3%",
+      "summary": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3% Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTWtieWZVQjh1OEJZNUhta0lxbG1CNlRURk15MEFKY3NFV1VUMHNrMXEzQzRqREliYkRVQjItbTNWX0N6QU1VTF9za0JuU01MSGc?oc=5",
+      "source": "Google News / Sohu",
+      "published_at": "2026-12-16T06:13:09Z",
+      "fetched_at": "2026-12-16T08:02:01Z",
+      "ticker": "515880.SS",
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-googl-cat-mdlz-bac-060327205.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-16T06:03:27Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/midweek-oil-wrap-brent-tumbles-055623151.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-16T05:56:23Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Rigetti Computing (RGTI) Jumps 7% on Bargain-Hunting",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-jumps-7-052653247.html",
+      "source": "Insider Monkey",
+      "published_at": "2026-12-16T05:26:53Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/viva-energy-warns-q4-loss-050000863.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-16T05:00:00Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045025457.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-16T04:50:25Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html",
       "source": "Investing.com",
-      "published_at": "2026-12-15T05:12:37Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/reliance-industries-stock-2-oil-051140255.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-15T05:11:40Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Asian stocks drop after Wall Street ends lower in a shaky day of trading",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-drop-wall-street-045210977.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-15T04:52:10Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/64-old-retiree-went-2008-042300909.html",
-      "source": "24/7 Wall St.",
-      "published_at": "2026-12-15T04:23:00Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
-      "summary": "",
-      "url": "https://finance.yahoo.com/news/oil-slips-surplus-concerns-even-014200363.html",
-      "source": "Reuters",
-      "published_at": "2026-12-15T04:19:28Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Boeing lands $19.5 billion aircraft deal, but there's a catch",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-lands-19-5-billion-033300924.html",
-      "source": "TheStreet",
-      "published_at": "2026-12-15T03:33:00Z",
-      "fetched_at": "2026-12-15T08:01:49Z",
+      "published_at": "2026-12-16T04:29:47Z",
+      "fetched_at": "2026-12-16T08:01:59Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
