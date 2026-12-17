@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "ok",
-  "generated_at": "2026-12-16T16:01:58+08:00",
-  "trade_date": "2026-12-16",
+  "status": "partial",
+  "generated_at": "2026-12-17T16:01:39+08:00",
+  "trade_date": "2026-12-17",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-16",
-    "fetched_at": "2026-12-16T08:01:59Z",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-17",
+    "fetched_at": "2026-12-17T08:01:40Z",
     "items": [
       {
-        "title": "Oil rebounds on US inventory draw, shipping tensions",
+        "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+        "url": "https://finance.yahoo.com/news/reliance-joins-ongc-repsol-deal-080004383.html",
+        "source": "Offshore Technology",
+        "published_at": "2026-12-17T08:00:04Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
         "source": "Reuters",
-        "published_at": "2026-12-16T07:43:08Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
+        "published_at": "2026-12-17T07:42:42Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "UK inflation unexpectedly holds at 3.6% in November",
+        "title": "Avengers: Doomsday box office outlook and the implications for Disney shares",
         "summary": "",
-        "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
-        "source": "Reuters",
-        "published_at": "2026-12-16T07:20:30Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Uzbekistan's President Presents the Agenda of Middle Powers at G20 Summit",
-        "summary": "",
-        "url": "https://finance.yahoo.com/economy/articles/uzbekistans-president-presents-agenda-middle-065700300.html",
-        "source": "PR Newswire",
-        "published_at": "2026-12-16T06:57:00Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Global Equities Sentiment ‘A Lot Worse’ Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments’ Drew Pettit",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/global-equities-sentiment-lot-worse-065145088.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-16T06:51:45Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/msft-googl-cat-mdlz-bac-060327205.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-16T06:03:27Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/midweek-oil-wrap-brent-tumbles-055623151.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-16T05:56:23Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Rigetti Computing (RGTI) Jumps 7% on Bargain-Hunting",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-jumps-7-052653247.html",
-        "source": "Insider Monkey",
-        "published_at": "2026-12-16T05:26:53Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/viva-energy-warns-q4-loss-050000863.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-16T05:00:00Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045025457.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-16T04:50:25Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html",
+        "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-box-office-outlook-072230176.html",
         "source": "Investing.com",
-        "published_at": "2026-12-16T04:29:47Z",
-        "fetched_at": "2026-12-16T08:01:59Z",
+        "published_at": "2026-12-17T07:22:30Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "How First Gate Model Sale Will Impact D Wave Quantum Stock",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/first-gate-model-sale-impact-070901542.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-17T07:09:01Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Reliance Joins Repsol in Deal to Boost Venezuelan Oil Output 30-Fold",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/reliance-joins-repsol-deal-boost-062500163.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-17T06:25:00Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-tanker-attacks-054000496.html",
+        "source": "Oilprice.com",
+        "published_at": "2026-12-17T05:40:00Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Are Chip Stocks Near a Bottom? Bank of America Lists 3 Things That Must Happen",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-near-bottom-bank-053854578.html",
+        "source": "BeInCrypto",
+        "published_at": "2026-12-17T05:38:54Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-17T05:06:24Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Singapore non-oil exports grow less than expected in Nov",
+        "summary": "",
+        "url": "https://finance.yahoo.com/economy/articles/singapore-non-oil-exports-grow-045401744.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-17T04:54:01Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Japan's crude import price hits yen record at $125.73 a barrel",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/japans-crude-import-price-hits-045126415.html",
+        "source": "IntelliNews",
+        "published_at": "2026-12-17T04:51:26Z",
+        "fetched_at": "2026-12-17T08:01:40Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -121,55 +121,18 @@
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 4
+        "item_count": 2
       }
     ]
   },
   "tickers": {
     "515880.SS": {
-      "status": "ok",
-      "query_type": "ticker",
-      "ticker": "515880.SS",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "fetched_at": "2026-12-16T08:02:01Z",
-      "items": [
-        {
-          "title": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3%",
-          "summary": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3% Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTWtieWZVQjh1OEJZNUhta0lxbG1CNlRURk15MEFKY3NFV1VUMHNrMXEzQzRqREliYkRVQjItbTNWX0N6QU1VTF9za0JuU01MSGc?oc=5",
-          "source": "Google News / Sohu",
-          "published_at": "2026-12-16T06:13:09Z",
-          "fetched_at": "2026-12-16T08:02:01Z",
-          "ticker": "515880.SS",
-          "source_tier": "aggregator"
-        }
-      ],
-      "source_statuses": [
-        {
-          "source": "Yahoo Finance",
-          "status": "empty",
-          "item_count": 0
-        },
-        {
-          "source": "Google News RSS",
-          "status": "ok",
-          "item_count": 1
-        },
-        {
-          "source": "SEC EDGAR",
-          "status": "empty",
-          "item_count": 0
-        }
-      ]
-    },
-    "512480.SS": {
       "status": "empty",
       "query_type": "ticker",
-      "ticker": "512480.SS",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "fetched_at": "2026-12-16T08:02:04Z",
+      "ticker": "515880.SS",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:01:41Z",
       "items": [],
       "source_statuses": [
         {
@@ -188,116 +151,132 @@
           "item_count": 0
         }
       ]
+    },
+    "512480.SS": {
+      "status": "partial_empty",
+      "query_type": "ticker",
+      "ticker": "512480.SS",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:01:43Z",
+      "items": [],
+      "source_statuses": [
+        {
+          "source": "Yahoo Finance",
+          "status": "empty",
+          "item_count": 0
+        },
+        {
+          "source": "Google News RSS",
+          "status": "failed",
+          "item_count": 0
+        },
+        {
+          "source": "SEC EDGAR",
+          "status": "empty",
+          "item_count": 0
+        }
+      ]
     }
   },
   "items": [
     {
-      "title": "Oil rebounds on US inventory draw, shipping tensions",
+      "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+      "url": "https://finance.yahoo.com/news/reliance-joins-ongc-repsol-deal-080004383.html",
+      "source": "Offshore Technology",
+      "published_at": "2026-12-17T08:00:04Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
       "source": "Reuters",
-      "published_at": "2026-12-16T07:43:08Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
+      "published_at": "2026-12-17T07:42:42Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "UK inflation unexpectedly holds at 3.6% in November",
+      "title": "Avengers: Doomsday box office outlook and the implications for Disney shares",
       "summary": "",
-      "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
-      "source": "Reuters",
-      "published_at": "2026-12-16T07:20:30Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Uzbekistan's President Presents the Agenda of Middle Powers at G20 Summit",
-      "summary": "",
-      "url": "https://finance.yahoo.com/economy/articles/uzbekistans-president-presents-agenda-middle-065700300.html",
-      "source": "PR Newswire",
-      "published_at": "2026-12-16T06:57:00Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Global Equities Sentiment ‘A Lot Worse’ Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments’ Drew Pettit",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/global-equities-sentiment-lot-worse-065145088.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-16T06:51:45Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3%",
-      "summary": "资本开支上修、1.6T光模块需求有望上行，通信ETF国泰（515880）标的指数大涨3% Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTWtieWZVQjh1OEJZNUhta0lxbG1CNlRURk15MEFKY3NFV1VUMHNrMXEzQzRqREliYkRVQjItbTNWX0N6QU1VTF9za0JuU01MSGc?oc=5",
-      "source": "Google News / Sohu",
-      "published_at": "2026-12-16T06:13:09Z",
-      "fetched_at": "2026-12-16T08:02:01Z",
-      "ticker": "515880.SS",
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-googl-cat-mdlz-bac-060327205.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-16T06:03:27Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/midweek-oil-wrap-brent-tumbles-055623151.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-16T05:56:23Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Rigetti Computing (RGTI) Jumps 7% on Bargain-Hunting",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-jumps-7-052653247.html",
-      "source": "Insider Monkey",
-      "published_at": "2026-12-16T05:26:53Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/viva-energy-warns-q4-loss-050000863.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-16T05:00:00Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-045025457.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-16T04:50:25Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html",
+      "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-box-office-outlook-072230176.html",
       "source": "Investing.com",
-      "published_at": "2026-12-16T04:29:47Z",
-      "fetched_at": "2026-12-16T08:01:59Z",
+      "published_at": "2026-12-17T07:22:30Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "How First Gate Model Sale Will Impact D Wave Quantum Stock",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/first-gate-model-sale-impact-070901542.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-17T07:09:01Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Reliance Joins Repsol in Deal to Boost Venezuelan Oil Output 30-Fold",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/reliance-joins-repsol-deal-boost-062500163.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-17T06:25:00Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-tanker-attacks-054000496.html",
+      "source": "Oilprice.com",
+      "published_at": "2026-12-17T05:40:00Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Are Chip Stocks Near a Bottom? Bank of America Lists 3 Things That Must Happen",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-near-bottom-bank-053854578.html",
+      "source": "BeInCrypto",
+      "published_at": "2026-12-17T05:38:54Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-17T05:06:24Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Singapore non-oil exports grow less than expected in Nov",
+      "summary": "",
+      "url": "https://finance.yahoo.com/economy/articles/singapore-non-oil-exports-grow-045401744.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-17T04:54:01Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Japan's crude import price hits yen record at $125.73 a barrel",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/japans-crude-import-price-hits-045126415.html",
+      "source": "IntelliNews",
+      "published_at": "2026-12-17T04:51:26Z",
+      "fetched_at": "2026-12-17T08:01:40Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
