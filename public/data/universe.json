@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T20:15:46.786Z",
+  "generatedAt": "2026-12-17T17:12:22.261Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-16T20:15:46.786Z"
+      "asOf": "2026-12-17T17:12:22.261Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-16T20:15:46.786Z"
+      "asOf": "2026-12-17T17:12:22.261Z"
     }
   ],
   "instruments": [
@@ -13218,6 +13218,17 @@
     {
       "symbol": "002716.SZ",
       "name": "湖南白银",
+      "market": "CN",
+      "exchange": "SZ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
+      "symbol": "002717.SZ",
+      "name": "*ST岭南",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -31729,17 +31740,6 @@
       "coverage": "current_listed_best_effort"
     },
     {
-      "symbol": "301661.SZ",
-      "name": "猎奇智能",
-      "market": "CN",
-      "exchange": "SZ",
-      "instrumentType": "stock",
-      "industry": null,
-      "listDate": null,
-      "source": "sina-market-center",
-      "coverage": "current_listed_best_effort"
-    },
-    {
       "symbol": "301662.SZ",
       "name": "宏工科技",
       "market": "CN",
@@ -32775,7 +32775,7 @@
     },
     {
       "symbol": "600098.SS",
-      "name": "广州发展",
+      "name": "XD广州发",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -35074,7 +35074,7 @@
     },
     {
       "symbol": "600372.SS",
-      "name": "中航机载",
+      "name": "XD中航机",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -39485,7 +39485,7 @@
     },
     {
       "symbol": "600887.SS",
-      "name": "XD伊利股",
+      "name": "伊利股份",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -39881,7 +39881,7 @@
     },
     {
       "symbol": "600961.SS",
-      "name": "XD株冶集",
+      "name": "株冶集团",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -42026,7 +42026,7 @@
     },
     {
       "symbol": "601788.SS",
-      "name": "XD光大证",
+      "name": "光大证券",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -45634,7 +45634,7 @@
     },
     {
       "symbol": "603325.SS",
-      "name": "博隆技术",
+      "name": "XD博隆技",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -53752,7 +53752,7 @@
     },
     {
       "symbol": "688318.SS",
-      "name": "XD财富趋",
+      "name": "财富趋势",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -54952,6 +54952,17 @@
     {
       "symbol": "688489.SS",
       "name": "三未信安",
+      "market": "CN",
+      "exchange": "SS",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
+      "symbol": "688496.SS",
+      "name": "*ST清越",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -58009,7 +58020,7 @@
     },
     {
       "symbol": "920062.BJ",
-      "name": "科润智控",
+      "name": "XD科润智",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -58406,17 +58417,6 @@
     {
       "symbol": "920112.BJ",
       "name": "巴兰仕",
-      "market": "CN",
-      "exchange": "BJ",
-      "instrumentType": "stock",
-      "industry": null,
-      "listDate": null,
-      "source": "sina-market-center",
-      "coverage": "current_listed_best_effort"
-    },
-    {
-      "symbol": "920113.BJ",
-      "name": "邦泽创科",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
