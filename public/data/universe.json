@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T17:12:22.261Z",
+  "generatedAt": "2026-12-18T16:45:48.342Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
-    "cnCurrentListedStocks": 5581,
+    "cnCurrentListedStocks": 5582,
     "cnConfiguredCore": 3,
     "usCore": 9,
     "hkCore": 1,
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-17T17:12:22.261Z"
+      "asOf": "2026-12-18T16:45:48.342Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-17T17:12:22.261Z"
+      "asOf": "2026-12-18T16:45:48.342Z"
     }
   ],
   "instruments": [
@@ -13218,17 +13218,6 @@
     {
       "symbol": "002716.SZ",
       "name": "湖南白银",
-      "market": "CN",
-      "exchange": "SZ",
-      "instrumentType": "stock",
-      "industry": null,
-      "listDate": null,
-      "source": "sina-market-center",
-      "coverage": "current_listed_best_effort"
-    },
-    {
-      "symbol": "002717.SZ",
-      "name": "*ST岭南",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -31740,6 +31729,17 @@
       "coverage": "current_listed_best_effort"
     },
     {
+      "symbol": "301661.SZ",
+      "name": "猎奇智能",
+      "market": "CN",
+      "exchange": "SZ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
       "symbol": "301662.SZ",
       "name": "宏工科技",
       "market": "CN",
@@ -32775,7 +32775,7 @@
     },
     {
       "symbol": "600098.SS",
-      "name": "XD广州发",
+      "name": "广州发展",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -33105,7 +33105,7 @@
     },
     {
       "symbol": "600132.SS",
-      "name": "重庆啤酒",
+      "name": "XD重庆啤",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -35074,7 +35074,7 @@
     },
     {
       "symbol": "600372.SS",
-      "name": "XD中航机",
+      "name": "中航机载",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -36163,7 +36163,7 @@
     },
     {
       "symbol": "600519.SS",
-      "name": "贵州茅台",
+      "name": "XD贵州茅",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -45634,7 +45634,7 @@
     },
     {
       "symbol": "603325.SS",
-      "name": "XD博隆技",
+      "name": "博隆技术",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -46602,7 +46602,7 @@
     },
     {
       "symbol": "603508.SS",
-      "name": "思维列控",
+      "name": "XD思维列",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -54961,17 +54961,6 @@
       "coverage": "current_listed_best_effort"
     },
     {
-      "symbol": "688496.SS",
-      "name": "*ST清越",
-      "market": "CN",
-      "exchange": "SS",
-      "instrumentType": "stock",
-      "industry": null,
-      "listDate": null,
-      "source": "sina-market-center",
-      "coverage": "current_listed_best_effort"
-    },
-    {
       "symbol": "688498.SS",
       "name": "源杰科技",
       "market": "CN",
@@ -58020,7 +58009,7 @@
     },
     {
       "symbol": "920062.BJ",
-      "name": "XD科润智",
+      "name": "科润智控",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -58316,6 +58305,17 @@
       "coverage": "current_listed_best_effort"
     },
     {
+      "symbol": "920097.BJ",
+      "name": "N泓毅",
+      "market": "CN",
+      "exchange": "BJ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
       "symbol": "920098.BJ",
       "name": "科隆新材",
       "market": "CN",
@@ -58426,6 +58426,17 @@
       "coverage": "current_listed_best_effort"
     },
     {
+      "symbol": "920113.BJ",
+      "name": "邦泽创科",
+      "market": "CN",
+      "exchange": "BJ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
       "symbol": "920116.BJ",
       "name": "星图测控",
       "market": "CN",
@@ -58482,7 +58493,7 @@
     },
     {
       "symbol": "920122.BJ",
-      "name": "中纺标",
+      "name": "XD中纺标",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -60308,7 +60319,7 @@
     },
     {
       "symbol": "920571.BJ",
-      "name": "国航远洋",
+      "name": "XD国航远",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
