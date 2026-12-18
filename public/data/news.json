@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "partial",
-  "generated_at": "2026-12-17T16:01:39+08:00",
-  "trade_date": "2026-12-17",
+  "status": "ok",
+  "generated_at": "2026-12-18T16:01:49+08:00",
+  "trade_date": "2026-12-18",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-17",
-    "fetched_at": "2026-12-17T08:01:40Z",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-18",
+    "fetched_at": "2026-12-18T08:01:51Z",
     "items": [
       {
-        "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
+        "title": "UK Stock Market Today: FTSE 100 Futures Rise On Global Tech And Growth Rebound",
         "summary": "",
-        "url": "https://finance.yahoo.com/news/reliance-joins-ongc-repsol-deal-080004383.html",
-        "source": "Offshore Technology",
-        "published_at": "2026-12-17T08:00:04Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
-        "source": "Reuters",
-        "published_at": "2026-12-17T07:42:42Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Avengers: Doomsday box office outlook and the implications for Disney shares",
-        "summary": "",
-        "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-box-office-outlook-072230176.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-17T07:22:30Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "How First Gate Model Sale Will Impact D Wave Quantum Stock",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/first-gate-model-sale-impact-070901542.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071428618.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-17T07:09:01Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
+        "published_at": "2026-12-18T07:14:28Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Reliance Joins Repsol in Deal to Boost Venezuelan Oil Output 30-Fold",
+        "title": "3 Oil Refiner Stocks To Watch As Crack Spreads Stay Elevated",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/reliance-joins-repsol-deal-boost-062500163.html",
+        "url": "https://finance.yahoo.com/energy/articles/3-oil-refiner-stocks-watch-061514912.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-18T06:15:14Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Analysis-Iran's economy is under siege, but resisting collapse",
+        "summary": "",
+        "url": "https://finance.yahoo.com/economy/articles/analysis-irans-economy-under-siege-060832348.html",
+        "source": "Reuters",
+        "published_at": "2026-12-18T06:08:32Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-set-5-weekly-055000690.html",
         "source": "Oilprice.com",
-        "published_at": "2026-12-17T06:25:00Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
+        "published_at": "2026-12-18T05:50:00Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+        "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-tanker-attacks-054000496.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-17T05:40:00Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-facing-doj-032348918.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-18T03:23:48Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Are Chip Stocks Near a Bottom? Bank of America Lists 3 Things That Must Happen",
+        "title": "Disney (DIS) Stock Looks Reasonable Despite Fresh Character AI News",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-near-bottom-bank-053854578.html",
-        "source": "BeInCrypto",
-        "published_at": "2026-12-17T05:38:54Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-looks-reasonable-032208277.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-18T03:22:08Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+        "title": "Truist names six energy stocks to buy for 2027 as oil volatility persists",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-17T05:06:24Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Singapore non-oil exports grow less than expected in Nov",
-        "summary": "",
-        "url": "https://finance.yahoo.com/economy/articles/singapore-non-oil-exports-grow-045401744.html",
+        "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
         "source": "Investing.com",
-        "published_at": "2026-12-17T04:54:01Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
+        "published_at": "2026-12-18T03:12:42Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Japan's crude import price hits yen record at $125.73 a barrel",
+        "title": "Oil set for weekly jump as Iran tanker attacks threaten supply",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/japans-crude-import-price-hits-045126415.html",
-        "source": "IntelliNews",
-        "published_at": "2026-12-17T04:51:26Z",
-        "fetched_at": "2026-12-17T08:01:40Z",
+        "url": "https://finance.yahoo.com/energy/articles/oil-steady-two-day-rally-023441609.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-18T02:34:41Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-18T02:09:49Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Walmart's major change could affect how customers shop",
+        "summary": "",
+        "url": "https://finance.yahoo.com/small-business/articles/walmarts-major-change-could-affect-013700923.html",
+        "source": "TheStreet",
+        "published_at": "2026-12-18T01:37:00Z",
+        "fetched_at": "2026-12-18T08:01:51Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,12 +116,12 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 48
+        "item_count": 49
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 2
+        "item_count": 4
       }
     ]
   },
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "fetched_at": "2026-12-17T08:01:41Z",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "fetched_at": "2026-12-18T08:01:53Z",
       "items": [],
       "source_statuses": [
         {
@@ -153,12 +153,12 @@
       ]
     },
     "512480.SS": {
-      "status": "partial_empty",
+      "status": "empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "fetched_at": "2026-12-17T08:01:43Z",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "fetched_at": "2026-12-18T08:01:55Z",
       "items": [],
       "source_statuses": [
         {
@@ -168,7 +168,7 @@
         },
         {
           "source": "Google News RSS",
-          "status": "failed",
+          "status": "empty",
           "item_count": 0
         },
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
+      "title": "UK Stock Market Today: FTSE 100 Futures Rise On Global Tech And Growth Rebound",
       "summary": "",
-      "url": "https://finance.yahoo.com/news/reliance-joins-ongc-repsol-deal-080004383.html",
-      "source": "Offshore Technology",
-      "published_at": "2026-12-17T08:00:04Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
-      "source": "Reuters",
-      "published_at": "2026-12-17T07:42:42Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Avengers: Doomsday box office outlook and the implications for Disney shares",
-      "summary": "",
-      "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-box-office-outlook-072230176.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-17T07:22:30Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "How First Gate Model Sale Will Impact D Wave Quantum Stock",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/first-gate-model-sale-impact-070901542.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071428618.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-17T07:09:01Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
+      "published_at": "2026-12-18T07:14:28Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Reliance Joins Repsol in Deal to Boost Venezuelan Oil Output 30-Fold",
+      "title": "3 Oil Refiner Stocks To Watch As Crack Spreads Stay Elevated",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/reliance-joins-repsol-deal-boost-062500163.html",
+      "url": "https://finance.yahoo.com/energy/articles/3-oil-refiner-stocks-watch-061514912.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-18T06:15:14Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Analysis-Iran's economy is under siege, but resisting collapse",
+      "summary": "",
+      "url": "https://finance.yahoo.com/economy/articles/analysis-irans-economy-under-siege-060832348.html",
+      "source": "Reuters",
+      "published_at": "2026-12-18T06:08:32Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-set-5-weekly-055000690.html",
       "source": "Oilprice.com",
-      "published_at": "2026-12-17T06:25:00Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
+      "published_at": "2026-12-18T05:50:00Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+      "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-tanker-attacks-054000496.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-17T05:40:00Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-facing-doj-032348918.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-18T03:23:48Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Are Chip Stocks Near a Bottom? Bank of America Lists 3 Things That Must Happen",
+      "title": "Disney (DIS) Stock Looks Reasonable Despite Fresh Character AI News",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-near-bottom-bank-053854578.html",
-      "source": "BeInCrypto",
-      "published_at": "2026-12-17T05:38:54Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-looks-reasonable-032208277.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-18T03:22:08Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+      "title": "Truist names six energy stocks to buy for 2027 as oil volatility persists",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-17T05:06:24Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Singapore non-oil exports grow less than expected in Nov",
-      "summary": "",
-      "url": "https://finance.yahoo.com/economy/articles/singapore-non-oil-exports-grow-045401744.html",
+      "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
       "source": "Investing.com",
-      "published_at": "2026-12-17T04:54:01Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
+      "published_at": "2026-12-18T03:12:42Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Japan's crude import price hits yen record at $125.73 a barrel",
+      "title": "Oil set for weekly jump as Iran tanker attacks threaten supply",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/japans-crude-import-price-hits-045126415.html",
-      "source": "IntelliNews",
-      "published_at": "2026-12-17T04:51:26Z",
-      "fetched_at": "2026-12-17T08:01:40Z",
+      "url": "https://finance.yahoo.com/energy/articles/oil-steady-two-day-rally-023441609.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-18T02:34:41Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-18T02:09:49Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Walmart's major change could affect how customers shop",
+      "summary": "",
+      "url": "https://finance.yahoo.com/small-business/articles/walmarts-major-change-could-affect-013700923.html",
+      "source": "TheStreet",
+      "published_at": "2026-12-18T01:37:00Z",
+      "fetched_at": "2026-12-18T08:01:51Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
