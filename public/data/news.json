@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T16:01:49+08:00",
-  "trade_date": "2026-12-18",
+  "generated_at": "2026-12-21T16:01:58+08:00",
+  "trade_date": "2026-12-21",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-18",
-    "fetched_at": "2026-12-18T08:01:51Z",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "fetched_at": "2026-12-21T08:02:00Z",
     "items": [
       {
-        "title": "UK Stock Market Today: FTSE 100 Futures Rise On Global Tech And Growth Rebound",
+        "title": "Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071428618.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-2026-rally-left-nuclear-074207508.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-21T07:42:07Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Thai Specialty Oils Leader Expands Inhibited Transformer Oil Supply in Indonesia as PLN Plans 108,000 MVA of New Substation Capacity",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/thai-specialty-oils-leader-expands-070900927.html",
+        "source": "PR Newswire",
+        "published_at": "2026-12-21T07:09:00Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-could-keep-beating-bitcoin-063338839.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-21T06:33:38Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/3-u-oil-stocks-cash-060849157.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-18T07:14:28Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
+        "published_at": "2026-12-21T06:08:49Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "3 Oil Refiner Stocks To Watch As Crack Spreads Stay Elevated",
+        "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/3-oil-refiner-stocks-watch-061514912.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-18T06:15:14Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Analysis-Iran's economy is under siege, but resisting collapse",
-        "summary": "",
-        "url": "https://finance.yahoo.com/economy/articles/analysis-irans-economy-under-siege-060832348.html",
-        "source": "Reuters",
-        "published_at": "2026-12-18T06:08:32Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-set-5-weekly-055000690.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
         "source": "Oilprice.com",
-        "published_at": "2026-12-18T05:50:00Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
+        "published_at": "2026-12-21T05:45:00Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
+        "title": "Walmart shoppers may be misreading a key sign hiding in sales",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-facing-doj-032348918.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-18T03:23:48Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Disney (DIS) Stock Looks Reasonable Despite Fresh Character AI News",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-looks-reasonable-032208277.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-18T03:22:08Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Truist names six energy stocks to buy for 2027 as oil volatility persists",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-18T03:12:42Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil set for weekly jump as Iran tanker attacks threaten supply",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-steady-two-day-rally-023441609.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-18T02:34:41Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-18T02:09:49Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Walmart's major change could affect how customers shop",
-        "summary": "",
-        "url": "https://finance.yahoo.com/small-business/articles/walmarts-major-change-could-affect-013700923.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-shoppers-may-misreading-key-053700992.html",
         "source": "TheStreet",
-        "published_at": "2026-12-18T01:37:00Z",
-        "fetched_at": "2026-12-18T08:01:51Z",
+        "published_at": "2026-12-21T05:37:00Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+        "source": "Reuters",
+        "published_at": "2026-12-21T05:33:48Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-stocks-052055213.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-21T05:20:55Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
+        "source": "Reuters",
+        "published_at": "2026-12-21T04:48:29Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+        "summary": "",
+        "url": "https://finance.yahoo.com/technology/articles/amazon-drone-delivery-bet-raises-043300909.html",
+        "source": "TheStreet",
+        "published_at": "2026-12-21T04:33:00Z",
+        "fetched_at": "2026-12-21T08:02:00Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,12 +116,12 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 49
+        "item_count": 50
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 4
+        "item_count": 3
       }
     ]
   },
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "fetched_at": "2026-12-18T08:01:53Z",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "fetched_at": "2026-12-21T08:02:01Z",
       "items": [],
       "source_statuses": [
         {
@@ -156,9 +156,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "fetched_at": "2026-12-18T08:01:55Z",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "fetched_at": "2026-12-21T08:02:02Z",
       "items": [],
       "source_statuses": [
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "UK Stock Market Today: FTSE 100 Futures Rise On Global Tech And Growth Rebound",
+      "title": "Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071428618.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-2026-rally-left-nuclear-074207508.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-21T07:42:07Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Thai Specialty Oils Leader Expands Inhibited Transformer Oil Supply in Indonesia as PLN Plans 108,000 MVA of New Substation Capacity",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/thai-specialty-oils-leader-expands-070900927.html",
+      "source": "PR Newswire",
+      "published_at": "2026-12-21T07:09:00Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-could-keep-beating-bitcoin-063338839.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-21T06:33:38Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/3-u-oil-stocks-cash-060849157.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-18T07:14:28Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
+      "published_at": "2026-12-21T06:08:49Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "3 Oil Refiner Stocks To Watch As Crack Spreads Stay Elevated",
+      "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/3-oil-refiner-stocks-watch-061514912.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-18T06:15:14Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Analysis-Iran's economy is under siege, but resisting collapse",
-      "summary": "",
-      "url": "https://finance.yahoo.com/economy/articles/analysis-irans-economy-under-siege-060832348.html",
-      "source": "Reuters",
-      "published_at": "2026-12-18T06:08:32Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-set-5-weekly-055000690.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
       "source": "Oilprice.com",
-      "published_at": "2026-12-18T05:50:00Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
+      "published_at": "2026-12-21T05:45:00Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
+      "title": "Walmart shoppers may be misreading a key sign hiding in sales",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-facing-doj-032348918.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-18T03:23:48Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Disney (DIS) Stock Looks Reasonable Despite Fresh Character AI News",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-looks-reasonable-032208277.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-18T03:22:08Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Truist names six energy stocks to buy for 2027 as oil volatility persists",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-18T03:12:42Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil set for weekly jump as Iran tanker attacks threaten supply",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-steady-two-day-rally-023441609.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-18T02:34:41Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-18T02:09:49Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Walmart's major change could affect how customers shop",
-      "summary": "",
-      "url": "https://finance.yahoo.com/small-business/articles/walmarts-major-change-could-affect-013700923.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-shoppers-may-misreading-key-053700992.html",
       "source": "TheStreet",
-      "published_at": "2026-12-18T01:37:00Z",
-      "fetched_at": "2026-12-18T08:01:51Z",
+      "published_at": "2026-12-21T05:37:00Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+      "source": "Reuters",
+      "published_at": "2026-12-21T05:33:48Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-stocks-052055213.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-21T05:20:55Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
+      "source": "Reuters",
+      "published_at": "2026-12-21T04:48:29Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+      "summary": "",
+      "url": "https://finance.yahoo.com/technology/articles/amazon-drone-delivery-bet-raises-043300909.html",
+      "source": "TheStreet",
+      "published_at": "2026-12-21T04:33:00Z",
+      "fetched_at": "2026-12-21T08:02:00Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
