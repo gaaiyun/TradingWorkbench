@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T16:45:48.342Z",
+  "generatedAt": "2026-12-21T20:12:27.507Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-18T16:45:48.342Z"
+      "asOf": "2026-12-21T20:12:27.507Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-18T16:45:48.342Z"
+      "asOf": "2026-12-21T20:12:27.507Z"
     }
   ],
   "instruments": [
@@ -8003,7 +8003,7 @@
     },
     {
       "symbol": "002203.SZ",
-      "name": "海亮股份",
+      "name": "海亮材料",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -33105,7 +33105,7 @@
     },
     {
       "symbol": "600132.SS",
-      "name": "XD重庆啤",
+      "name": "重庆啤酒",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -36163,7 +36163,7 @@
     },
     {
       "symbol": "600519.SS",
-      "name": "XD贵州茅",
+      "name": "贵州茅台",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -36537,7 +36537,7 @@
     },
     {
       "symbol": "600562.SS",
-      "name": "国睿科技",
+      "name": "XD国睿科",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41740,7 +41740,7 @@
     },
     {
       "symbol": "601619.SS",
-      "name": "嘉泽新能",
+      "name": "XD嘉泽新",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -46602,7 +46602,7 @@
     },
     {
       "symbol": "603508.SS",
-      "name": "XD思维列",
+      "name": "思维列控",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -48725,7 +48725,7 @@
     },
     {
       "symbol": "603883.SS",
-      "name": "老百姓",
+      "name": "XD老百姓",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -58306,7 +58306,7 @@
     },
     {
       "symbol": "920097.BJ",
-      "name": "N泓毅",
+      "name": "泓毅股份",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -58493,7 +58493,7 @@
     },
     {
       "symbol": "920122.BJ",
-      "name": "XD中纺标",
+      "name": "中纺标",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -60319,7 +60319,7 @@
     },
     {
       "symbol": "920571.BJ",
-      "name": "XD国航远",
+      "name": "国航远洋",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
