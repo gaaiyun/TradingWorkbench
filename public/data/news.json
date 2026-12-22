@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "status": "ok",
-  "generated_at": "2026-12-21T16:01:58+08:00",
-  "trade_date": "2026-12-21",
+  "status": "partial",
+  "generated_at": "2026-12-22T16:01:36+08:00",
+  "trade_date": "2026-12-22",
   "global": {
-    "status": "ok",
+    "status": "partial",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-21",
-    "fetched_at": "2026-12-21T08:02:00Z",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-22",
+    "fetched_at": "2026-12-22T08:01:37Z",
     "items": [
       {
-        "title": "Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts",
+        "title": "A sub-$800M silver developer sitting on $3.3B in project value",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-2026-rally-left-nuclear-074207508.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-21T07:42:07Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Thai Specialty Oils Leader Expands Inhibited Transformer Oil Supply in Indonesia as PLN Plans 108,000 MVA of New Substation Capacity",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/thai-specialty-oils-leader-expands-070900927.html",
-        "source": "PR Newswire",
-        "published_at": "2026-12-21T07:09:00Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-could-keep-beating-bitcoin-063338839.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-21T06:33:38Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/3-u-oil-stocks-cash-060849157.html",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/sub-800m-silver-developer-sitting-062348783.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-21T06:08:49Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
+        "published_at": "2026-12-22T06:23:48Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+        "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-21T05:45:00Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Walmart shoppers may be misreading a key sign hiding in sales",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-shoppers-may-misreading-key-053700992.html",
-        "source": "TheStreet",
-        "published_at": "2026-12-21T05:37:00Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+        "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html",
         "source": "Reuters",
-        "published_at": "2026-12-21T05:33:48Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
+        "published_at": "2026-12-22T04:49:52Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025",
+        "title": "Asian shares mostly fall after US approves chip exports controls on China",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-stocks-052055213.html",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html",
         "source": "Associated Press",
-        "published_at": "2026-12-21T05:20:55Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
+        "published_at": "2026-12-22T04:18:23Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+        "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
-        "source": "Reuters",
-        "published_at": "2026-12-21T04:48:29Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
+        "source": "Stocktwits",
+        "published_at": "2026-12-22T02:15:43Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+        "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
         "summary": "",
-        "url": "https://finance.yahoo.com/technology/articles/amazon-drone-delivery-bet-raises-043300909.html",
-        "source": "TheStreet",
-        "published_at": "2026-12-21T04:33:00Z",
-        "fetched_at": "2026-12-21T08:02:00Z",
+        "url": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-22T02:06:11Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Gold prices fall as dollar firms, Fed rate hike concerns weigh on bullion",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-22T01:31:58Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-vs-sofi-why-one-002731479.html",
+        "source": "Motley Fool",
+        "published_at": "2026-12-22T00:27:31Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-22T00:12:40Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+        "summary": "",
+        "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html",
+        "source": "MT Newswires",
+        "published_at": "2026-12-21T23:51:37Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+        "summary": "",
+        "url": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-21T23:30:22Z",
+        "fetched_at": "2026-12-22T08:01:37Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -120,8 +120,8 @@
       },
       {
         "source": "Federal Reserve",
-        "status": "ok",
-        "item_count": 3
+        "status": "failed",
+        "item_count": 0
       }
     ]
   },
@@ -130,9 +130,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "fetched_at": "2026-12-21T08:02:01Z",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "fetched_at": "2026-12-22T08:01:38Z",
       "items": [],
       "source_statuses": [
         {
@@ -153,12 +153,12 @@
       ]
     },
     "512480.SS": {
-      "status": "empty",
+      "status": "partial_empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "fetched_at": "2026-12-21T08:02:02Z",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "fetched_at": "2026-12-22T08:01:41Z",
       "items": [],
       "source_statuses": [
         {
@@ -168,7 +168,7 @@
         },
         {
           "source": "Google News RSS",
-          "status": "empty",
+          "status": "failed",
           "item_count": 0
         },
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts",
+      "title": "A sub-$800M silver developer sitting on $3.3B in project value",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-2026-rally-left-nuclear-074207508.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-21T07:42:07Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Thai Specialty Oils Leader Expands Inhibited Transformer Oil Supply in Indonesia as PLN Plans 108,000 MVA of New Substation Capacity",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/thai-specialty-oils-leader-expands-070900927.html",
-      "source": "PR Newswire",
-      "published_at": "2026-12-21T07:09:00Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-could-keep-beating-bitcoin-063338839.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-21T06:33:38Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/3-u-oil-stocks-cash-060849157.html",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/sub-800m-silver-developer-sitting-062348783.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-21T06:08:49Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
+      "published_at": "2026-12-22T06:23:48Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+      "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-21T05:45:00Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Walmart shoppers may be misreading a key sign hiding in sales",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-shoppers-may-misreading-key-053700992.html",
-      "source": "TheStreet",
-      "published_at": "2026-12-21T05:37:00Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+      "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html",
       "source": "Reuters",
-      "published_at": "2026-12-21T05:33:48Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
+      "published_at": "2026-12-22T04:49:52Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025",
+      "title": "Asian shares mostly fall after US approves chip exports controls on China",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-stocks-052055213.html",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html",
       "source": "Associated Press",
-      "published_at": "2026-12-21T05:20:55Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
+      "published_at": "2026-12-22T04:18:23Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
-      "source": "Reuters",
-      "published_at": "2026-12-21T04:48:29Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
+      "source": "Stocktwits",
+      "published_at": "2026-12-22T02:15:43Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+      "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
       "summary": "",
-      "url": "https://finance.yahoo.com/technology/articles/amazon-drone-delivery-bet-raises-043300909.html",
-      "source": "TheStreet",
-      "published_at": "2026-12-21T04:33:00Z",
-      "fetched_at": "2026-12-21T08:02:00Z",
+      "url": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-22T02:06:11Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Gold prices fall as dollar firms, Fed rate hike concerns weigh on bullion",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-22T01:31:58Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-vs-sofi-why-one-002731479.html",
+      "source": "Motley Fool",
+      "published_at": "2026-12-22T00:27:31Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-22T00:12:40Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+      "summary": "",
+      "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html",
+      "source": "MT Newswires",
+      "published_at": "2026-12-21T23:51:37Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+      "summary": "",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-21T23:30:22Z",
+      "fetched_at": "2026-12-22T08:01:37Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
