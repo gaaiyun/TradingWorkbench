@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T20:12:27.507Z",
+  "generatedAt": "2026-12-22T17:57:39.319Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-21T20:12:27.507Z"
+      "asOf": "2026-12-22T17:57:39.319Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-21T20:12:27.507Z"
+      "asOf": "2026-12-22T17:57:39.319Z"
     }
   ],
   "instruments": [
@@ -36537,7 +36537,7 @@
     },
     {
       "symbol": "600562.SS",
-      "name": "XD国睿科",
+      "name": "国睿科技",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -41740,7 +41740,7 @@
     },
     {
       "symbol": "601619.SS",
-      "name": "XD嘉泽新",
+      "name": "嘉泽新能",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -48725,7 +48725,7 @@
     },
     {
       "symbol": "603883.SS",
-      "name": "XD老百姓",
+      "name": "老百姓",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
