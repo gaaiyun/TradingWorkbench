@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T17:57:39.319Z",
+  "generatedAt": "2026-12-23T17:53:08.363Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
-    "cnCurrentListedStocks": 5582,
+    "cnCurrentListedStocks": 5583,
     "cnConfiguredCore": 3,
     "usCore": 9,
     "hkCore": 1,
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-22T17:57:39.319Z"
+      "asOf": "2026-12-23T17:53:08.363Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-22T17:57:39.319Z"
+      "asOf": "2026-12-23T17:53:08.363Z"
     }
   ],
   "instruments": [
@@ -31685,6 +31685,17 @@
       "coverage": "current_listed_best_effort"
     },
     {
+      "symbol": "301639.SZ",
+      "name": "N优邦",
+      "market": "CN",
+      "exchange": "SZ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
       "symbol": "301655.SZ",
       "name": "绿控传动",
       "market": "CN",
@@ -44501,7 +44512,7 @@
     },
     {
       "symbol": "603194.SS",
-      "name": "中力股份",
+      "name": "XD中力股",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -45942,7 +45953,7 @@
     },
     {
       "symbol": "603360.SS",
-      "name": "百傲化学",
+      "name": "ST百傲",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -46987,7 +46998,7 @@
     },
     {
       "symbol": "603589.SS",
-      "name": "口子窖",
+      "name": "XD口子窖",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -51134,7 +51145,7 @@
     },
     {
       "symbol": "688045.SS",
-      "name": "必易微",
+      "name": "XD必易微",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
