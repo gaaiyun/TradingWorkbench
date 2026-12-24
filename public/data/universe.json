@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T17:53:08.363Z",
+  "generatedAt": "2026-12-24T17:42:01.437Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-23T17:53:08.363Z"
+      "asOf": "2026-12-24T17:42:01.437Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-23T17:53:08.363Z"
+      "asOf": "2026-12-24T17:42:01.437Z"
     }
   ],
   "instruments": [
@@ -31686,7 +31686,7 @@
     },
     {
       "symbol": "301639.SZ",
-      "name": "N优邦",
+      "name": "C优邦",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -34095,7 +34095,7 @@
     },
     {
       "symbol": "600251.SS",
-      "name": "新疆冠农",
+      "name": "XD新疆冠",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -44512,7 +44512,7 @@
     },
     {
       "symbol": "603194.SS",
-      "name": "XD中力股",
+      "name": "中力股份",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -46998,7 +46998,7 @@
     },
     {
       "symbol": "603589.SS",
-      "name": "XD口子窖",
+      "name": "口子窖",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -51145,7 +51145,7 @@
     },
     {
       "symbol": "688045.SS",
-      "name": "XD必易微",
+      "name": "必易微",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -56810,7 +56810,7 @@
     },
     {
       "symbol": "688717.SS",
-      "name": "艾罗能源",
+      "name": "XD艾罗能",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -58493,7 +58493,7 @@
     },
     {
       "symbol": "920121.BJ",
-      "name": "江天科技",
+      "name": "XD江天科",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
