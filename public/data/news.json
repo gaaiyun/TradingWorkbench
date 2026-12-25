@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T16:01:44+08:00",
-  "trade_date": "2026-12-24",
+  "generated_at": "2026-12-25T16:01:46+08:00",
+  "trade_date": "2026-12-25",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-17",
-    "end_date": "2026-12-24",
-    "fetched_at": "2026-12-24T08:01:45Z",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "fetched_at": "2026-12-25T08:01:48Z",
     "items": [
       {
-        "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+        "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html",
-        "source": "AFP",
-        "published_at": "2026-12-24T07:26:44Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071421703.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-24T07:14:21Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
+        "published_at": "2026-12-25T05:14:21Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+        "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
         "summary": "",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-panw-anthropic-enterprise-rivals-070208185.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-24T07:02:08Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-fall-japan-china-us-043403951.html",
+        "source": "Associated Press",
+        "published_at": "2026-12-25T04:34:03Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious",
+        "title": "Bank Stocks Just Entered a Bear Market—Here’s Why Hedge Funds Are Betting on These 5 Stocks",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-24T04:08:02Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
+        "source": "Insider Monkey",
+        "published_at": "2026-12-25T02:16:52Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
+        "title": "Diageo (LSE:DGE) Stock Gets Fair Value Bump After Q1 Sales Prompt Analyst Revisions",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-032213998.html",
-        "source": "Benzinga",
-        "published_at": "2026-12-24T03:22:13Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil extends losses as traders weigh Middle East risks against resilient supply",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-holds-losses-traders-weigh-023224747.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-24T02:32:24Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/middle-east-supply-risks-altering-001408246.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/diageo-lse-dge-stock-gets-020830459.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-24T00:14:08Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
+        "published_at": "2026-12-25T02:08:30Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "What Aya Gold & Silver (TSX:AYA)'s Boumadine Progress Means For Shareholders",
+        "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-231427739.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-23T23:14:27Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
+        "published_at": "2026-12-25T00:12:32Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Soybeans Rally Back into Wednesday’s Close",
+        "title": "Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/soybeans-rally-back-wednesday-close-231300011.html",
-        "source": "Barchart",
-        "published_at": "2026-12-23T23:13:00Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-vs-ibm-stock-231001119.html",
+        "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-opened-977-million-000301903.html",
         "source": "Motley Fool",
-        "published_at": "2026-12-23T23:10:01Z",
-        "fetched_at": "2026-12-24T08:01:45Z",
+        "published_at": "2026-12-25T00:03:01Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+        "summary": "",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-law-forces-companies-let-000000589.html",
+        "source": "TheStreet",
+        "published_at": "2026-12-25T00:00:00Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-beats-stock-market-214505906.html",
+        "source": "Zacks",
+        "published_at": "2026-12-24T21:45:05Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Investors feel holiday cheer, but how long will the good times last?",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-feel-holiday-cheer-long-164402258.html",
+        "source": "CBS News",
+        "published_at": "2026-12-24T21:39:35Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-stock-rgti-still-leap-213931389.html",
+        "source": "TipRanks",
+        "published_at": "2026-12-24T21:39:31Z",
+        "fetched_at": "2026-12-25T08:01:48Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,35 +116,24 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 49
+        "item_count": 48
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 4
+        "item_count": 1
       }
     ]
   },
   "tickers": {
     "515880.SS": {
-      "status": "ok",
+      "status": "empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "fetched_at": "2026-12-24T08:01:46Z",
-      "items": [
-        {
-          "title": "通信ETF国泰：12月23日融资买入8616.7万元，融资融券余额9.12亿元",
-          "summary": "通信ETF国泰：12月23日融资买入8616.7万元，融资融券余额9.12亿元 搜狐网",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnI3bUE0TnowQTVBbjQyeWNrNmhUMkpFMG9UakZsZ3BFNzBwTHZ4eV9mU0czRVVDTjNjVHlZNGN1RWZUR2t0c1ZNV00xOUxRQmk1bWR0UnhDdG5oRmhKNHl4NmFjSXNuS21tNDVKVVRnakpNTlpyOXRRVVNWcjAxUTlEYmJLTklL?oc=5",
-          "source": "Google News / 搜狐网",
-          "published_at": "2026-12-24T05:24:20Z",
-          "fetched_at": "2026-12-24T08:01:46Z",
-          "ticker": "515880.SS",
-          "source_tier": "aggregator"
-        }
-      ],
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "fetched_at": "2026-12-25T08:01:50Z",
+      "items": [],
       "source_statuses": [
         {
           "source": "Yahoo Finance",
@@ -153,8 +142,8 @@
         },
         {
           "source": "Google News RSS",
-          "status": "ok",
-          "item_count": 1
+          "status": "empty",
+          "item_count": 0
         },
         {
           "source": "SEC EDGAR",
@@ -167,9 +156,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "fetched_at": "2026-12-24T08:01:49Z",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "fetched_at": "2026-12-25T08:01:52Z",
       "items": [],
       "source_statuses": [
         {
@@ -192,112 +181,102 @@
   },
   "items": [
     {
-      "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+      "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html",
-      "source": "AFP",
-      "published_at": "2026-12-24T07:26:44Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071421703.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-24T07:14:21Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
+      "published_at": "2026-12-25T05:14:21Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
       "summary": "",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ibm-panw-anthropic-enterprise-rivals-070208185.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-24T07:02:08Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-fall-japan-china-us-043403951.html",
+      "source": "Associated Press",
+      "published_at": "2026-12-25T04:34:03Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "通信ETF国泰：12月23日融资买入8616.7万元，融资融券余额9.12亿元",
-      "summary": "通信ETF国泰：12月23日融资买入8616.7万元，融资融券余额9.12亿元 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnI3bUE0TnowQTVBbjQyeWNrNmhUMkpFMG9UakZsZ3BFNzBwTHZ4eV9mU0czRVVDTjNjVHlZNGN1RWZUR2t0c1ZNV00xOUxRQmk1bWR0UnhDdG5oRmhKNHl4NmFjSXNuS21tNDVKVVRnakpNTlpyOXRRVVNWcjAxUTlEYmJLTklL?oc=5",
-      "source": "Google News / 搜狐网",
-      "published_at": "2026-12-24T05:24:20Z",
-      "fetched_at": "2026-12-24T08:01:46Z",
-      "ticker": "515880.SS",
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious",
+      "title": "Bank Stocks Just Entered a Bear Market—Here’s Why Hedge Funds Are Betting on These 5 Stocks",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-24T04:08:02Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
+      "source": "Insider Monkey",
+      "published_at": "2026-12-25T02:16:52Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
+      "title": "Diageo (LSE:DGE) Stock Gets Fair Value Bump After Q1 Sales Prompt Analyst Revisions",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-032213998.html",
-      "source": "Benzinga",
-      "published_at": "2026-12-24T03:22:13Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil extends losses as traders weigh Middle East risks against resilient supply",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-holds-losses-traders-weigh-023224747.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-24T02:32:24Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/middle-east-supply-risks-altering-001408246.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/diageo-lse-dge-stock-gets-020830459.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-24T00:14:08Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
+      "published_at": "2026-12-25T02:08:30Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "What Aya Gold & Silver (TSX:AYA)'s Boumadine Progress Means For Shareholders",
+      "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-231427739.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-23T23:14:27Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
+      "published_at": "2026-12-25T00:12:32Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Soybeans Rally Back into Wednesday’s Close",
+      "title": "Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/soybeans-rally-back-wednesday-close-231300011.html",
-      "source": "Barchart",
-      "published_at": "2026-12-23T23:13:00Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-vs-ibm-stock-231001119.html",
+      "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-opened-977-million-000301903.html",
       "source": "Motley Fool",
-      "published_at": "2026-12-23T23:10:01Z",
-      "fetched_at": "2026-12-24T08:01:45Z",
+      "published_at": "2026-12-25T00:03:01Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+      "summary": "",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-law-forces-companies-let-000000589.html",
+      "source": "TheStreet",
+      "published_at": "2026-12-25T00:00:00Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-beats-stock-market-214505906.html",
+      "source": "Zacks",
+      "published_at": "2026-12-24T21:45:05Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Investors feel holiday cheer, but how long will the good times last?",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-feel-holiday-cheer-long-164402258.html",
+      "source": "CBS News",
+      "published_at": "2026-12-24T21:39:35Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-stock-rgti-still-leap-213931389.html",
+      "source": "TipRanks",
+      "published_at": "2026-12-24T21:39:31Z",
+      "fetched_at": "2026-12-25T08:01:48Z",
       "ticker": null,
       "source_tier": "aggregator"
     }

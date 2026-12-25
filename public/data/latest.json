@@ -1,7 +1,7 @@
 {
   "status": "failed",
-  "generated_at": "2026-12-24T16:01:44+08:00",
-  "trade_date": "2026-12-24",
+  "generated_at": "2026-12-25T16:01:46+08:00",
+  "trade_date": "2026-12-25",
   "provider": "openai_compatible",
   "analysts": [
     "market",
@@ -19,19 +19,19 @@
     "kind": "monitor"
   },
   "run": {
-    "id": "51541192261",
+    "id": "51751713810",
     "attempt": "1",
     "workflow": "daily-analysis",
-    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/51541192261"
+    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/51751713810"
   },
   "identity": {
     "scope": "profile",
     "kind": "monitor",
-    "runId": "51541192261",
+    "runId": "51751713810",
     "profileId": "cn-semi-comms",
     "requestId": null,
-    "slotId": "slot-69eb0738846a35590940abb7ca699cf72c58f6e645357e691fc5c8645091dc45",
-    "scheduledFor": "2026-12-24T07:17:15.000Z"
+    "slotId": "slot-4ac0df85f38f1f17ef0f6e147bb233a14f66ac625ede82ce328062186eca0b7f",
+    "scheduledFor": "2026-12-25T07:17:15.000Z"
   },
   "rating_tiers": [
     "Sell",
@@ -49,12 +49,12 @@
       "decision_excerpt": "",
       "analysis_status": "data_validation_failed",
       "audit_status": "invalidated",
-      "error": "CN_CLOSE_MISMATCH",
-      "error_code": "CN_CLOSE_MISMATCH",
       "evidence_publish": {
-        "published": false,
-        "reason": "CN_CLOSE_MISMATCH"
-      }
+        "published": true,
+        "status": 201
+      },
+      "error_code": "CN_DIRECT_SERIES_UNAVAILABLE",
+      "error": "CN_DIRECT_SERIES_UNAVAILABLE"
     },
     {
       "ticker": "512480.SS",
@@ -64,12 +64,12 @@
       "decision_excerpt": "",
       "analysis_status": "data_validation_failed",
       "audit_status": "invalidated",
-      "error": "CN_CLOSE_MISMATCH",
-      "error_code": "CN_CLOSE_MISMATCH",
       "evidence_publish": {
-        "published": false,
-        "reason": "CN_CLOSE_MISMATCH"
-      }
+        "published": true,
+        "status": 201
+      },
+      "error_code": "CN_DIRECT_SERIES_UNAVAILABLE",
+      "error": "CN_DIRECT_SERIES_UNAVAILABLE"
     }
   ]
 }
