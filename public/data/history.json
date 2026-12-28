@@ -1,5 +1,65 @@
 [
   {
+    "trade_date": "2026-12-28",
+    "generated_at": "2026-12-28T16:01:46+08:00",
+    "provider": "openai_compatible",
+    "results": [
+      {
+        "ticker": "515880.SS",
+        "rating": null,
+        "report": null,
+        "files": {},
+        "error": true,
+        "error_code": "CN_CLOSE_MISMATCH",
+        "analysis_status": "data_validation_failed",
+        "audit_status": "invalidated",
+        "evidence_publish": {
+          "published": false,
+          "reason": "CN_CLOSE_MISMATCH"
+        }
+      },
+      {
+        "ticker": "512480.SS",
+        "rating": null,
+        "report": null,
+        "files": {},
+        "error": true,
+        "error_code": "CN_CLOSE_MISMATCH",
+        "analysis_status": "data_validation_failed",
+        "audit_status": "invalidated",
+        "evidence_publish": {
+          "published": false,
+          "reason": "CN_CLOSE_MISMATCH"
+        }
+      }
+    ],
+    "request": {
+      "requestId": null,
+      "analysts": [
+        "market",
+        "news",
+        "fundamentals"
+      ],
+      "researchDepth": "standard",
+      "kind": "monitor"
+    },
+    "run": {
+      "id": "52252682931",
+      "attempt": "1",
+      "workflow": "daily-analysis",
+      "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52252682931"
+    },
+    "identity": {
+      "scope": "profile",
+      "kind": "monitor",
+      "runId": "52252682931",
+      "profileId": "cn-semi-comms",
+      "requestId": null,
+      "slotId": "slot-a880373bb8f8460eaab8f970cf1795222e20fbe0a47a62948229ffdbc57bdbd6",
+      "scheduledFor": "2026-12-28T07:19:27.000Z"
+    }
+  },
+  {
     "trade_date": "2026-12-25",
     "generated_at": "2026-12-25T16:01:46+08:00",
     "provider": "openai_compatible",
@@ -3249,84 +3309,6 @@
       "requestId": null,
       "slotId": "slot-1c3f9df836667d83451a5ef0b9d519e9bf25a1f31dee8d3f114e799a54c74822",
       "scheduledFor": "2026-10-07T07:17:15.000Z"
-    }
-  },
-  {
-    "trade_date": "2026-10-06",
-    "generated_at": "2026-10-06T15:51:35+08:00",
-    "provider": "openai_compatible",
-    "results": [
-      {
-        "ticker": "515880.SS",
-        "rating": null,
-        "report": null,
-        "files": {},
-        "error": true,
-        "analysis_status": "data_validation_failed",
-        "audit_status": "invalidated",
-        "evidence_publish": {
-          "published": true,
-          "status": 201
-        }
-      },
-      {
-        "ticker": "512480.SS",
-        "rating": "Not Rated",
-        "report": "reports/512480.SS/2026-10-06/complete_report.md",
-        "files": {
-          "fundamentals": "reports/512480.SS/2026-10-06/1_analysts/fundamentals.md",
-          "market": "reports/512480.SS/2026-10-06/1_analysts/market.md",
-          "news": "reports/512480.SS/2026-10-06/1_analysts/news.md",
-          "bear": "reports/512480.SS/2026-10-06/2_research/bear.md",
-          "bull": "reports/512480.SS/2026-10-06/2_research/bull.md",
-          "manager": "reports/512480.SS/2026-10-06/2_research/manager.md",
-          "trader": "reports/512480.SS/2026-10-06/3_trading/trader.md",
-          "aggressive": "reports/512480.SS/2026-10-06/4_risk/aggressive.md",
-          "conservative": "reports/512480.SS/2026-10-06/4_risk/conservative.md",
-          "neutral": "reports/512480.SS/2026-10-06/4_risk/neutral.md",
-          "decision": "reports/512480.SS/2026-10-06/5_portfolio/decision.md",
-          "complete_report": "reports/512480.SS/2026-10-06/complete_report.md"
-        },
-        "error": false,
-        "analysis_status": "insufficient_evidence",
-        "audit_status": "legacy_unverified",
-        "evidence_publish": {
-          "published": true,
-          "status": 201
-        },
-        "marketHistory": {
-          "source": "yahoo",
-          "adjustment": "mixed",
-          "barCount": 699,
-          "startAt": "2023-11-29T16:00:00Z",
-          "endAt": "2026-09-30T01:30:00Z"
-        }
-      }
-    ],
-    "request": {
-      "requestId": null,
-      "analysts": [
-        "market",
-        "news",
-        "fundamentals"
-      ],
-      "researchDepth": "standard",
-      "kind": "monitor"
-    },
-    "run": {
-      "id": "37432221637",
-      "attempt": "1",
-      "workflow": "daily-analysis",
-      "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/37432221637"
-    },
-    "identity": {
-      "scope": "profile",
-      "kind": "monitor",
-      "runId": "37432221637",
-      "profileId": "cn-semi-comms",
-      "requestId": null,
-      "slotId": "slot-e9f1595f3fd913ed71708075e25f83f03d33f7d5320aba2a723dcbb94ab92f95",
-      "scheduledFor": "2026-10-06T07:17:48.000Z"
     }
   }
 ]
