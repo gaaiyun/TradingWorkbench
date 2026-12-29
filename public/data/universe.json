@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T17:42:01.437Z",
+  "generatedAt": "2026-12-29T18:46:50.674Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
-    "cnCurrentListedStocks": 5583,
+    "cnCurrentListedStocks": 5584,
     "cnConfiguredCore": 3,
     "usCore": 9,
     "hkCore": 1,
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-24T17:42:01.437Z"
+      "asOf": "2026-12-29T18:46:50.674Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-24T17:42:01.437Z"
+      "asOf": "2026-12-29T18:46:50.674Z"
     }
   ],
   "instruments": [
@@ -12964,7 +12964,7 @@
     },
     {
       "symbol": "002689.SZ",
-      "name": "ST远智",
+      "name": "远大智能",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -34095,7 +34095,7 @@
     },
     {
       "symbol": "600251.SS",
-      "name": "XD新疆冠",
+      "name": "新疆冠农",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -38759,7 +38759,7 @@
     },
     {
       "symbol": "600807.SS",
-      "name": "济高发展",
+      "name": "ST高发",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -56810,7 +56810,7 @@
     },
     {
       "symbol": "688717.SS",
-      "name": "XD艾罗能",
+      "name": "艾罗能源",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -57381,6 +57381,17 @@
       "coverage": "current_listed_best_effort"
     },
     {
+      "symbol": "688815.SS",
+      "name": "C羲禾",
+      "market": "CN",
+      "exchange": "SS",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
       "symbol": "688816.SS",
       "name": "易思维",
       "market": "CN",
@@ -57470,7 +57481,7 @@
     },
     {
       "symbol": "688835.SS",
-      "name": "高凯技术",
+      "name": "XD高凯技",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -58493,7 +58504,7 @@
     },
     {
       "symbol": "920121.BJ",
-      "name": "XD江天科",
+      "name": "江天科技",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
