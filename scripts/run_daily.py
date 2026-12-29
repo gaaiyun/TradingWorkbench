@@ -327,6 +327,41 @@ def _closing_rows(symbol: str) -> list[dict[str, Any]]:
     return rows if isinstance(rows, list) else []
 
 
+def _tencent_closing_rows(symbol: str) -> list[dict[str, Any]]:
+    """工作台无数据时直取监控器使用的腾讯不复权五分钟线。"""
+    import requests
+
+    code, _, suffix = symbol.partition(".")
+    if suffix not in {"SS", "SZ"} or len(code) != 6 or not code.isdigit():
+        return []
+    key = ("sh" if suffix == "SS" else "sz") + code
+    try:
+        response = requests.get(
+            "https://ifzq.gtimg.cn/appstock/app/kline/mkline",
+            params={"param": f"{key},m5,,200"}, timeout=15,
+        )
+        response.raise_for_status()
+        payload = response.json()
+        if payload["code"] != 0:
+            return []
+        closes = []
+        for row in payload["data"][key]["m5"]:
+            stamp = datetime.strptime(row[0], "%Y%m%d%H%M").replace(tzinfo=CST)
+            if stamp.strftime("%Y%m%d%H%M") != row[0]:
+                return []
+            if (stamp.hour, stamp.minute) != (15, 0):
+                continue
+            opening, close, high, low, volume = map(float, row[1:6])
+            if (not all(math.isfinite(n) for n in (opening, close, high, low, volume))
+                    or volume < 0 or not 0 < low <= min(opening, close) <= max(opening, close) <= high):
+                return []
+            closes.append({"ts": stamp.isoformat(), "close": close})
+        return closes
+    except (requests.RequestException, KeyError, IndexError, TypeError, ValueError, OverflowError) as exc:
+        print(f"[CN_CLOSE] {symbol} tencent-m5 {type(exc).__name__}")
+        return []
+
+
 def _check_cn_closes(bars, intraday, trade_date):
     """Check the two closes used in the daily return, using Shanghai session dates."""
     def prices(rows, require_final=False):
@@ -1214,7 +1249,15 @@ def run_ticker(ticker: str, trade_date: str, analysts: list[str], reports_dir: P
     asset_type = detect_asset_type(symbol).value
     issue = None
     if symbol.endswith((".SS", ".SZ")) and asset_type == "cn_etf" and evidence_packet.get("canRate"):
-        issue = _check_cn_closes(evidence_packet.get("bars", []), _closing_rows(symbol), trade_date)
+        intraday = _closing_rows(symbol)
+        source = "workbench"
+        if not intraday and os.environ.get("TRADINGAGENTS_CN_ETF_DIRECT") == "1":
+            intraday = _tencent_closing_rows(symbol)
+            source = "tencent-m5-direct"
+        bars = evidence_packet.get("bars", [])
+        issue = _check_cn_closes(bars, intraday, trade_date)
+        print(f"[CN_CLOSE] {symbol} target={trade_date} source={source} "
+              f"result={issue or 'confirmed'} closes={[row['close'] for row in bars[-2:]]}")
     if issue:
         return {
             "ticker": symbol, "rating": None, "report": None, "files": {},
