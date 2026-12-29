@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-29T22:10:41+08:00",
+  "generated_at": "2026-12-29T22:27:46+08:00",
   "trade_date": "2026-12-29",
   "provider": "openai_compatible",
   "analysts": [
@@ -19,15 +19,15 @@
     "kind": "manual"
   },
   "run": {
-    "id": "52538029773",
+    "id": "52541193375",
     "attempt": "1",
     "workflow": "daily-analysis",
-    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52538029773"
+    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52541193375"
   },
   "identity": {
     "scope": "profile",
     "kind": "manual",
-    "runId": "52538029773",
+    "runId": "52541193375",
     "profileId": "cn-semi-comms",
     "requestId": null,
     "slotId": null,
@@ -43,31 +43,31 @@
   "results": [
     {
       "ticker": "515880.SS",
-      "rating": "Not Rated",
-      "report": "reports/515880.SS/2026-12-29/complete_report.md",
+      "rating": "Underweight",
+      "report": "reports/515880.SS/2026-12-29-v2/complete_report.md",
       "files": {
-        "fundamentals": "reports/515880.SS/2026-12-29/1_analysts/fundamentals.md",
-        "market": "reports/515880.SS/2026-12-29/1_analysts/market.md",
-        "news": "reports/515880.SS/2026-12-29/1_analysts/news.md",
-        "bear": "reports/515880.SS/2026-12-29/2_research/bear.md",
-        "bull": "reports/515880.SS/2026-12-29/2_research/bull.md",
-        "manager": "reports/515880.SS/2026-12-29/2_research/manager.md",
-        "trader": "reports/515880.SS/2026-12-29/3_trading/trader.md",
-        "aggressive": "reports/515880.SS/2026-12-29/4_risk/aggressive.md",
-        "conservative": "reports/515880.SS/2026-12-29/4_risk/conservative.md",
-        "neutral": "reports/515880.SS/2026-12-29/4_risk/neutral.md",
-        "decision": "reports/515880.SS/2026-12-29/5_portfolio/decision.md",
-        "complete_report": "reports/515880.SS/2026-12-29/complete_report.md"
+        "fundamentals": "reports/515880.SS/2026-12-29-v2/1_analysts/fundamentals.md",
+        "market": "reports/515880.SS/2026-12-29-v2/1_analysts/market.md",
+        "news": "reports/515880.SS/2026-12-29-v2/1_analysts/news.md",
+        "bear": "reports/515880.SS/2026-12-29-v2/2_research/bear.md",
+        "bull": "reports/515880.SS/2026-12-29-v2/2_research/bull.md",
+        "manager": "reports/515880.SS/2026-12-29-v2/2_research/manager.md",
+        "trader": "reports/515880.SS/2026-12-29-v2/3_trading/trader.md",
+        "aggressive": "reports/515880.SS/2026-12-29-v2/4_risk/aggressive.md",
+        "conservative": "reports/515880.SS/2026-12-29-v2/4_risk/conservative.md",
+        "neutral": "reports/515880.SS/2026-12-29-v2/4_risk/neutral.md",
+        "decision": "reports/515880.SS/2026-12-29-v2/5_portfolio/decision.md",
+        "complete_report": "reports/515880.SS/2026-12-29-v2/complete_report.md"
       },
-      "decision_excerpt": "",
+      "decision_excerpt": "**Rating**: Underweight  \n**Executive Summary**: 收盘价低于MA20与MA60并处于严格熊市均线对齐状态，MACD柱状图为负值，RSI14低于中线，短期技术面承压明显。  \n**Investment Thesis**:  \n[M640] 最新收盘价为0.374元。  \n[I5] MA20为0.40545元。  \n[I7] MA60为0.4435元。  \n[D7] 严格处于熊市均线对齐状态。  \n[I8] MACD值为-0.01548107。  \n[I9] MACD柱状图值为-0.00297194。  \n[I12] RSI14为39.78476382。  \n[D9] RSI14低于50的中线阈值。  \n[D1] 最近8个交易日包含下跌走势。  \n[D3] 最新单日收盘价变化为1.63043478。  \n[I11] 20日实现波动率为50.837",
       "news_brief": {
         "asOf": "2026-12-29 16:00",
         "stories": [],
         "counts": {
           "evidence": {
-            "received": 0,
+            "received": 9,
             "unavailable": 0,
-            "old": 0,
+            "old": 9,
             "excluded": 0,
             "duplicate": 0,
             "kept": 0
@@ -81,15 +81,14 @@
             "kept": 0
           }
         },
-        "evidence": "failed",
+        "evidence": "stale",
         "discovery": "failed"
       },
-      "analysis_status": "insufficient_evidence",
-      "audit_status": "legacy_unverified",
+      "analysis_status": "rated",
+      "audit_status": "verified",
       "evidence_publish": {
-        "published": false,
-        "reason": "http_error",
-        "status": 503
+        "published": true,
+        "status": 201
       },
       "marketHistory": {
         "source": "tencent-qfq-direct",
@@ -102,23 +101,23 @@
     },
     {
       "ticker": "512480.SS",
-      "rating": "Not Rated",
-      "report": "reports/512480.SS/2026-12-29/complete_report.md",
+      "rating": "Underweight",
+      "report": "reports/512480.SS/2026-12-29-v2/complete_report.md",
       "files": {
-        "fundamentals": "reports/512480.SS/2026-12-29/1_analysts/fundamentals.md",
-        "market": "reports/512480.SS/2026-12-29/1_analysts/market.md",
-        "news": "reports/512480.SS/2026-12-29/1_analysts/news.md",
-        "bear": "reports/512480.SS/2026-12-29/2_research/bear.md",
-        "bull": "reports/512480.SS/2026-12-29/2_research/bull.md",
-        "manager": "reports/512480.SS/2026-12-29/2_research/manager.md",
-        "trader": "reports/512480.SS/2026-12-29/3_trading/trader.md",
-        "aggressive": "reports/512480.SS/2026-12-29/4_risk/aggressive.md",
-        "conservative": "reports/512480.SS/2026-12-29/4_risk/conservative.md",
-        "neutral": "reports/512480.SS/2026-12-29/4_risk/neutral.md",
-        "decision": "reports/512480.SS/2026-12-29/5_portfolio/decision.md",
-        "complete_report": "reports/512480.SS/2026-12-29/complete_report.md"
+        "fundamentals": "reports/512480.SS/2026-12-29-v2/1_analysts/fundamentals.md",
+        "market": "reports/512480.SS/2026-12-29-v2/1_analysts/market.md",
+        "news": "reports/512480.SS/2026-12-29-v2/1_analysts/news.md",
+        "bear": "reports/512480.SS/2026-12-29-v2/2_research/bear.md",
+        "bull": "reports/512480.SS/2026-12-29-v2/2_research/bull.md",
+        "manager": "reports/512480.SS/2026-12-29-v2/2_research/manager.md",
+        "trader": "reports/512480.SS/2026-12-29-v2/3_trading/trader.md",
+        "aggressive": "reports/512480.SS/2026-12-29-v2/4_risk/aggressive.md",
+        "conservative": "reports/512480.SS/2026-12-29-v2/4_risk/conservative.md",
+        "neutral": "reports/512480.SS/2026-12-29-v2/4_risk/neutral.md",
+        "decision": "reports/512480.SS/2026-12-29-v2/5_portfolio/decision.md",
+        "complete_report": "reports/512480.SS/2026-12-29-v2/complete_report.md"
       },
-      "decision_excerpt": "",
+      "decision_excerpt": "**Rating**: Underweight  \n\n**Executive Summary**: 过去8个交易日收盘价变化-9.82587065% [D2]。  \n严格移动平均对齐为bearish [D7]。  \nMACD值为-0.018481 [I8]。  \n柱状图值为-0.0096314 [I9]。  \n信号线值为-0.00884959 [I10]。  \nRSI14值为36.82306456 [I12]，低于50中线 [D9]。  \n这些技术指标指向短期弱势延续。  \n\n**Investment Thesis**: [D2]的8个交易日回调和[D7]的严格看跌对齐构成核心短期弱势证据。  \nMACD负面区域[I8]至[I10]进一步确认此信号。  \n建议逐步降低暴露以减轻短期波动，同时监控对齐状态是否转向。  \n无反向证据表明趋势将逆转。",
       "news_brief": {
         "asOf": "2026-12-29 16:00",
         "stories": [],
@@ -143,11 +142,12 @@
         "evidence": "failed",
         "discovery": "failed"
       },
-      "analysis_status": "insufficient_evidence",
-      "audit_status": "legacy_unverified",
+      "analysis_status": "rated",
+      "audit_status": "verified",
       "evidence_publish": {
-        "published": true,
-        "status": 201
+        "published": false,
+        "reason": "http_error",
+        "status": 503
       },
       "marketHistory": {
         "source": "tencent-qfq-direct",

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "ticker": "515880.SS",
+  "tradeDate": "2026-12-29",
+  "generatedAt": "2026-12-29T14:33:39.871592+00:00",
+  "analysisStatus": "rated",
+  "auditStatus": "verified",
+  "claimValidation": {
+    "status": "passed",
+    "errorCodes": [],
+    "citationCount": 12,
+    "unknownEvidenceIds": [],
+    "invalidEvidenceCitations": [],
+    "uncitedNumericParagraphs": 0,
+    "unsupportedDerivedNumericParagraphs": 0,
+    "unsupportedSingleSnapshotTrendParagraphs": 0,
+    "contradictedMovingAverageAlignmentParagraphs": 0,
+    "unsupportedActorOrFlowAttributionParagraphs": 0,
+    "unsupportedWindowRankParagraphs": 0,
+    "unsupportedCausalOrPathParagraphs": 0,
+    "unsupportedFaceValueParagraphs": 0,
+    "omittedUnsafeParagraphs": 0
+  },
+  "evidence": {
+    "schemaVersion": "EvidencePacketV1",
+    "asOf": "2026-12-29T08:00:00Z",
+    "contentHash": "138285b38b18e6e6b66f38b9a90c846acb7b014d1533751f82e4b4a5ff27acbe",
+    "packetFileHash": "abe12acd916860950425c0a30ba102ce546600b5d9d7f99328a47e1904b0de8f",
+    "status": "ok",
+    "marketHistory": {
+      "source": "tencent-qfq-direct",
+      "adjustment": "qfq",
+      "barCount": 640,
+      "startAt": "2024-05-15T07:00:00Z",
+      "endAt": "2026-12-29T07:00:00Z"
+    }
+  },
+  "identity": {
+    "scope": "profile",
+    "kind": "manual",
+    "runId": "52541193375",
+    "profileId": "cn-semi-comms",
+    "requestId": null,
+    "slotId": null,
+    "scheduledFor": null
+  }
+}
