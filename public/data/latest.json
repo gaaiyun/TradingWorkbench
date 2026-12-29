@@ -1,6 +1,6 @@
 {
   "status": "failed",
-  "generated_at": "2026-12-29T16:06:48+08:00",
+  "generated_at": "2026-12-29T21:42:52+08:00",
   "trade_date": "2026-12-29",
   "provider": "openai_compatible",
   "analysts": [
@@ -16,22 +16,22 @@
       "fundamentals"
     ],
     "researchDepth": "standard",
-    "kind": "monitor"
+    "kind": "manual"
   },
   "run": {
-    "id": "52478395492",
+    "id": "52533173428",
     "attempt": "1",
     "workflow": "daily-analysis",
-    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52478395492"
+    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52533173428"
   },
   "identity": {
     "scope": "profile",
-    "kind": "monitor",
-    "runId": "52478395492",
+    "kind": "manual",
+    "runId": "52533173428",
     "profileId": "cn-semi-comms",
     "requestId": null,
-    "slotId": "slot-7082aca7bbed7cb22bf665f9620e5e5dddb0ea3cfe0fda1af7e8f65483a351c1",
-    "scheduledFor": "2026-12-29T07:17:48.000Z"
+    "slotId": null,
+    "scheduledFor": null
   },
   "rating_tiers": [
     "Sell",
@@ -49,11 +49,11 @@
       "decision_excerpt": "",
       "analysis_status": "data_validation_failed",
       "audit_status": "invalidated",
-      "error": "CN_CLOSE_MISMATCH",
-      "error_code": "CN_CLOSE_MISMATCH",
+      "error": "CN_CLOSE_UNCONFIRMED",
+      "error_code": "CN_CLOSE_UNCONFIRMED",
       "evidence_publish": {
         "published": false,
-        "reason": "CN_CLOSE_MISMATCH"
+        "reason": "CN_CLOSE_UNCONFIRMED"
       }
     },
     {
@@ -64,11 +64,11 @@
       "decision_excerpt": "",
       "analysis_status": "data_validation_failed",
       "audit_status": "invalidated",
-      "error": "CN_CLOSE_MISMATCH",
-      "error_code": "CN_CLOSE_MISMATCH",
+      "error": "CN_CLOSE_UNCONFIRMED",
+      "error_code": "CN_CLOSE_UNCONFIRMED",
       "evidence_publish": {
         "published": false,
-        "reason": "CN_CLOSE_MISMATCH"
+        "reason": "CN_CLOSE_UNCONFIRMED"
       }
     }
   ]

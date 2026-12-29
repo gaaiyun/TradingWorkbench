@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T16:06:48+08:00",
+  "generated_at": "2026-12-29T21:42:52+08:00",
   "trade_date": "2026-12-29",
   "global": {
     "status": "ok",
@@ -9,105 +9,105 @@
     "ticker": null,
     "start_date": "2026-12-22",
     "end_date": "2026-12-29",
-    "fetched_at": "2026-12-29T08:06:49Z",
+    "fetched_at": "2026-12-29T13:42:52Z",
     "items": [
       {
-        "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+        "source": "Yahoo Finance",
+        "published_at": "2026-12-29T13:26:54Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Chevron Owners Are Watching The Wrong Price",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-owners-watching-wrong-price-132524607.html",
+        "source": "Trefis",
+        "published_at": "2026-12-29T13:25:24Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "3 Dividend Stocks to Watch as Tanker Rates Surge in 2026",
+        "summary": "",
+        "url": "https://finance.yahoo.com/energy/articles/3-dividend-stocks-watch-tanker-130714611.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-29T13:07:14Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Boeing's Cheap P/E Leans On One $8 Billion Quarter",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/boeings-cheap-p-e-leans-130519501.html",
+        "source": "Trefis",
+        "published_at": "2026-12-29T13:05:19Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Rio Grande Resources Secures Federal and State Permits for Inaugural 4,000 m Drill Program at Poverty Creek Gold-Silver Project, New Mexico",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/rio-grande-resources-secures-federal-130000183.html",
+        "source": "ACCESS Newswire",
+        "published_at": "2026-12-29T13:00:00Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "European stocks steady, US futures weaken as AI fears linger",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
         "source": "Reuters",
-        "published_at": "2026-12-29T07:26:39Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
+        "published_at": "2026-12-29T12:50:49Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "UK Stock Market Today: FTSE 100 Futures Steady As Higher For Longer Rates Linger",
+        "title": "Gates Foundation Trust Takes a New Stake in Dollar Tree. Is the Stock Now a Buy, Sell or Hold?",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070646288.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-29T07:06:46Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gates-foundation-trust-takes-stake-125028535.html",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-29T12:50:28Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "3 Shipping Stocks Tied To Strait Of Hormuz Risk Worth Watching",
+        "title": "US Equity Futures Drop Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-shipping-stocks-tied-strait-070644720.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-29T07:06:44Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-125027214.html",
+        "source": "MT Newswires",
+        "published_at": "2026-12-29T12:50:27Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+        "title": "Avengers: Doomsday Fell 68% in Its Second Weekend. That’s a Warning for Disney’s Studio Profits",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-fresh-tanker-063000616.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-29T06:30:00Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
+        "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-fell-68-second-124600040.html",
+        "source": "TIKR",
+        "published_at": "2026-12-29T12:46:00Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains",
+        "title": "Oil Is Up, But Transocean's Revenue Barely Moved",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-amid-cuba-052923467.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-29T05:29:23Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Axiom Solutions International (AXMV.V), What Is Drawing Fresh Attention Here?",
-        "summary": "",
-        "url": "https://finance.yahoo.com/technology/ai/articles/axiom-solutions-international-axmv-v-050912575.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-29T05:09:12Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Why Hecla Mining (HL) Is Getting Fresh Attention Today",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-hecla-mining-hl-getting-042045896.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-29T04:20:45Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Asian shares mostly advance despite losses in US technology stocks after strikes on Cuba",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-29T04:17:35Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html",
-        "source": "TheStreet",
-        "published_at": "2026-12-29T04:07:00Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil mixed as Brent rebounds above $91, supply surplus concerns persist",
-        "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-29T01:30:29Z",
-        "fetched_at": "2026-12-29T08:06:49Z",
+        "url": "https://finance.yahoo.com/energy/articles/oil-transoceans-revenue-barely-moved-124043851.html",
+        "source": "Trefis",
+        "published_at": "2026-12-29T12:40:43Z",
+        "fetched_at": "2026-12-29T13:42:52Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,7 +116,7 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 47
+        "item_count": 48
       },
       {
         "source": "Federal Reserve",
@@ -132,7 +132,7 @@
       "ticker": "515880.SS",
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:06:50Z",
+      "fetched_at": "2026-12-29T13:42:54Z",
       "items": [],
       "source_statuses": [
         {
@@ -158,7 +158,7 @@
       "ticker": "512480.SS",
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:07:05Z",
+      "fetched_at": "2026-12-29T13:42:59Z",
       "items": [],
       "source_statuses": [
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-29T13:26:54Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Chevron Owners Are Watching The Wrong Price",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-owners-watching-wrong-price-132524607.html",
+      "source": "Trefis",
+      "published_at": "2026-12-29T13:25:24Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "3 Dividend Stocks to Watch as Tanker Rates Surge in 2026",
+      "summary": "",
+      "url": "https://finance.yahoo.com/energy/articles/3-dividend-stocks-watch-tanker-130714611.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-29T13:07:14Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Boeing's Cheap P/E Leans On One $8 Billion Quarter",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/boeings-cheap-p-e-leans-130519501.html",
+      "source": "Trefis",
+      "published_at": "2026-12-29T13:05:19Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Rio Grande Resources Secures Federal and State Permits for Inaugural 4,000 m Drill Program at Poverty Creek Gold-Silver Project, New Mexico",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/rio-grande-resources-secures-federal-130000183.html",
+      "source": "ACCESS Newswire",
+      "published_at": "2026-12-29T13:00:00Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "European stocks steady, US futures weaken as AI fears linger",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
       "source": "Reuters",
-      "published_at": "2026-12-29T07:26:39Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
+      "published_at": "2026-12-29T12:50:49Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "UK Stock Market Today: FTSE 100 Futures Steady As Higher For Longer Rates Linger",
+      "title": "Gates Foundation Trust Takes a New Stake in Dollar Tree. Is the Stock Now a Buy, Sell or Hold?",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070646288.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-29T07:06:46Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gates-foundation-trust-takes-stake-125028535.html",
+      "source": "24/7 Wall St.",
+      "published_at": "2026-12-29T12:50:28Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "3 Shipping Stocks Tied To Strait Of Hormuz Risk Worth Watching",
+      "title": "US Equity Futures Drop Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-shipping-stocks-tied-strait-070644720.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-29T07:06:44Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-125027214.html",
+      "source": "MT Newswires",
+      "published_at": "2026-12-29T12:50:27Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "title": "Avengers: Doomsday Fell 68% in Its Second Weekend. That’s a Warning for Disney’s Studio Profits",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-fresh-tanker-063000616.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-29T06:30:00Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
+      "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-fell-68-second-124600040.html",
+      "source": "TIKR",
+      "published_at": "2026-12-29T12:46:00Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains",
+      "title": "Oil Is Up, But Transocean's Revenue Barely Moved",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-amid-cuba-052923467.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-29T05:29:23Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Axiom Solutions International (AXMV.V), What Is Drawing Fresh Attention Here?",
-      "summary": "",
-      "url": "https://finance.yahoo.com/technology/ai/articles/axiom-solutions-international-axmv-v-050912575.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-29T05:09:12Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Why Hecla Mining (HL) Is Getting Fresh Attention Today",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-hecla-mining-hl-getting-042045896.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-29T04:20:45Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Asian shares mostly advance despite losses in US technology stocks after strikes on Cuba",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-29T04:17:35Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html",
-      "source": "TheStreet",
-      "published_at": "2026-12-29T04:07:00Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil mixed as Brent rebounds above $91, supply surplus concerns persist",
-      "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-29T01:30:29Z",
-      "fetched_at": "2026-12-29T08:06:49Z",
+      "url": "https://finance.yahoo.com/energy/articles/oil-transoceans-revenue-barely-moved-124043851.html",
+      "source": "Trefis",
+      "published_at": "2026-12-29T12:40:43Z",
+      "fetched_at": "2026-12-29T13:42:52Z",
       "ticker": null,
       "source_tier": "aggregator"
     }
