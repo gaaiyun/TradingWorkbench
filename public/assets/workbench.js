@@ -29,7 +29,7 @@ import {
   isFundFlowUiEnabled,
   marketPercentageChange,
   selectFundFlowEventAnchors,
-} from "./workbench-fundflow.mjs?v=8e75c71538c9";
+} from "./workbench-fundflow.mjs?v=cef8fa712c5b";
 import {
   CandlestickSeries,
   ColorType,
@@ -81,7 +81,7 @@ import {
   legacyHistoryEntries,
   researchRunForRequest,
   researchTickerLimit,
-} from "./workbench-research.mjs?v=8e75c71538c9";
+} from "./workbench-research.mjs?v=cef8fa712c5b";
 
 (() => {
   "use strict";
@@ -909,20 +909,27 @@ import {
     }));
   }
 
-  async function loadFeeds() {
+  // 最快每五分钟才有一轮采集。定时刷新仍逐分钟查事件，手动刷新立即重读两类新闻。
+  const NEWS_POLL_MS = 5 * 60_000;
+  let recentNews = null;
+
+  async function loadFeeds({ scheduled = false } = {}) {
     const profileId = currentProfile()?.id;
     if (!profileId) return;
     const request = profileRequests.begin("feeds");
     try {
+      const now = Date.now();
+      const cached = scheduled && recentNews?.profileId === profileId
+        && now >= recentNews.at && now - recentNews.at < NEWS_POLL_MS ? recentNews : null;
       const [evidenceResult, discoveryResult, eventsResult] = await Promise.allSettled([
-        requestJson(
+        cached?.evidence ?? requestJson(
           profileRequestUrl("/api/news", profileId, {
             tier: "evidence",
             limit: 200,
           }),
           { signal: request.signal },
         ),
-        requestJson(
+        cached?.discovery ?? requestJson(
           profileRequestUrl("/api/news", profileId, {
             tier: "discovery",
             limit: 200,
@@ -942,13 +949,19 @@ import {
         discoveryResult.status === "fulfilled" ? discoveryResult.value : null,
       );
       const events = normalizeEnvelope(eventsResult.status === "fulfilled" ? eventsResult.value : null);
+      if (!cached) {
+        recentNews = evidenceResult.status === "fulfilled" && discoveryResult.status === "fulfilled"
+          && [evidence, discovery].some((feed) => feed.status !== "unavailable")
+          ? { profileId, at: now, evidence: evidenceResult.value, discovery: discoveryResult.value }
+          : null;
+        state.feedLastRefreshedAt = new Date(now).toISOString();
+      }
       state.feeds = groupFeedItems([
         ...normalizeFeed(evidence, "news"),
         ...normalizeFeed(discovery, "news"),
         ...normalizeFeed(events, "event"),
       ])
         .sort((a, b) => String(b.at || "").localeCompare(String(a.at || "")));
-      state.feedLastRefreshedAt = new Date().toISOString();
       const statuses = [evidence.status, discovery.status, events.status];
       state.feedEnvelope = {
         status: statuses.every((status) => status === "unavailable") ? "unavailable" : statuses.includes("degraded") || statuses.includes("unavailable") ? "degraded" : statuses.includes("stale") ? "stale" : "ok",
@@ -1710,7 +1723,7 @@ import {
   }
 
   function renderNewsWorkspace() {
-    $("#news-workspace-asof").textContent = `${state.feeds.length} 条 · 内容 ${formatTime(state.feedEnvelope.asOf, true)} · 刷新 ${formatTime(state.feedLastRefreshedAt)}`;
+    $("#news-workspace-asof").textContent = `${state.feeds.length} 条 · 内容 ${formatTime(state.feedEnvelope.asOf, true)} · 新闻刷新 ${formatTime(state.feedLastRefreshedAt)}`;
     const rows = state.feeds.slice(0, 200);
     if (!rows.length) {
       $("#news-workspace-list").className = "panel-empty";
@@ -3086,7 +3099,7 @@ import {
     await Promise.allSettled([
       loadMarket({ incremental: true }),
       loadQuoteStrip(),
-      loadFeeds(),
+      loadFeeds({ scheduled: true }),
       loadMonitor(),
       loadPendingResearchWorkspace(),
     ]);

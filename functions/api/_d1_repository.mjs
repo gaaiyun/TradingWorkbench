@@ -222,13 +222,40 @@ async function queryRows(
 
 const SOURCE_COLUMNS = ["source", "as_of", "fetched_at", "freshness", "adjustment", "quality"];
 
+const MARKET_COLUMNS = [
+  "symbol", "profile_id", "timeframe", "ts", "open", "high", "low", "close", "volume",
+  ...SOURCE_COLUMNS,
+];
+
+// 全市场前 N 条最多取自每个监控组的前 N 条。沿 (profile_id, ts) 索引跳到下一组，
+// 避免为无筛选的 /api/market 扫描整张行情表，也不用为每根 K 线维护新索引。
+async function queryLatestAcrossProfiles(db, limit) {
+  const result = await db.prepare(`
+    WITH RECURSIVE profiles(key) AS (
+      SELECT MIN(profile_id) FROM market_bars
+      UNION ALL
+      SELECT (SELECT MIN(profile_id) FROM market_bars WHERE profile_id > p.key)
+      FROM profiles AS p WHERE p.key IS NOT NULL
+    )
+    SELECT ${MARKET_COLUMNS.join(", ")}
+    FROM profiles AS p CROSS JOIN market_bars AS b
+    WHERE b.id IN (
+      SELECT id FROM market_bars
+      WHERE profile_id = p.key AND (expires_at IS NULL OR expires_at > ?1)
+      ORDER BY ts DESC, id LIMIT ?2
+    )
+    ORDER BY b.ts DESC, b.id LIMIT ?2
+  `).bind(new Date().toISOString(), limit).all();
+  return Array.isArray(result?.results) ? result.results : [];
+}
+
 export function queryMarketBars(db, query) {
+  if (!query.symbol && !query.profile && !query.timeframe && !query.from && !query.to && !query.after) {
+    return queryLatestAcrossProfiles(db, query.limit);
+  }
   return queryRows(db, {
     table: "market_bars",
-    columns: [
-      "symbol", "profile_id", "timeframe", "ts", "open", "high", "low", "close", "volume",
-      ...SOURCE_COLUMNS,
-    ],
+    columns: MARKET_COLUMNS,
     filters: [
       ["symbol", query.symbol],
       ["profile_id", query.profile],
