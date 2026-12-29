@@ -1,7 +1,7 @@
 {
   "status": "failed",
-  "generated_at": "2026-12-28T16:01:46+08:00",
-  "trade_date": "2026-12-28",
+  "generated_at": "2026-12-29T16:06:48+08:00",
+  "trade_date": "2026-12-29",
   "provider": "openai_compatible",
   "analysts": [
     "market",
@@ -19,19 +19,19 @@
     "kind": "monitor"
   },
   "run": {
-    "id": "52252682931",
+    "id": "52478395492",
     "attempt": "1",
     "workflow": "daily-analysis",
-    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52252682931"
+    "url": "https://github.com/gaaiyun/TradingWorkbench/actions/runs/52478395492"
   },
   "identity": {
     "scope": "profile",
     "kind": "monitor",
-    "runId": "52252682931",
+    "runId": "52478395492",
     "profileId": "cn-semi-comms",
     "requestId": null,
-    "slotId": "slot-a880373bb8f8460eaab8f970cf1795222e20fbe0a47a62948229ffdbc57bdbd6",
-    "scheduledFor": "2026-12-28T07:19:27.000Z"
+    "slotId": "slot-7082aca7bbed7cb22bf665f9620e5e5dddb0ea3cfe0fda1af7e8f65483a351c1",
+    "scheduledFor": "2026-12-29T07:17:48.000Z"
   },
   "rating_tiers": [
     "Sell",
