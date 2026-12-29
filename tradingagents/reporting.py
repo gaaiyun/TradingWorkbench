@@ -851,7 +851,9 @@ def validate_report_claims(text: str, packet: dict) -> dict:
     }
 
 
-def _filter_public_final_decision(text: str, packet: dict) -> tuple[str, int, set[str]]:
+def _filter_public_final_decision(
+    text: str, packet: dict, *, revision_hints: list[str] | None = None,
+) -> tuple[str, int, set[str]]:
     """Omit unsafe final-decision paragraphs without modifying their claims."""
     known_ids = _packet_evidence_ids(packet)
     packet_rows = _packet_evidence_rows(packet)
@@ -880,14 +882,16 @@ def _filter_public_final_decision(text: str, packet: dict) -> tuple[str, int, se
         has_price_target = bool(_PRICE_TARGET_RE.search(claim_text))
         has_allocation = bool(_ALLOCATION_RE.search(claim_text))
         known_paragraph_ids = paragraph_ids.intersection(known_ids)
-        has_unsupported_derived_numeric = bool(
-            known_paragraph_ids
-            and _unsupported_derived_numbers(
-                paragraph,
-                packet_rows,
-                known_paragraph_ids,
-            )
+        unsupported_numbers = (
+            _unsupported_derived_numbers(paragraph, packet_rows, known_paragraph_ids)
+            if known_paragraph_ids else []
         )
+        has_unsupported_derived_numeric = bool(unsupported_numbers)
+        if revision_hints is not None:
+            if invalid_citations:
+                revision_hints.append(f"Invalid citations: {invalid_citations!r}")
+            if unsupported_numbers:
+                revision_hints.append(f"Numbers absent from the cited rows: {unsupported_numbers!r}")
         has_unsupported_snapshot_trend = bool(
             known_paragraph_ids
             and _SINGLE_SNAPSHOT_INDICATOR_TREND_RE.search(claim_text)
@@ -1110,6 +1114,8 @@ def _render_evidence_snapshot(packet: dict) -> str:
                 f"tier {row.get('sourceTier')}"
             )
     integrity = packet.get("integrity") or {}
+    if "OFFICIAL_NEWS_FAILED" in (integrity.get("warnings") or []):
+        lines.extend(["", "官方新闻获取失败，无法据此判断是否有相关新闻或公司行动。"])
     if integrity.get("warnings") or integrity.get("errors"):
         lines.extend([
             "",

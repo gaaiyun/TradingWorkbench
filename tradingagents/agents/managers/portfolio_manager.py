@@ -30,6 +30,19 @@ def create_portfolio_manager(llm):
 
     def portfolio_manager_node(state) -> dict:
         instrument_context = get_instrument_context_from_state(state)
+        packet = state.get("evidence_packet")
+        coverage_rule = ""
+        if isinstance(packet, dict):
+            coverage_rule = """
+The Evidence Snapshot separately discloses collection gaps. In the final decision omit
+all unavailable fields and coverage commentary, even if requested upstream. S rows
+identify data providers only. Never cite a price bar or source for news, holdings,
+NAV or corporate actions. Missing records cannot establish that nothing happened."""
+            if not any(packet.get(k) for k in ("news", "corporateActions", "financials")):
+                coverage_rule += """
+Only market bars, indicators and precomputed derived facts are available. Use only
+M, I and D rows from this ledger. Give a concise market-based summary and thesis,
+including contrary evidence where relevant. Skip news and fundamentals entirely."""
 
         history = state["risk_debate_state"]["history"]
         risk_debate_state = state["risk_debate_state"]
@@ -93,7 +106,7 @@ Non-negotiable evidence rules:
   a limitation, say that the evidence does not cover a price or flow conclusion without naming an actor.
 
 Be decisive only within those evidence limits.{get_language_instruction()}
-{get_final_evidence_guardrail()}"""
+{get_final_evidence_guardrail()}{coverage_rule}"""
 
         final_trade_decision = invoke_structured_or_freetext(
             structured_llm,
@@ -110,22 +123,25 @@ Be decisive only within those evidence limits.{get_language_instruction()}
             final_trade_decision,
         )
 
-        packet = state.get("evidence_packet")
         if isinstance(packet, dict):
             for revision_number in range(1, 3):
+                hints: list[str] = []
                 _, omitted, error_codes_set = _filter_public_final_decision(
                     final_trade_decision,
                     packet,
+                    revision_hints=hints,
                 )
                 if omitted == 0:
                     break
                 error_codes = ", ".join(sorted(error_codes_set))
+                revision_details = "\n".join(hints)
                 revision_prompt = f"""{prompt}
 
 ---
 
 Your previous draft failed the deterministic Evidence claim gate with these stable error codes:
 {error_codes}
+{revision_details}
 
 Previous draft:
 {final_trade_decision}
@@ -135,7 +151,8 @@ but remove every unsupported claim and
 copy every numerical value exactly from its cited ledger row. Split reasoning into short paragraphs
 or bullets with an exact Evidence ID in each substantive paragraph. Never use an Evidence family
 placeholder such as [M], [I], [D], [CA], [N], or [S]; every citation requires its numeric suffix,
-for example [M654] or [D2]. Do not explain the validation process or repeat these error codes in the answer."""
+for example [M654] or [D2]. Do not explain the validation process or repeat these error codes in the answer.
+{coverage_rule}"""
                 revised = llm.invoke(revision_prompt).content
                 if all(
                     label in revised
