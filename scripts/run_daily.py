@@ -357,6 +357,8 @@ def _check_cn_closes(bars, intraday, trade_date):
         if any(max(v) - min(v) > 1e-6 for v in (daily[day], final[day])):
             return "CN_CLOSE_CONFLICT"
         if abs(daily[day][0] - final[day][0]) > 1e-6:
+            print(f"[CN_CLOSE] target={trade_date} day={day} "
+                  f"daily={daily[day][0]} final_1500={final[day][0]}")
             return "CN_CLOSE_MISMATCH" if day == trade_date else "CN_PREVIOUS_CLOSE_MISMATCH"
     if len(daily) < 2:
         return "CN_PREVIOUS_CLOSE_UNCONFIRMED"
@@ -364,41 +366,49 @@ def _check_cn_closes(bars, intraday, trade_date):
 
 
 def _direct_cn_daily(symbol: str, trade_date: str) -> dict[str, Any] | None:
-    """取单一源前复权整段，要求末日恰好为目标日，避免之后的复权事件改写旧信号。"""
+    """取截至目标日的完整腾讯前复权序列，收盘和前收仍须用分钟线核验。"""
     import requests
 
     code, _, suffix = symbol.partition(".")
     if suffix not in {"SS", "SZ"} or len(code) != 6 or not code.isdigit():
         return None
     key = ("sh" if suffix == "SS" else "sz") + code
+
+    def unavailable(reason):
+        print(f"[CN_DAILY] {symbol} target={trade_date} tencent-qfq {reason}")
+        return None
+
     try:
+        # 不指定截止日时，腾讯可能追加一根只保留两位小数的临时 ETF 日线。
         response = requests.get(
             "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
-            params={"param": f"{key},day,,,640,qfq"}, timeout=15,
+            params={"param": f"{key},day,,{trade_date},640,qfq"}, timeout=15,
         )
         if response.status_code != 200:
-            return None
+            return unavailable(f"http={response.status_code}")
         payload = response.json()
         if payload["code"] != 0:
-            return None
+            return unavailable("provider_error")
         rows = payload["data"][key]["qfqday"]
-        if len(rows) < 200 or rows[-1][0] != trade_date:
-            return None
+        if len(rows) < 200:
+            return unavailable(f"short_series rows={len(rows)}")
+        if rows[-1][0] != trade_date:
+            return unavailable("wrong_end_date")
         bars = []
         for row in rows:
             day, opening, close, high, low, volume = row[:6]
             if datetime.strptime(day, "%Y-%m-%d").weekday() >= 5:
-                return None
+                return unavailable("weekend_bar")
             stamp = day + "T07:00:00Z"
             if bars and stamp <= bars[-1]["ts"]:
-                return None
+                return unavailable("unordered_series")
             prices = [float(value) for value in (opening, high, low, close)]
             if not all(math.isfinite(v) and v > 0 for v in prices):
-                return None
+                return unavailable("invalid_price")
             bars.append({"ts": stamp, "open": prices[0], "high": prices[1], "low": prices[2],
                          "close": prices[3], "volume": float(volume), "adjustment": "qfq"})
-    except (requests.RequestException, KeyError, IndexError, TypeError, ValueError, OverflowError):
-        return None
+    except (requests.RequestException, KeyError, IndexError, TypeError, ValueError, OverflowError) as exc:
+        return unavailable(type(exc).__name__)
     return {
         "bars": bars,
         "sources": [{"source": "tencent-qfq-direct", "sourceTier": "evidence",

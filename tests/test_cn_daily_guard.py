@@ -96,8 +96,15 @@ def test_direct_rebuild_uses_complete_series_and_local_cutoff(monkeypatch):
         def json(self):
             return {"code": 0, "data": {"sh512480": {"qfqday": rows}}}
 
-    monkeypatch.setattr("requests.get", lambda *a, **kw: Response())
+    requests_sent = []
+
+    def capture_request(url, *, params, timeout):
+        requests_sent.append(params["param"])
+        return Response()
+
+    monkeypatch.setattr("requests.get", capture_request)
     out = rd.build_runtime_evidence("512480.SS", "2026-12-11")
+    assert requests_sent == [f"sh512480,day,,{day.isoformat()},640,qfq"]
     assert out["canRate"] and out["bars"][-1]["close"] == .807
     assert out["indicators"]["ma200"] == .807
     assert out["asOf"] == "2026-12-11T08:00:00Z" and not out["news"]
