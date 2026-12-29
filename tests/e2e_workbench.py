@@ -1096,13 +1096,26 @@ def run_browser():
         assert unavailable.locator("#freshness-status").inner_text() == "UNAVAILABLE"
 
         counts_before_poll = dict(API_COUNTS)
+        news_polls = []
+
+        def record_news_poll(request):
+            url = urlparse(request.url)
+            if url.path == "/api/news":
+                news_polls.append(parse_qs(url.query)["tier"][0])
+
+        page.on("request", record_news_poll)
         market_count_before_poll = len(MARKET_REQUESTS)
+        page.evaluate("() => { const now = Date.now(); Date.now = () => now + 60_000; }")
         page.evaluate("window.__pollWorkbench()")
         page.wait_for_timeout(650)
         assert any(symbol == "515880.SS" and limit == 2 for symbol, _, limit in MARKET_REQUESTS)
         assert len(MARKET_REQUESTS) >= market_count_before_poll + 10
-        for path in ["/api/news", "/api/events", "/api/monitor-status"]:
+        for path in ["/api/events", "/api/monitor-status"]:
             assert API_COUNTS[path] > counts_before_poll.get(path, 0)
+        assert news_polls == []
+        page.evaluate("() => { const now = Date.now(); Date.now = () => now + 4 * 60_000; }")
+        page.evaluate("window.__pollWorkbench()")
+        assert sorted(news_polls) == ["discovery", "evidence"]
         browser.close()
 
 
