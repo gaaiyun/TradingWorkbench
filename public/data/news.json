@@ -1,113 +1,113 @@
 {
   "version": 1,
   "status": "partial",
-  "generated_at": "2026-12-30T16:01:32+08:00",
-  "trade_date": "2026-12-30",
+  "generated_at": "2026-12-31T16:01:44+08:00",
+  "trade_date": "2026-12-31",
   "global": {
     "status": "ok",
     "query_type": "global",
     "ticker": null,
-    "start_date": "2026-12-23",
-    "end_date": "2026-12-30",
-    "fetched_at": "2026-12-30T08:01:32Z",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "fetched_at": "2026-12-31T08:01:45Z",
     "items": [
       {
-        "title": "Hochschild delays Monte do Carmo investment decision to H2 2027",
+        "title": "Oil prices up over 4% after report that US is weighing new Iran strikes",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/hochschild-delays-monte-carmo-investment-075312969.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-30T07:53:12Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "India’s top state refiners shift all dollar buying to open market - Bloomberg",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/india-top-state-refiners-shift-073436885.html",
-        "source": "Investing.com",
-        "published_at": "2026-12-30T07:34:36Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "Oil falls more than 1% as investors shrug off recent attacks",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html",
+        "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
         "source": "Reuters",
-        "published_at": "2026-12-30T07:22:21Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
+        "published_at": "2026-12-31T07:41:05Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom",
+        "title": "Asian stocks mostly drop as rollercoaster year comes to an end",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070836847.html",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+        "source": "AFP",
+        "published_at": "2026-12-31T07:23:26Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher On Oil Driven Inflation Worries",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070821960.html",
         "source": "Simply Wall St.",
-        "published_at": "2026-12-30T07:08:36Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
+        "published_at": "2026-12-31T07:08:21Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity",
+        "title": "Analysis-Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microns-deep-discount-walmart-baffles-062513768.html",
+        "url": "https://finance.yahoo.com/news/analysis-wars-hacks-ai-race-060505386.html",
+        "source": "Reuters",
+        "published_at": "2026-12-31T06:05:05Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html",
+        "source": "Reuters",
+        "published_at": "2026-12-31T05:09:56Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "What IBM's Quantum Expansion Means For Shareholders",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ibms-quantum-expansion-means-shareholders-042047762.html",
+        "source": "Simply Wall St.",
+        "published_at": "2026-12-31T04:20:47Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "DHT Holdings Posts a Record Quarter, Pays $1.45",
+        "summary": "",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dht-holdings-posts-record-quarter-034159635.html",
+        "source": "Motley Fool",
+        "published_at": "2026-12-31T03:41:59Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
+        "ticker": null,
+        "source_tier": "aggregator"
+      },
+      {
+        "title": "Kevin McCallister’s Grocery Trip in ‘Home Alone’ Adjusted for Inflation: $19.83 Becomes…",
+        "summary": "",
+        "url": "https://finance.yahoo.com/economy/articles/kevin-mccallister-grocery-trip-home-023005026.html",
         "source": "Benzinga",
-        "published_at": "2026-12-30T06:25:13Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
+        "published_at": "2026-12-31T02:30:05Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+        "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
         "summary": "",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-slip-massive-u-060000259.html",
-        "source": "Oilprice.com",
-        "published_at": "2026-12-30T06:00:00Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
+        "url": "https://finance.yahoo.com/energy/articles/brent-wti-set-biggest-annual-013449241.html",
+        "source": "Investing.com",
+        "published_at": "2026-12-31T01:34:49Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       },
       {
-        "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+        "title": "Oil royalty company unveils $250 million buyback after major overhaul",
         "summary": "",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-pullback-major-051001747.html",
-        "source": "Associated Press",
-        "published_at": "2026-12-30T05:10:01Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-ending-2026-10-martin-044059337.html",
-        "source": "Stocktwits",
-        "published_at": "2026-12-30T04:40:59Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "How Investors Are Reacting To EOG Resources (EOG) Dividend Hike",
-        "summary": "",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-eog-resources-eog-042108929.html",
-        "source": "Simply Wall St.",
-        "published_at": "2026-12-30T04:21:08Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
-        "ticker": null,
-        "source_tier": "aggregator"
-      },
-      {
-        "title": "TJ Maxx makes a major move into Walmart's backyard",
-        "summary": "",
-        "url": "https://finance.yahoo.com/small-business/articles/tj-maxx-makes-major-move-041700439.html",
+        "url": "https://finance.yahoo.com/energy/articles/oil-royalty-company-unveils-250-003700013.html",
         "source": "TheStreet",
-        "published_at": "2026-12-30T04:17:00Z",
-        "fetched_at": "2026-12-30T08:01:32Z",
+        "published_at": "2026-12-31T00:37:00Z",
+        "fetched_at": "2026-12-31T08:01:45Z",
         "ticker": null,
         "source_tier": "aggregator"
       }
@@ -116,12 +116,12 @@
       {
         "source": "Yahoo Finance",
         "status": "ok",
-        "item_count": 50
+        "item_count": 47
       },
       {
         "source": "Federal Reserve",
         "status": "ok",
-        "item_count": 1
+        "item_count": 2
       }
     ]
   },
@@ -130,9 +130,9 @@
       "status": "partial_empty",
       "query_type": "ticker",
       "ticker": "515880.SS",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "fetched_at": "2026-12-30T08:01:34Z",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "fetched_at": "2026-12-31T08:01:46Z",
       "items": [],
       "source_statuses": [
         {
@@ -156,9 +156,9 @@
       "status": "empty",
       "query_type": "ticker",
       "ticker": "512480.SS",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "fetched_at": "2026-12-30T08:01:37Z",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "fetched_at": "2026-12-31T08:01:49Z",
       "items": [],
       "source_statuses": [
         {
@@ -181,102 +181,102 @@
   },
   "items": [
     {
-      "title": "Hochschild delays Monte do Carmo investment decision to H2 2027",
+      "title": "Oil prices up over 4% after report that US is weighing new Iran strikes",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/hochschild-delays-monte-carmo-investment-075312969.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-30T07:53:12Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "India’s top state refiners shift all dollar buying to open market - Bloomberg",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/india-top-state-refiners-shift-073436885.html",
-      "source": "Investing.com",
-      "published_at": "2026-12-30T07:34:36Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "Oil falls more than 1% as investors shrug off recent attacks",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html",
+      "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
       "source": "Reuters",
-      "published_at": "2026-12-30T07:22:21Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
+      "published_at": "2026-12-31T07:41:05Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom",
+      "title": "Asian stocks mostly drop as rollercoaster year comes to an end",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070836847.html",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+      "source": "AFP",
+      "published_at": "2026-12-31T07:23:26Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher On Oil Driven Inflation Worries",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070821960.html",
       "source": "Simply Wall St.",
-      "published_at": "2026-12-30T07:08:36Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
+      "published_at": "2026-12-31T07:08:21Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity",
+      "title": "Analysis-Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microns-deep-discount-walmart-baffles-062513768.html",
+      "url": "https://finance.yahoo.com/news/analysis-wars-hacks-ai-race-060505386.html",
+      "source": "Reuters",
+      "published_at": "2026-12-31T06:05:05Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html",
+      "source": "Reuters",
+      "published_at": "2026-12-31T05:09:56Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "What IBM's Quantum Expansion Means For Shareholders",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ibms-quantum-expansion-means-shareholders-042047762.html",
+      "source": "Simply Wall St.",
+      "published_at": "2026-12-31T04:20:47Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "DHT Holdings Posts a Record Quarter, Pays $1.45",
+      "summary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dht-holdings-posts-record-quarter-034159635.html",
+      "source": "Motley Fool",
+      "published_at": "2026-12-31T03:41:59Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
+      "ticker": null,
+      "source_tier": "aggregator"
+    },
+    {
+      "title": "Kevin McCallister’s Grocery Trip in ‘Home Alone’ Adjusted for Inflation: $19.83 Becomes…",
+      "summary": "",
+      "url": "https://finance.yahoo.com/economy/articles/kevin-mccallister-grocery-trip-home-023005026.html",
       "source": "Benzinga",
-      "published_at": "2026-12-30T06:25:13Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
+      "published_at": "2026-12-31T02:30:05Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
       "summary": "",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-slip-massive-u-060000259.html",
-      "source": "Oilprice.com",
-      "published_at": "2026-12-30T06:00:00Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
+      "url": "https://finance.yahoo.com/energy/articles/brent-wti-set-biggest-annual-013449241.html",
+      "source": "Investing.com",
+      "published_at": "2026-12-31T01:34:49Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     },
     {
-      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "title": "Oil royalty company unveils $250 million buyback after major overhaul",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-pullback-major-051001747.html",
-      "source": "Associated Press",
-      "published_at": "2026-12-30T05:10:01Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-ending-2026-10-martin-044059337.html",
-      "source": "Stocktwits",
-      "published_at": "2026-12-30T04:40:59Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "How Investors Are Reacting To EOG Resources (EOG) Dividend Hike",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-eog-resources-eog-042108929.html",
-      "source": "Simply Wall St.",
-      "published_at": "2026-12-30T04:21:08Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
-      "ticker": null,
-      "source_tier": "aggregator"
-    },
-    {
-      "title": "TJ Maxx makes a major move into Walmart's backyard",
-      "summary": "",
-      "url": "https://finance.yahoo.com/small-business/articles/tj-maxx-makes-major-move-041700439.html",
+      "url": "https://finance.yahoo.com/energy/articles/oil-royalty-company-unveils-250-003700013.html",
       "source": "TheStreet",
-      "published_at": "2026-12-30T04:17:00Z",
-      "fetched_at": "2026-12-30T08:01:32Z",
+      "published_at": "2026-12-31T00:37:00Z",
+      "fetched_at": "2026-12-31T08:01:45Z",
       "ticker": null,
       "source_tier": "aggregator"
     }

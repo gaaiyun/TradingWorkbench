@@ -1,17 +1,93 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:01:48.439Z",
+  "generatedAt": "2026-12-31T08:01:57.190Z",
   "summary": {
     "successfulReports": 4,
     "verifiedReports": 2,
     "invalidatedReports": 0,
     "legacyUnverifiedReports": 2,
     "invalidRecords": 115,
-    "evidenceValidationFailures": 61,
-    "analysisExecutionFailures": 54,
+    "evidenceValidationFailures": 62,
+    "analysisExecutionFailures": 53,
     "invalidInputs": 0
   },
   "reports": [
+    {
+      "ticker": "515880.SS",
+      "tradeDate": "2026-12-31",
+      "generatedAt": "2026-12-31T16:01:44+08:00",
+      "provider": "openai_compatible",
+      "rating": null,
+      "analysisStatus": "data_validation_failed",
+      "report": null,
+      "auditStatus": "invalid_record",
+      "failureClass": "evidence_validation",
+      "problemCodes": [
+        "EVIDENCE_VALIDATION_FAILED"
+      ],
+      "evidence": {
+        "urlCount": 0,
+        "claimCitationCount": 0,
+        "finalProposalMarkers": 0,
+        "priceTargetCount": 0,
+        "valuationMethodCount": 0,
+        "publishedMarkerCount": 0
+      },
+      "claimValidation": null,
+      "evidencePacket": null,
+      "evidencePublish": {
+        "published": true,
+        "status": 201
+      },
+      "identity": {
+        "scope": "profile",
+        "kind": "monitor",
+        "runId": "52927764587",
+        "profileId": "cn-semi-comms",
+        "requestId": null,
+        "slotId": "slot-2918aa036248e95f998ab7e6381345da64f11fad31a13372abc6a5b23ffc2370",
+        "scheduledFor": "2026-12-31T07:17:15.000Z"
+      },
+      "supersededBy": null
+    },
+    {
+      "ticker": "512480.SS",
+      "tradeDate": "2026-12-31",
+      "generatedAt": "2026-12-31T16:01:44+08:00",
+      "provider": "openai_compatible",
+      "rating": null,
+      "analysisStatus": "data_validation_failed",
+      "report": null,
+      "auditStatus": "invalid_record",
+      "failureClass": "evidence_validation",
+      "problemCodes": [
+        "EVIDENCE_VALIDATION_FAILED"
+      ],
+      "evidence": {
+        "urlCount": 0,
+        "claimCitationCount": 0,
+        "finalProposalMarkers": 0,
+        "priceTargetCount": 0,
+        "valuationMethodCount": 0,
+        "publishedMarkerCount": 0
+      },
+      "claimValidation": null,
+      "evidencePacket": null,
+      "evidencePublish": {
+        "published": true,
+        "status": 201
+      },
+      "identity": {
+        "scope": "profile",
+        "kind": "monitor",
+        "runId": "52927764587",
+        "profileId": "cn-semi-comms",
+        "requestId": null,
+        "slotId": "slot-2918aa036248e95f998ab7e6381345da64f11fad31a13372abc6a5b23ffc2370",
+        "scheduledFor": "2026-12-31T07:17:15.000Z"
+      },
+      "supersededBy": null
+    },
     {
       "ticker": "515880.SS",
       "tradeDate": "2026-12-30",
@@ -4388,79 +4464,6 @@
         "requestId": null,
         "slotId": "slot-b9ddba93841f46dc588f22bdaab45cfc894d25b73eefa1e8e9089dbe189254ae",
         "scheduledFor": "2026-10-15T07:17:15.000Z"
-      },
-      "supersededBy": null
-    },
-    {
-      "ticker": "515880.SS",
-      "tradeDate": "2026-10-14",
-      "generatedAt": "2026-10-14T16:01:55+08:00",
-      "provider": "openai_compatible",
-      "rating": null,
-      "analysisStatus": "data_validation_failed",
-      "report": null,
-      "auditStatus": "invalid_record",
-      "failureClass": "evidence_validation",
-      "problemCodes": [
-        "EVIDENCE_VALIDATION_FAILED"
-      ],
-      "evidence": {
-        "urlCount": 0,
-        "claimCitationCount": 0,
-        "finalProposalMarkers": 0,
-        "priceTargetCount": 0,
-        "valuationMethodCount": 0,
-        "publishedMarkerCount": 0
-      },
-      "claimValidation": null,
-      "evidencePacket": null,
-      "evidencePublish": {
-        "published": true,
-        "status": 201
-      },
-      "identity": {
-        "scope": "profile",
-        "kind": "monitor",
-        "runId": "38532119641",
-        "profileId": "cn-semi-comms",
-        "requestId": null,
-        "slotId": "slot-84f2649763a26e8487c1da05f74decae864bee051ed4c093e7db66f222280a46",
-        "scheduledFor": "2026-10-14T07:17:15.000Z"
-      },
-      "supersededBy": null
-    },
-    {
-      "ticker": "512480.SS",
-      "tradeDate": "2026-10-14",
-      "generatedAt": "2026-10-14T16:01:55+08:00",
-      "provider": "openai_compatible",
-      "rating": null,
-      "analysisStatus": null,
-      "report": null,
-      "auditStatus": "invalid_record",
-      "failureClass": "analysis_execution",
-      "problemCodes": [
-        "ANALYSIS_EXECUTION_FAILED"
-      ],
-      "evidence": {
-        "urlCount": 0,
-        "claimCitationCount": 0,
-        "finalProposalMarkers": 0,
-        "priceTargetCount": 0,
-        "valuationMethodCount": 0,
-        "publishedMarkerCount": 0
-      },
-      "claimValidation": null,
-      "evidencePacket": null,
-      "evidencePublish": null,
-      "identity": {
-        "scope": "profile",
-        "kind": "monitor",
-        "runId": "38532119641",
-        "profileId": "cn-semi-comms",
-        "requestId": null,
-        "slotId": "slot-84f2649763a26e8487c1da05f74decae864bee051ed4c093e7db66f222280a46",
-        "scheduledFor": "2026-10-14T07:17:15.000Z"
       },
       "supersededBy": null
     }
