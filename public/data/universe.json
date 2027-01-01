@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T18:46:50.674Z",
+  "generatedAt": "2027-01-01T18:50:40.171Z",
   "status": "degraded",
   "coverage": {
     "policy": "current-listed-best-effort-plus-configured-core",
-    "cnCurrentListedStocks": 5584,
+    "cnCurrentListedStocks": 5586,
     "cnConfiguredCore": 3,
     "usCore": 9,
     "hkCore": 1,
@@ -16,13 +16,13 @@
       "id": "sina-market-center",
       "role": "CN current-listed discovery",
       "quality": "best_effort",
-      "asOf": "2026-12-29T18:46:50.674Z"
+      "asOf": "2027-01-01T18:50:40.171Z"
     },
     {
       "id": "workbench-settings",
       "role": "configured HK/US/CN core instruments",
       "quality": "declared",
-      "asOf": "2026-12-29T18:46:50.674Z"
+      "asOf": "2027-01-01T18:50:40.171Z"
     }
   ],
   "instruments": [
@@ -31686,7 +31686,7 @@
     },
     {
       "symbol": "301639.SZ",
-      "name": "C优邦",
+      "name": "优邦科技",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -31929,6 +31929,17 @@
     {
       "symbol": "301697.SZ",
       "name": "贝特利",
+      "market": "CN",
+      "exchange": "SZ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
+      "symbol": "301698.SZ",
+      "name": "N宇隆",
       "market": "CN",
       "exchange": "SZ",
       "instrumentType": "stock",
@@ -42433,7 +42444,7 @@
     },
     {
       "symbol": "601918.SS",
-      "name": "新集能源",
+      "name": "XD新集能",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -51453,7 +51464,7 @@
     },
     {
       "symbol": "688076.SS",
-      "name": "ST诺泰",
+      "name": "诺泰生物",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -57481,7 +57492,7 @@
     },
     {
       "symbol": "688835.SS",
-      "name": "XD高凯技",
+      "name": "高凯技术",
       "market": "CN",
       "exchange": "SS",
       "instrumentType": "stock",
@@ -59285,7 +59296,7 @@
     },
     {
       "symbol": "920238.BJ",
-      "name": "长鹰硬科",
+      "name": "XD长鹰硬",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
@@ -59638,6 +59649,17 @@
     {
       "symbol": "920309.BJ",
       "name": "菊乐股份",
+      "market": "CN",
+      "exchange": "BJ",
+      "instrumentType": "stock",
+      "industry": null,
+      "listDate": null,
+      "source": "sina-market-center",
+      "coverage": "current_listed_best_effort"
+    },
+    {
+      "symbol": "920316.BJ",
+      "name": "N鑫巨宏",
       "market": "CN",
       "exchange": "BJ",
       "instrumentType": "stock",
